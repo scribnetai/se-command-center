@@ -1,9 +1,28 @@
 {
-  "date": "2026-11-27",
-  "updated_at": "2026-11-27T07:25:00-05:00",
-  "items": [],
+  "date": "2026-11-30",
+  "updated_at": "2026-11-30T07:16:23-05:00",
+  "items": [
+    {
+      "vendor": "VMware by Broadcom",
+      "title": "VMSA-2026-0011: third critical VMware bundle in a week \u2014 23 CVEs, four rated Critical, including another 9.8 vCenter auth bypass",
+      "summary": "Broadcom published VMSA-2026-0011 on Nov 24, fixing 23 vulnerabilities across ESX, vCenter, Workstation, Fusion, VMware Tools and Avi Load Balancer. The four Critical flaws are CVE-2026-123903 (vCenter Directory Service authentication bypass, CVSS 9.8), CVE-2026-123910 and CVE-2026-123911 (ESX I/O filter service flaws allowing host code execution, both 9.8), and CVE-2026-123912 (XHCI USB controller out-of-bounds write, 9.3 on Workstation/Fusion). Broadcom says CVE-2026-123903 is a distinct bug from CVE-2026-123890, the vCenter auth bypass exploited in the wild by the Armory Castle group since September. No exploitation of these 23 flaws has been stated, and two ESX 9.0.x fixes were still pending at publication.",
+      "why_it_matters": "This is the third 9.8-rated vCenter authentication issue since July, and it landed five days after the exploited CVE-2026-123890 patch \u2014 customers who just patched VMSA-2026-0009 need to patch again. Fixed builds are vCenter 9.1.2 / 9.0.2.0300 / 8.0 U3m and ESX 9.1.2 / 9.0.2 / 8.0 U3m; patches are cumulative. Flag the upgrade gotcha: installing vCenter 8.0 U3m or 9.0.2.0200 blocks a later upgrade to VCF 9.1.1, so check the customer's upgrade path before patching. A strong reason to call every vSphere customer this week.",
+      "url": "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
+      "tag": "cve",
+      "published": "2026-11-24"
+    },
+    {
+      "vendor": "NVIDIA",
+      "title": "NVIDIA tells Dell and Supermicro to pause AI server shipments to Malaysia, Singapore, Thailand and Indonesia",
+      "summary": "NVIDIA instructed manufacturing partners including Dell and Supermicro to halt AI server shipments to Malaysia, Singapore, Thailand and Indonesia for an unspecified period while it assesses whether regional partners meet U.S. export requirements. The pause follows a Commerce Department (BIS) rule effective Nov 19 that requires a U.S. license for advanced computing hardware bound for those four countries plus Brazil, closing the remote-access loophole Chinese firms used to tap NVIDIA chips from overseas data centers. Dell and Supermicro have told affected customers their orders cannot ship; Singapore's government said Nov 27 it has not confirmed a halt. U.S.-headquartered end users are exempt, subject to reporting.",
+      "why_it_matters": "Any customer with AI infrastructure planned for Southeast Asia faces delayed or blocked deliveries \u2014 lead with the compliance story, not the hardware. Dell's record $132B AI backlog makes allocation questions real, and the 90-day license window for data centers already serving covered customers runs out Feb 17, 2027. Ask APAC-deployed customers whether their sites or end users fall under the new licensing rule before promising ship dates.",
+      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+      "tag": "competitive",
+      "published": "2026-11-26"
+    }
+  ],
   "prompt_of_the_day": {
-    "category": "Call prep",
-    "prompt": "Act as a presales SE preparing for a year-end infrastructure review call with an existing datacenter customer. Draft a discovery agenda I can use on the call. It should: (1) surface upcoming renewals and end-of-life dates across their VMware (vSphere/VCF), storage (Dell PowerStore/PowerScale or Everpure FlashArray), and backup (Cohesity or Rubrik) estate; (2) ask three questions that reveal whether their patching and CVE remediation is keeping up with this month's advisories (Cisco nginx flaws, Dell PowerStore SDNAS, VMware vCenter); (3) probe for 2027 budget priorities \u2014 AI infrastructure, cyber resilience, or hybrid cloud expansion \u2014 and which one has funding already approved; (4) end with one concrete next step I can propose before the call ends. Keep the agenda under 300 words, technical and direct, no sales fluff. Give me the agenda plus the exact opening line to use on the call."
+    "category": "Customer outreach",
+    "prompt": "Draft a short, urgent customer email about Broadcom's VMware advisory VMSA-2026-0011 (published Nov 24, 2026). It fixes 23 vulnerabilities including four Critical flaws: CVE-2026-123903, a 9.8 CVSS authentication bypass in vCenter's Directory Service; CVE-2026-123910 and CVE-2026-123911, 9.8-rated ESX host code-execution flaws; and CVE-2026-123912, a 9.3 flaw in Workstation/Fusion. Fixed builds are vCenter 9.1.2 / 9.0.2.0300 / 8.0 U3m and ESX 9.1.2 / 9.0.2 / 8.0 U3m. Note this is the second 9.8 vCenter auth bypass in a week \u2014 the previous one, CVE-2026-123890, was exploited in the wild by a suspected China-linked group since September \u2014 so customers who just patched need to patch again. Warn that installing vCenter 8.0 U3m or 9.0.2.0200 blocks a later upgrade to VCF 9.1.1, so confirm the customer's upgrade path first. Keep it under 150 words, technical and direct, with a clear call to schedule the patching window this week, and end with one question asking which vCenter version they are running."
   }
 }
