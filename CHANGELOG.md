@@ -1,4 +1,8 @@
 # Changelog
+
+## 2026-11-30
+- Morning briefing: 2 items (VMware by Broadcom, NVIDIA). Archive updated.
+
 ## 2026-11-27
 - Morning briefing: no new updates. Archive updated.
 
