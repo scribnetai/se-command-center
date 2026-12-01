@@ -1,4 +1,6 @@
 # Changelog
+## 2026-12-01
+- Morning briefing: 3 items (Dell Technologies, NVIDIA, Cohesity). Archive updated.
 
 ## 2026-11-30
 - Morning briefing: 2 items (VMware by Broadcom, NVIDIA). Archive updated.
