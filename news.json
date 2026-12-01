@@ -1,28 +1,37 @@
 {
-  "date": "2026-11-30",
-  "updated_at": "2026-11-30T07:16:23-05:00",
+  "date": "2026-12-01",
+  "updated_at": "2026-12-01T07:15:00-05:00",
   "items": [
     {
-      "vendor": "VMware by Broadcom",
-      "title": "VMSA-2026-0011: third critical VMware bundle in a week \u2014 23 CVEs, four rated Critical, including another 9.8 vCenter auth bypass",
-      "summary": "Broadcom published VMSA-2026-0011 on Nov 24, fixing 23 vulnerabilities across ESX, vCenter, Workstation, Fusion, VMware Tools and Avi Load Balancer. The four Critical flaws are CVE-2026-123903 (vCenter Directory Service authentication bypass, CVSS 9.8), CVE-2026-123910 and CVE-2026-123911 (ESX I/O filter service flaws allowing host code execution, both 9.8), and CVE-2026-123912 (XHCI USB controller out-of-bounds write, 9.3 on Workstation/Fusion). Broadcom says CVE-2026-123903 is a distinct bug from CVE-2026-123890, the vCenter auth bypass exploited in the wild by the Armory Castle group since September. No exploitation of these 23 flaws has been stated, and two ESX 9.0.x fixes were still pending at publication.",
-      "why_it_matters": "This is the third 9.8-rated vCenter authentication issue since July, and it landed five days after the exploited CVE-2026-123890 patch \u2014 customers who just patched VMSA-2026-0009 need to patch again. Fixed builds are vCenter 9.1.2 / 9.0.2.0300 / 8.0 U3m and ESX 9.1.2 / 9.0.2 / 8.0 U3m; patches are cumulative. Flag the upgrade gotcha: installing vCenter 8.0 U3m or 9.0.2.0200 blocks a later upgrade to VCF 9.1.1, so check the customer's upgrade path before patching. A strong reason to call every vSphere customer this week.",
-      "url": "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
-      "tag": "cve",
-      "published": "2026-11-24"
+      "vendor": "Dell Technologies",
+      "title": "Dell AI Data Platform adds NVIDIA cuDF GPU acceleration and OpenShell agent-access controls",
+      "summary": "Announced Dec 1 at NVIDIA GTC DC: Dell is adding NVIDIA cuDF acceleration to the Dell AI Data Platform's data engines — cuDF-accelerated Trino in the Data Analytics Engine ships in December 2026, and cuDF-accelerated Apache Spark with Apache Arrow plus a cuDF Router for automatic CPU/GPU job placement follow in the first half of 2027. Dell claims up to 5.84x faster TPC-DS runs in its testing. Separately, the NVIDIA OpenShell Reference Architecture with Dell PowerScale and ObjectScale is available now, giving AI agents policy-governed, audited access to enterprise file and object data. Dell also plans to support NVIDIA Vera RTX PRO and the Reference Architecture for Accelerated Data Processing on PowerEdge servers.",
+      "why_it_matters": "This is the sellable next step of the Dell AI Factory story: GPU-accelerated data prep plus a governance layer for agent access, which is exactly the objection security-conscious customers raise about agentic AI. Trino lands this month so it's quotable now; Spark is H1 2027, so don't let anyone sell it as shipping. The OpenShell integration is the differentiator to lead with against VAST/WEKA-style AI storage pitches — governed agent access, not just fast storage.",
+      "url": "https://www.dell.com/en-us/blog/dell-ai-data-platform-accelerates-enterprise-ai",
+      "tag": "launch",
+      "published": "2026-12-01"
     },
     {
       "vendor": "NVIDIA",
-      "title": "NVIDIA tells Dell and Supermicro to pause AI server shipments to Malaysia, Singapore, Thailand and Indonesia",
-      "summary": "NVIDIA instructed manufacturing partners including Dell and Supermicro to halt AI server shipments to Malaysia, Singapore, Thailand and Indonesia for an unspecified period while it assesses whether regional partners meet U.S. export requirements. The pause follows a Commerce Department (BIS) rule effective Nov 19 that requires a U.S. license for advanced computing hardware bound for those four countries plus Brazil, closing the remote-access loophole Chinese firms used to tap NVIDIA chips from overseas data centers. Dell and Supermicro have told affected customers their orders cannot ship; Singapore's government said Nov 27 it has not confirmed a halt. U.S.-headquartered end users are exempt, subject to reporting.",
-      "why_it_matters": "Any customer with AI infrastructure planned for Southeast Asia faces delayed or blocked deliveries \u2014 lead with the compliance story, not the hardware. Dell's record $132B AI backlog makes allocation questions real, and the 90-day license window for data centers already serving covered customers runs out Feb 17, 2027. Ask APAC-deployed customers whether their sites or end users fall under the new licensing rule before promising ship dates.",
-      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "tag": "competitive",
-      "published": "2026-11-26"
+      "title": "NVIDIA launches Vera RTX PRO Server and widens OpenShell agent governance at GTC DC",
+      "summary": "Announced Dec 1 at GTC Washington, D.C.: the new NVIDIA Vera RTX PRO Server pairs Vera CPUs with RTX PRO 6000 Blackwell Server Edition GPUs, ConnectX-9 SuperNICs and BlueField-4 DPUs, aimed at agentic AI workloads and enterprise knowledge access — NVIDIA claims up to 200x faster performance than x86 CPU-only servers for CUDA-X-accelerated tools, with systems offered by Cisco, Dell Technologies, HPE and Lenovo. NVIDIA-verified agent skills are claimed to improve agent task accuracy by 60%. OpenShell, the open agent runtime now hosted by the CNCF, was adopted by CrowdStrike, Databricks, EY, IBM, Nous Research, Palantir, Perplexity, Rockwell Automation, ServiceNow and Skild AI. Groq 3 LPX is in full production, with CrowdStrike, Cisco, Cloudflare, Fortinet, Palo Alto Networks and TrendAI reporting up to 20x faster agent safety and security models on it.",
+      "why_it_matters": "Two presales angles in one announcement: a new server platform to spec for agent workloads (Dell, HPE, Cisco and Lenovo will all sell it), and OpenShell becoming the de facto governance layer for enterprise agents — with the big security vendors all signing on. When customers ask how to control autonomous agents, OpenShell is now the vendor-neutral answer with real backing, and the Vera RTX PRO Server is the hardware that runs those agent tools locally instead of via cloud APIs.",
+      "url": "https://www.tradingview.com/news/globenewswire:a42f1ad08094b:0-nvidia-and-us-technology-leaders-make-agents-faster-and-safer/",
+      "tag": "launch",
+      "published": "2026-12-01"
+    },
+    {
+      "vendor": "Cohesity",
+      "title": "AWS Backup extends to on-premises and self-managed workloads on Cohesity technology",
+      "summary": "Announced Nov 30 at AWS re:Invent: AWS Backup has expanded beyond fully managed AWS services to protect on-premises workloads and self-managed workloads on Amazon EC2, using Cohesity's data protection technology integrated into AWS Backup. Customers manage those backups alongside their AWS resources in AWS Backup with unified management, governance and recovery. Cohesity also showcased Agent Resilience (protects agent memory, configurations, credentials and guardrails, starting with Amazon Bedrock), cloud application recovery via Cohesity Cloud Rebuild, and sovereign-cloud support through the AWS European Sovereign Cloud.",
+      "why_it_matters": "AWS putting Cohesity's engine inside its own backup service is a major endorsement to use in competitive deals — the hyperscaler's backup brand now runs on Cohesity, not Rubrik. For AWS-heavy customers it also collapses a tooling objection: on-prem protection now lives in the same AWS Backup console they already use. Note Agent Resilience is still select-customers only with GA targeted for end of 2026, so don't quote it as shipping.",
+      "url": "https://www.businesswire.com/news/home/20261130006660/en/",
+      "tag": "launch",
+      "published": "2026-11-30"
     }
   ],
   "prompt_of_the_day": {
     "category": "Customer outreach",
-    "prompt": "Draft a short, urgent customer email about Broadcom's VMware advisory VMSA-2026-0011 (published Nov 24, 2026). It fixes 23 vulnerabilities including four Critical flaws: CVE-2026-123903, a 9.8 CVSS authentication bypass in vCenter's Directory Service; CVE-2026-123910 and CVE-2026-123911, 9.8-rated ESX host code-execution flaws; and CVE-2026-123912, a 9.3 flaw in Workstation/Fusion. Fixed builds are vCenter 9.1.2 / 9.0.2.0300 / 8.0 U3m and ESX 9.1.2 / 9.0.2 / 8.0 U3m. Note this is the second 9.8 vCenter auth bypass in a week \u2014 the previous one, CVE-2026-123890, was exploited in the wild by a suspected China-linked group since September \u2014 so customers who just patched need to patch again. Warn that installing vCenter 8.0 U3m or 9.0.2.0200 blocks a later upgrade to VCF 9.1.1, so confirm the customer's upgrade path first. Keep it under 150 words, technical and direct, with a clear call to schedule the patching window this week, and end with one question asking which vCenter version they are running."
+    "prompt": "Draft a short customer email about Dell's Dec 1, 2026 announcement at NVIDIA GTC DC: the Dell AI Data Platform is adding NVIDIA cuDF GPU acceleration — cuDF-accelerated Trino in the Data Analytics Engine ships in December 2026, and cuDF-accelerated Apache Spark with Apache Arrow plus a cuDF Router for automatic CPU/GPU job placement follow in the first half of 2027 (Dell claims up to 5.84x faster TPC-DS runs in its testing). The NVIDIA OpenShell Reference Architecture with Dell PowerScale and ObjectScale is available now, giving AI agents policy-governed, audited access to enterprise file and object data. Frame it for a customer piloting AI agents: the pitch is governed agent access to their data plus faster data prep, on infrastructure they own. Ask one discovery question about how they currently control what their AI agents can read or change. Keep it under 150 words, technical and direct."
   }
 }
