@@ -1,12 +1,71 @@
 [
   {
+    "date": "2026-12-02",
+    "items": [
+      {
+        "vendor": "HPE",
+        "title": "HPE expands AI Factory with NVIDIA for governed agentic AI: hybrid model routing, CPU agent tier, token metering",
+        "summary": "Announced Dec 1 at NVIDIA GTC DC: HPE Private Cloud AI adds hybrid model routing (Q1 2027) using NVIDIA NeMo Switchyard to route inference across local and frontier models against customer-defined quality, performance and cost criteria, with pre-invocation token-cost estimates, budgets, rate limits and per-workload/team/agent consumption reporting. A dedicated CPU execution tier for AI agents runs on HPE ProLiant DL394 Gen12 powered by NVIDIA Vera, handling orchestration, tool calls and sandboxed code execution so GPUs stay free for token generation. Also new: Alletra Storage MP X10000 for multi-tenant AI on shared infrastructure, NVIDIA Vera RTX PRO Servers by HPE, chat-based agentic AIOps in AI Factory composer, and OpenShell Reference Architecture support. HPE claims Private Cloud AI cuts token costs up to 14x vs public cloud.",
+        "why_it_matters": "This is the governed-agentic-AI pitch in a box: routing, agent permissions, audit records and token economics in one turnkey stack \u2014 exactly the control questions customers raise before moving agents to production. The CPU tier is the sharpest SE angle: it answers 'why am I burning GPU time on tool calls?' Routing lands Q1 2027, so position it as coming, not shipping; the 14x/92% cost claims are HPE's own benchmarks, so make them prove it on the customer's workload mix.",
+        "url": "https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-advances-agentic-ai-with-nvidia-to-give-enterprises-control-over-ai-agents-data-and-token-costs.html",
+        "tag": "launch",
+        "published": "2026-12-01"
+      },
+      {
+        "vendor": "HPE",
+        "title": "HPE adds sovereign cloud controls at Discover Barcelona: air-gapped Private Cloud PC3000, Zerto multitenant recovery",
+        "summary": "Announced Dec 2 at HPE Discover Barcelona: HPE CloudOps Software now extends to sovereign cloud providers, with locally deployed software, reference architectures and operating controls for building cloud services inside defined geographic boundaries (founding members include Aveniq, Cegeka, Cheops, Inetum, Simac IT and Tinext Cloud). HPE Private Cloud PC3000 air-gapped goes GA in January 2027 for fully isolated private cloud across edge and core sites. The latest HPE Zerto Software adds multitenant recovery-as-a-service, HPE Morpheus HVM is validated for Red Hat Enterprise Linux guests, and OpsRamp gains an on-premises deployment option so operational telemetry stays in-country.",
+        "why_it_matters": "Sovereignty is now a full-stack HPE story \u2014 deployment, operations, cost and recovery \u2014 not just data residency, which is the frame regulated and public-sector customers are buying. The air-gapped PC3000 GA date (Jan 2027) is quotable now for pipeline; Zerto multitenant RaaS gives service providers a new managed-recovery offer to sell. Use it to re-open sovereignty conversations where the customer previously settled for 'data stays in-region.'",
+        "url": "https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-strengthens-sovereign-cloud-control-from-deployment-to-recovery.html",
+        "tag": "launch",
+        "published": "2026-12-02"
+      },
+      {
+        "vendor": "CrowdStrike",
+        "title": "CrowdStrike expands AWS collaboration with multi-billion-dollar AI security commitment, passes $5B in Marketplace sales",
+        "summary": "Announced Dec 1 at AWS re:Invent: CrowdStrike and AWS expanded their strategic collaboration with a multi-billion-dollar commitment aligning technology investment and joint go-to-market to secure AI adoption at scale \u2014 CrowdStrike invests more in AWS infrastructure, AWS invests more in the Falcon platform, with AWS as a design partner for Falcon Guardian, CrowdStrike's AI detection and response for AI agents. Separately, CrowdStrike passed $5 billion in cumulative AWS Marketplace sales, adding $3 billion in under two years, and was named AWS Global Security Technology Partner of the Year for the second consecutive year.",
+        "why_it_matters": "Two presales levers: Falcon purchases can burn down a customer's existing AWS commitments, which is the consolidation pitch in AWS-heavy accounts \u2014 and the $5B Marketplace figure is a scale proof point when a customer asks whether Falcon is a safe platform bet. Falcon Guardian's AWS design-partner status also strengthens the agent-security story against Palo Alto's Cortex XDR One. Note the dollar figure is a strategic commitment, not an itemized spend \u2014 don't quote it as a contract value.",
+        "url": "https://www.businesswire.com/news/home/20261130054222/en/CrowdStrike-Surpasses-%245-Billion-in-AWS-Marketplace-Sales",
+        "tag": "competitive",
+        "published": "2026-12-01"
+      },
+      {
+        "vendor": "Rubrik",
+        "title": "Rubrik unveils identity-based Blast Radius Investigation for AWS",
+        "summary": "Announced Dec 1 at AWS re:Invent: Rubrik Blast Radius Investigation for AWS, delivered through Rubrik AI, starts from a compromised identity to map which AWS resources were tampered with or reconfigured, identifies the last clean restore point before the first malicious change, and generates a guided, step-by-step recovery plan (including security groups, bucket policies and encryption settings) that teams review and approve before execution. Rubrik positions it against manual log-stitching across disconnected tools. Expected to be generally available in the coming months.",
+        "why_it_matters": "Identity is the attack path customers actually suffer now \u2014 attackers log in rather than break in \u2014 so an identity-scoped blast radius is a sharper incident-response story than generic anomaly detection. It is also the named version of the blast-radius bundle Rubrik teased as not-yet-GA with Autonomous Business Recovery in November, so track it as one capability maturing, not two. Not GA yet: don't let it be sold as shipping, and ask Cohesity to show its equivalent identity-scoping story for AWS.",
+        "url": "https://www.businesswire.com/news/home/20261201578926/en/Rubrik-Unveils-Blast-Radius-Investigation-for-AWS",
+        "tag": "launch",
+        "published": "2026-12-01"
+      },
+      {
+        "vendor": "Fortinet",
+        "title": "Fortinet launches FortiAIGate-as-a-Service, previews FortiAppSec Cloud traffic intelligence, ties FortiSASE to AWS VPC SSE",
+        "summary": "Announced Dec 1 at AWS re:Invent: FortiAIGate-as-a-Service delivers the guardrails, usage policies and spend controls of self-hosted FortiAIGate \u2014 blocking prompt injection and jailbreaks, preventing leaks of 35 types of sensitive data, capping spend by org, workspace, project and user \u2014 as a cloud service with no infrastructure to deploy or manage. Self-hosted FortiAIGate is scheduled for AWS Marketplace in Q4 2026; the as-a-service version is expected in early Q1 2027. Fortinet also previewed FortiAppSec Cloud traffic intelligence for coordinated attacks on web apps and APIs, and integrated FortiSASE with Amazon VPC SSE connect for simpler secure cloud access.",
+        "why_it_matters": "AI guardrails as a managed service removes the deployment objection that has slowed FortiAIGate adoption \u2014 customers who wouldn't self-host a gateway can now buy the same controls through Marketplace. The spend caps by project/user are the hook for customers worried about runaway agent token bills. Timeline discipline matters: the as-a-service version is early Q1 2027, so it's a roadmap conversation today, and the traffic-intelligence piece is only a preview with no date.",
+        "url": "https://kbi.media/press-release/fortinet-advances-ai-and-cloud-security/",
+        "tag": "launch",
+        "published": "2026-12-01"
+      },
+      {
+        "vendor": "Cisco",
+        "title": "Cisco nginx advisory updated to v1.8 (Dec 1): ISE, NX-OS, Catalyst Center confirmed affected; IOS XR cleared",
+        "summary": "Cisco revised advisory cisco-sa-nginx-nov-2026-e8jska2s to v1.8 on Dec 1 (still Interim, High, CVSS 8.1). ISE, standalone NX-OS, Catalyst Center, UCS Director and Nexus 7000 are confirmed affected; IOS XR is now listed as not affected and no product remains under investigation. The advisory covers five nginx CVEs (CVE-2026-113425, CVE-2026-121810, CVE-2026-123007, CVE-2026-123633, CVE-2026-123634) that can lead to remote code execution via the mail proxy, HTTP/2, HTTP/3 and resolver components. v1.8 also filled in fixed-release dates for several products.",
+        "why_it_matters": "The affected-product list is now settled enough to act on: ISE and Catalyst Center in the estate means patch planning starts now, and IOS XR shops can stand down. Fixed releases are dated for several products, so the conversation moves from 'are we affected?' to 'which release and when?' \u2014 and because the advisory is still Interim, keep watching for further product additions.",
+        "url": "https://jdneer.com/blog/cisco-nginx-advisory-ise-nxos-catalyst-center",
+        "tag": "cve",
+        "published": "2026-12-01"
+      }
+    ]
+  },
+  {
     "date": "2026-12-01",
     "items": [
       {
         "vendor": "Dell Technologies",
         "title": "Dell AI Data Platform adds NVIDIA cuDF GPU acceleration and OpenShell agent-access controls",
-        "summary": "Announced Dec 1 at NVIDIA GTC DC: Dell is adding NVIDIA cuDF acceleration to the Dell AI Data Platform's data engines — cuDF-accelerated Trino in the Data Analytics Engine ships in December 2026, and cuDF-accelerated Apache Spark with Apache Arrow plus a cuDF Router for automatic CPU/GPU job placement follow in the first half of 2027. Dell claims up to 5.84x faster TPC-DS runs in its testing. Separately, the NVIDIA OpenShell Reference Architecture with Dell PowerScale and ObjectScale is available now, giving AI agents policy-governed, audited access to enterprise file and object data. Dell also plans to support NVIDIA Vera RTX PRO and the Reference Architecture for Accelerated Data Processing on PowerEdge servers.",
-        "why_it_matters": "This is the sellable next step of the Dell AI Factory story: GPU-accelerated data prep plus a governance layer for agent access, which is exactly the objection security-conscious customers raise about agentic AI. Trino lands this month so it's quotable now; Spark is H1 2027, so don't let anyone sell it as shipping. The OpenShell integration is the differentiator to lead with against VAST/WEKA-style AI storage pitches — governed agent access, not just fast storage.",
+        "summary": "Announced Dec 1 at NVIDIA GTC DC: Dell is adding NVIDIA cuDF acceleration to the Dell AI Data Platform's data engines \u2014 cuDF-accelerated Trino in the Data Analytics Engine ships in December 2026, and cuDF-accelerated Apache Spark with Apache Arrow plus a cuDF Router for automatic CPU/GPU job placement follow in the first half of 2027. Dell claims up to 5.84x faster TPC-DS runs in its testing. Separately, the NVIDIA OpenShell Reference Architecture with Dell PowerScale and ObjectScale is available now, giving AI agents policy-governed, audited access to enterprise file and object data. Dell also plans to support NVIDIA Vera RTX PRO and the Reference Architecture for Accelerated Data Processing on PowerEdge servers.",
+        "why_it_matters": "This is the sellable next step of the Dell AI Factory story: GPU-accelerated data prep plus a governance layer for agent access, which is exactly the objection security-conscious customers raise about agentic AI. Trino lands this month so it's quotable now; Spark is H1 2027, so don't let anyone sell it as shipping. The OpenShell integration is the differentiator to lead with against VAST/WEKA-style AI storage pitches \u2014 governed agent access, not just fast storage.",
         "url": "https://www.dell.com/en-us/blog/dell-ai-data-platform-accelerates-enterprise-ai",
         "tag": "launch",
         "published": "2026-12-01"
@@ -14,8 +73,8 @@
       {
         "vendor": "NVIDIA",
         "title": "NVIDIA launches Vera RTX PRO Server and widens OpenShell agent governance at GTC DC",
-        "summary": "Announced Dec 1 at GTC Washington, D.C.: the new NVIDIA Vera RTX PRO Server pairs Vera CPUs with RTX PRO 6000 Blackwell Server Edition GPUs, ConnectX-9 SuperNICs and BlueField-4 DPUs, aimed at agentic AI workloads and enterprise knowledge access — NVIDIA claims up to 200x faster performance than x86 CPU-only servers for CUDA-X-accelerated tools, with systems offered by Cisco, Dell Technologies, HPE and Lenovo. NVIDIA-verified agent skills are claimed to improve agent task accuracy by 60%. OpenShell, the open agent runtime now hosted by the CNCF, was adopted by CrowdStrike, Databricks, EY, IBM, Nous Research, Palantir, Perplexity, Rockwell Automation, ServiceNow and Skild AI. Groq 3 LPX is in full production, with CrowdStrike, Cisco, Cloudflare, Fortinet, Palo Alto Networks and TrendAI reporting up to 20x faster agent safety and security models on it.",
-        "why_it_matters": "Two presales angles in one announcement: a new server platform to spec for agent workloads (Dell, HPE, Cisco and Lenovo will all sell it), and OpenShell becoming the de facto governance layer for enterprise agents — with the big security vendors all signing on. When customers ask how to control autonomous agents, OpenShell is now the vendor-neutral answer with real backing, and the Vera RTX PRO Server is the hardware that runs those agent tools locally instead of via cloud APIs.",
+        "summary": "Announced Dec 1 at GTC Washington, D.C.: the new NVIDIA Vera RTX PRO Server pairs Vera CPUs with RTX PRO 6000 Blackwell Server Edition GPUs, ConnectX-9 SuperNICs and BlueField-4 DPUs, aimed at agentic AI workloads and enterprise knowledge access \u2014 NVIDIA claims up to 200x faster performance than x86 CPU-only servers for CUDA-X-accelerated tools, with systems offered by Cisco, Dell Technologies, HPE and Lenovo. NVIDIA-verified agent skills are claimed to improve agent task accuracy by 60%. OpenShell, the open agent runtime now hosted by the CNCF, was adopted by CrowdStrike, Databricks, EY, IBM, Nous Research, Palantir, Perplexity, Rockwell Automation, ServiceNow and Skild AI. Groq 3 LPX is in full production, with CrowdStrike, Cisco, Cloudflare, Fortinet, Palo Alto Networks and TrendAI reporting up to 20x faster agent safety and security models on it.",
+        "why_it_matters": "Two presales angles in one announcement: a new server platform to spec for agent workloads (Dell, HPE, Cisco and Lenovo will all sell it), and OpenShell becoming the de facto governance layer for enterprise agents \u2014 with the big security vendors all signing on. When customers ask how to control autonomous agents, OpenShell is now the vendor-neutral answer with real backing, and the Vera RTX PRO Server is the hardware that runs those agent tools locally instead of via cloud APIs.",
         "url": "https://www.tradingview.com/news/globenewswire:a42f1ad08094b:0-nvidia-and-us-technology-leaders-make-agents-faster-and-safer/",
         "tag": "launch",
         "published": "2026-12-01"
@@ -24,7 +83,7 @@
         "vendor": "Cohesity",
         "title": "AWS Backup extends to on-premises and self-managed workloads on Cohesity technology",
         "summary": "Announced Nov 30 at AWS re:Invent: AWS Backup has expanded beyond fully managed AWS services to protect on-premises workloads and self-managed workloads on Amazon EC2, using Cohesity's data protection technology integrated into AWS Backup. Customers manage those backups alongside their AWS resources in AWS Backup with unified management, governance and recovery. Cohesity also showcased Agent Resilience (protects agent memory, configurations, credentials and guardrails, starting with Amazon Bedrock), cloud application recovery via Cohesity Cloud Rebuild, and sovereign-cloud support through the AWS European Sovereign Cloud.",
-        "why_it_matters": "AWS putting Cohesity's engine inside its own backup service is a major endorsement to use in competitive deals — the hyperscaler's backup brand now runs on Cohesity, not Rubrik. For AWS-heavy customers it also collapses a tooling objection: on-prem protection now lives in the same AWS Backup console they already use. Note Agent Resilience is still select-customers only with GA targeted for end of 2026, so don't quote it as shipping.",
+        "why_it_matters": "AWS putting Cohesity's engine inside its own backup service is a major endorsement to use in competitive deals \u2014 the hyperscaler's backup brand now runs on Cohesity, not Rubrik. For AWS-heavy customers it also collapses a tooling objection: on-prem protection now lives in the same AWS Backup console they already use. Note Agent Resilience is still select-customers only with GA targeted for end of 2026, so don't quote it as shipping.",
         "url": "https://www.businesswire.com/news/home/20261130006660/en/",
         "tag": "launch",
         "published": "2026-11-30"
@@ -36,9 +95,9 @@
     "items": [
       {
         "vendor": "VMware by Broadcom",
-        "title": "VMSA-2026-0011: third critical VMware bundle in a week — 23 CVEs, four rated Critical, including another 9.8 vCenter auth bypass",
+        "title": "VMSA-2026-0011: third critical VMware bundle in a week \u2014 23 CVEs, four rated Critical, including another 9.8 vCenter auth bypass",
         "summary": "Broadcom published VMSA-2026-0011 on Nov 24, fixing 23 vulnerabilities across ESX, vCenter, Workstation, Fusion, VMware Tools and Avi Load Balancer. The four Critical flaws are CVE-2026-123903 (vCenter Directory Service authentication bypass, CVSS 9.8), CVE-2026-123910 and CVE-2026-123911 (ESX I/O filter service flaws allowing host code execution, both 9.8), and CVE-2026-123912 (XHCI USB controller out-of-bounds write, 9.3 on Workstation/Fusion). Broadcom says CVE-2026-123903 is a distinct bug from CVE-2026-123890, the vCenter auth bypass exploited in the wild by the Armory Castle group since September. No exploitation of these 23 flaws has been stated, and two ESX 9.0.x fixes were still pending at publication.",
-        "why_it_matters": "This is the third 9.8-rated vCenter authentication issue since July, and it landed five days after the exploited CVE-2026-123890 patch — customers who just patched VMSA-2026-0009 need to patch again. Fixed builds are vCenter 9.1.2 / 9.0.2.0300 / 8.0 U3m and ESX 9.1.2 / 9.0.2 / 8.0 U3m; patches are cumulative. Flag the upgrade gotcha: installing vCenter 8.0 U3m or 9.0.2.0200 blocks a later upgrade to VCF 9.1.1, so check the customer's upgrade path before patching. A strong reason to call every vSphere customer this week.",
+        "why_it_matters": "This is the third 9.8-rated vCenter authentication issue since July, and it landed five days after the exploited CVE-2026-123890 patch \u2014 customers who just patched VMSA-2026-0009 need to patch again. Fixed builds are vCenter 9.1.2 / 9.0.2.0300 / 8.0 U3m and ESX 9.1.2 / 9.0.2 / 8.0 U3m; patches are cumulative. Flag the upgrade gotcha: installing vCenter 8.0 U3m or 9.0.2.0200 blocks a later upgrade to VCF 9.1.1, so check the customer's upgrade path before patching. A strong reason to call every vSphere customer this week.",
         "url": "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
         "tag": "cve",
         "published": "2026-11-24"
@@ -47,7 +106,7 @@
         "vendor": "NVIDIA",
         "title": "NVIDIA tells Dell and Supermicro to pause AI server shipments to Malaysia, Singapore, Thailand and Indonesia",
         "summary": "NVIDIA instructed manufacturing partners including Dell and Supermicro to halt AI server shipments to Malaysia, Singapore, Thailand and Indonesia for an unspecified period while it assesses whether regional partners meet U.S. export requirements. The pause follows a Commerce Department (BIS) rule effective Nov 19 that requires a U.S. license for advanced computing hardware bound for those four countries plus Brazil, closing the remote-access loophole Chinese firms used to tap NVIDIA chips from overseas data centers. Dell and Supermicro have told affected customers their orders cannot ship; Singapore's government said Nov 27 it has not confirmed a halt. U.S.-headquartered end users are exempt, subject to reporting.",
-        "why_it_matters": "Any customer with AI infrastructure planned for Southeast Asia faces delayed or blocked deliveries — lead with the compliance story, not the hardware. Dell's record $132B AI backlog makes allocation questions real, and the 90-day license window for data centers already serving covered customers runs out Feb 17, 2027. Ask APAC-deployed customers whether their sites or end users fall under the new licensing rule before promising ship dates.",
+        "why_it_matters": "Any customer with AI infrastructure planned for Southeast Asia faces delayed or blocked deliveries \u2014 lead with the compliance story, not the hardware. Dell's record $132B AI backlog makes allocation questions real, and the 90-day license window for data centers already serving covered customers runs out Feb 17, 2027. Ask APAC-deployed customers whether their sites or end users fall under the new licensing rule before promising ship dates.",
         "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
         "tag": "competitive",
         "published": "2026-11-26"
@@ -79,7 +138,7 @@
         "vendor": "CrowdStrike",
         "title": "CrowdStrike to acquire Zscaler in $43.9B all-stock deal, adding Zero Trust network security to Falcon",
         "summary": "CrowdStrike announced a definitive agreement to acquire Zscaler in an all-stock transaction valued at approximately $43.9 billion, with Zscaler shareholders receiving 1.135 CrowdStrike shares per share. The deal folds Zscaler's Zero Trust Exchange and SASE into the Falcon platform, creating a combined company with over $10 billion in ARR. Closing is expected in the second half of CrowdStrike's fiscal 2028, pending shareholder and regulatory approval; both companies operate independently until then.",
-        "why_it_matters": "This is the biggest platform-consolidation move in security this year and it directly changes SE conversations: CrowdStrike can now pitch endpoint plus network (ZTNA/SASE) on one platform, narrowing Palo Alto's native-network edge, while Zscaler customers should expect a Falcon Flex contracting story long before any shipped integration. Expect every SSE and XDR incumbent to reframe their roadmap against it this week — ask customers evaluating SASE or XDR consolidation how a combined Falcon-plus-Zero-Trust-Exchange roadmap changes their shortlist, and don't let anyone sell the integration as done before close.",
+        "why_it_matters": "This is the biggest platform-consolidation move in security this year and it directly changes SE conversations: CrowdStrike can now pitch endpoint plus network (ZTNA/SASE) on one platform, narrowing Palo Alto's native-network edge, while Zscaler customers should expect a Falcon Flex contracting story long before any shipped integration. Expect every SSE and XDR incumbent to reframe their roadmap against it this week \u2014 ask customers evaluating SASE or XDR consolidation how a combined Falcon-plus-Zero-Trust-Exchange roadmap changes their shortlist, and don't let anyone sell the integration as done before close.",
         "url": "https://techcrunch.com/2026/11/23/crowdstrike-to-acquire-zscaler-for-44-billion/",
         "tag": "competitive",
         "published": "2026-11-23"
@@ -88,7 +147,7 @@
         "vendor": "Nutanix",
         "title": "Nutanix CEO Rajiv Ramaswami to step down; Q1 FY27 beats with ARR up 15% to $2.63B",
         "summary": "Nutanix announced its board is working with CEO Rajiv Ramaswami to recruit his successor; he will step down once a successor starts, or by April 30, 2027 at the latest, then serve as an advisor through September 2027. Alongside the news, Nutanix reported Q1 fiscal 2027 revenue of $772.4 million (up 15%) and ARR of $2.63 billion (up 15%), with record 32.1% non-GAAP operating margin, and confirmed the Ryax Technologies acquisition closed to add GPU scheduling to its Kubernetes and enterprise AI products.",
-        "why_it_matters": "Leadership transitions at a key VMware alternative are a presales signal, not just governance news: expect competitors to probe Nutanix roadmap continuity in deals, and expect Nutanix reps to lean on the strong quarter and the AI-platform story (Ryax GPU scheduling, external-storage support) to steady accounts. For VMware displacement conversations, the succession is a question to ask about, not a conclusion — Ramaswami stays until a successor is in place.",
+        "why_it_matters": "Leadership transitions at a key VMware alternative are a presales signal, not just governance news: expect competitors to probe Nutanix roadmap continuity in deals, and expect Nutanix reps to lean on the strong quarter and the AI-platform story (Ryax GPU scheduling, external-storage support) to steady accounts. For VMware displacement conversations, the succession is a question to ask about, not a conclusion \u2014 Ramaswami stays until a successor is in place.",
         "url": "https://www.globenewswire.com/news-release/2026/11/24/3409862/0/en/nutanix-reports-first-quarter-fiscal-2027-financial-results.html",
         "tag": "competitive",
         "published": "2026-11-24"
@@ -96,8 +155,8 @@
       {
         "vendor": "Dell Technologies",
         "title": "PowerMaxOS 10.5 adds MCP conversational management, up to 29% higher IOPS, and Cyber Detect ransomware scans",
-        "summary": "Dell released PowerMaxOS 10.5, available now as a non-disruptive upgrade at no extra charge under an active support contract. It adds Model Context Protocol-based conversational management (ask about capacity and performance in plain language via ChatGPT, Claude, or Gemini — query-only, admins keep control of changes), cache-aware PowerPath multipathing with up to 29% higher IOPS on cache-hit random reads, and Cyber Detect ransomware scanning of immutable snapshots with a claimed 99.99% detection confidence. Cyber Detect needs a separate license and a supported PowerEdge server.",
-        "why_it_matters": "A concrete refresh and competitive talking point for high-end storage deals: the MCP management layer is a genuine differentiator for AI-ops-minded customers, and Cyber Detect answers the 'prove the last clean copy' question in recovery conversations. Note the caveats in discovery — the MCP piece ships later this year, Cyber Detect is separately licensed, and the 29% IOPS figure is a cache-hit random-read workload on a PowerMax 8500.",
+        "summary": "Dell released PowerMaxOS 10.5, available now as a non-disruptive upgrade at no extra charge under an active support contract. It adds Model Context Protocol-based conversational management (ask about capacity and performance in plain language via ChatGPT, Claude, or Gemini \u2014 query-only, admins keep control of changes), cache-aware PowerPath multipathing with up to 29% higher IOPS on cache-hit random reads, and Cyber Detect ransomware scanning of immutable snapshots with a claimed 99.99% detection confidence. Cyber Detect needs a separate license and a supported PowerEdge server.",
+        "why_it_matters": "A concrete refresh and competitive talking point for high-end storage deals: the MCP management layer is a genuine differentiator for AI-ops-minded customers, and Cyber Detect answers the 'prove the last clean copy' question in recovery conversations. Note the caveats in discovery \u2014 the MCP piece ships later this year, Cyber Detect is separately licensed, and the 29% IOPS figure is a cache-hit random-read workload on a PowerMax 8500.",
         "url": "https://chipdispatch.com/articles/dell-puts-powermax-on-the-chatbot-diet-mcp-29-iops-99-99-malware-scan",
         "tag": "launch",
         "published": "2026-11-23"
@@ -106,7 +165,7 @@
         "vendor": "Cisco",
         "title": "Cisco updates nginx advisory (Nov 24): critical nginx RCE flaws, proof-of-concept code available",
         "summary": "Cisco updated its November 2026 nginx advisory to version 1.3 on November 24, covering five CVEs in nginx (CVE-2026-113425, CVE-2026-121810, CVE-2026-123007, CVE-2026-123633, CVE-2026-123634) that can lead to remote code execution, fixed in nginx 1.31.9 (mainline) and 1.30.7 (stable). Cisco is still investigating which products are affected; Vulnerability Management (formerly Kenna.VM) and Webex Assistant for Meetings are confirmed affected. Proof-of-concept exploit code is available, and the advisory's severity rating was revised from Critical to High.",
-        "why_it_matters": "nginx is embedded widely enough that this is a 'check your estate' advisory, not a single-product patch: ask customers running Cisco collaboration and security products which ones embed nginx and whether they are on the fixed releases. The PoC availability plus the still-open affected-products list means this advisory will keep growing — treat it as a standing item to re-check, and use it as a reason to inventory Cisco products that bundle third-party components.",
+        "why_it_matters": "nginx is embedded widely enough that this is a 'check your estate' advisory, not a single-product patch: ask customers running Cisco collaboration and security products which ones embed nginx and whether they are on the fixed releases. The PoC availability plus the still-open affected-products list means this advisory will keep growing \u2014 treat it as a standing item to re-check, and use it as a reason to inventory Cisco products that bundle third-party components.",
         "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s",
         "tag": "cve",
         "published": "2026-11-24"
@@ -114,8 +173,8 @@
       {
         "vendor": "NVIDIA",
         "title": "Huang: Vera Rubin platform to generate $40B revenue per gigawatt, up from $25B on Grace Blackwell",
-        "summary": "NVIDIA CEO Jensen Huang said the next-generation Vera Rubin platform will generate about $40 billion in revenue per gigawatt of compute, up from roughly $25 billion per gigawatt on the Grace Blackwell platform — a 60% increase driven by higher GPU pricing and expanded CPU and networking content. Morgan Stanley estimates a Vera Rubin VR200 rack at roughly $7.8 million, up from about $3.99 million for a GB300 rack. Vera Rubin has been shipping since August.",
-        "why_it_matters": "A useful number for AI infrastructure sizing and ROI conversations: NVIDIA is explicitly monetizing more per gigawatt, which means customers should expect higher per-rack pricing even as performance per watt improves. Use it to frame total-cost discussions for AI factory builds — the platform economics are moving upmarket, and per-rack capex assumptions from the Blackwell era will understate Rubin-era budgets.",
+        "summary": "NVIDIA CEO Jensen Huang said the next-generation Vera Rubin platform will generate about $40 billion in revenue per gigawatt of compute, up from roughly $25 billion per gigawatt on the Grace Blackwell platform \u2014 a 60% increase driven by higher GPU pricing and expanded CPU and networking content. Morgan Stanley estimates a Vera Rubin VR200 rack at roughly $7.8 million, up from about $3.99 million for a GB300 rack. Vera Rubin has been shipping since August.",
+        "why_it_matters": "A useful number for AI infrastructure sizing and ROI conversations: NVIDIA is explicitly monetizing more per gigawatt, which means customers should expect higher per-rack pricing even as performance per watt improves. Use it to frame total-cost discussions for AI factory builds \u2014 the platform economics are moving upmarket, and per-rack capex assumptions from the Blackwell era will understate Rubin-era budgets.",
         "url": "https://www.fool.com/investing/2026/11/25/jensen-huang-says-nvidias-next-gen-vera-rubin-chip/",
         "tag": "competitive",
         "published": "2026-11-25"
@@ -152,7 +211,7 @@
         "vendor": "CrowdStrike",
         "title": "CrowdStrike to acquire Zscaler in $43.9B all-stock deal, adding network security to the Falcon platform",
         "summary": "CrowdStrike announced a definitive agreement to acquire Zscaler in an all-stock transaction valued at approximately $43.9 billion. Zscaler shareholders receive 1.135 CrowdStrike shares per share (about $260.41, a 34% premium). The deal brings Zscaler's Zero Trust Exchange and SASE portfolio onto the Falcon platform, with Zscaler's $3.9B ARR and roughly 8,000 customers CrowdStrike doesn't yet have; the combined company is expected to start with more than $10B in ARR. Zscaler CEO Jay Chaudhry will run the Zscaler business and join CrowdStrike's board. The transaction is expected to close in the second half of CrowdStrike's fiscal 2028, pending shareholder and regulatory approval; both companies operate independently until then.",
-        "why_it_matters": "This is the biggest platform-consolidation move in security in years: the endpoint leader is buying the SSE leader, directly answering Palo Alto Networks' platformization pitch. Expect CrowdStrike reps to lead with 'one platform, one data layer, one Falcon Flex contract' and Zscaler's 50%-of-the-Fortune-500 footprint. Until close it's a roadmap story, not a shipped integration — customers should not be told the products are already unified, and Zscaler renewals in the interim stay on Zscaler paper.",
+        "why_it_matters": "This is the biggest platform-consolidation move in security in years: the endpoint leader is buying the SSE leader, directly answering Palo Alto Networks' platformization pitch. Expect CrowdStrike reps to lead with 'one platform, one data layer, one Falcon Flex contract' and Zscaler's 50%-of-the-Fortune-500 footprint. Until close it's a roadmap story, not a shipped integration \u2014 customers should not be told the products are already unified, and Zscaler renewals in the interim stay on Zscaler paper.",
         "url": "https://www.businesswire.com/news/home/20261123522174/en/CrowdStrike-to-Acquire-Zscaler-Bringing-Network-Security-and-Zero-Trust-to-the-Falcon-Platform",
         "tag": "competitive",
         "published": "2026-11-23"
@@ -161,7 +220,7 @@
         "vendor": "CrowdStrike",
         "title": "CrowdStrike Q3 FY27: record $419M net new ARR, ARR up 27% to $6.26B; Falcon Guardian crosses $100M ARR in year one",
         "summary": "CrowdStrike reported fiscal Q3 2027 results alongside the Zscaler deal: total revenue of $1.58B (up 28%), ending ARR of $6.26B (up 27%), and record net new ARR of $419M. Falcon Guardian, its AI-agent security offering, crossed $100M in ARR in its first year. The quarter also included the Fiddler and Dreadnode AI-security acquisitions and expanded partnerships with Anthropic and OpenAI. CrowdStrike raised its FY27 net new ARR growth guidance by 1,060 basis points to 45% at the midpoint.",
-        "why_it_matters": "Falcon Guardian crossing $100M ARR in its first year is a concrete proof point that AI-agent security is now a real budget line, not a roadmap slide — useful when a customer asks whether anyone is actually buying agent security. The record net new ARR also gives CrowdStrike reps a momentum story to pair with the Zscaler acquisition in competitive deals against Palo Alto Networks.",
+        "why_it_matters": "Falcon Guardian crossing $100M ARR in its first year is a concrete proof point that AI-agent security is now a real budget line, not a roadmap slide \u2014 useful when a customer asks whether anyone is actually buying agent security. The record net new ARR also gives CrowdStrike reps a momentum story to pair with the Zscaler acquisition in competitive deals against Palo Alto Networks.",
         "url": "https://www.morningstar.com/news/business-wire/20261123147150/crowdstrike-reports-third-quarter-fiscal-year-2027-financial-results",
         "tag": "competitive",
         "published": "2026-11-23"
@@ -175,7 +234,7 @@
         "vendor": "VMware by Broadcom",
         "title": "Critical vCenter auth bypass CVE-2026-123890 was exploited by espionage group months before the patch",
         "summary": "Broadcom patched a CVSS 9.8 authentication bypass in the VMware Directory Service (CVE-2026-123890) that lets an attacker with network access bypass authentication and gain unauthorized vCenter access. Google Threat Intelligence links exploitation to the ARMORY CASTLE espionage group, which used the flaw in early September with a tool called BONESAW to create admin accounts, extract the directory database, and forge SAML tokens. Fixes are vCenter 8.0 U3m, 9.0.2.0200, and 9.1.1.0200; there is no workaround, and vCenter 7.0 extended-support customers must contact Broadcom.",
-        "why_it_matters": "vCenter is the control plane for the whole virtual estate, so a compromised vCenter is a compromised cluster. Any customer with vCenter reachable beyond a trusted admin network needs the patch plus a compromise review for rogue admin accounts and unusual directory activity — this was exploited in the wild for ~2 months before the fix landed.",
+        "why_it_matters": "vCenter is the control plane for the whole virtual estate, so a compromised vCenter is a compromised cluster. Any customer with vCenter reachable beyond a trusted admin network needs the patch plus a compromise review for rogue admin accounts and unusual directory activity \u2014 this was exploited in the wild for ~2 months before the fix landed.",
         "url": "https://www.isec.news/2026/11/20/broadcom-patches-vmware-vcenter-flaw-exploited-by-espionage-group/",
         "tag": "cve",
         "published": "2026-11-19"
@@ -184,7 +243,7 @@
         "vendor": "Cisco",
         "title": "Critical Expressway flaw CVE-2026-76466 now exploited in the wild, a month after the fix",
         "summary": "Russian security firm F6 reports the first confirmed exploitation of CVE-2026-76466, a CVSS 9.8 unauthenticated root RCE in clustered Cisco Expressway Core/Edge, used to breach a Russian organization through two internet-facing Expressway servers shortly after a public exploit appeared. The fix is Expressway X15.5.20; X14 and earlier have no in-place fix and must upgrade. Cisco's October 21 advisory still says it knows of no malicious use and has not been revised. F6 recommends blocking TCP 4371/4372 except from trusted cluster nodes if patching is not immediate.",
-        "why_it_matters": "Expressway is edge-facing by design, so unpatched clustered deployments are directly reachable. This is the second Cisco edge flaw in a week to go from patch to active exploitation — customers who deferred the October fix now have a live-exploit reason to move, and X14 estates face an upgrade, not a patch.",
+        "why_it_matters": "Expressway is edge-facing by design, so unpatched clustered deployments are directly reachable. This is the second Cisco edge flaw in a week to go from patch to active exploitation \u2014 customers who deferred the October fix now have a live-exploit reason to move, and X14 estates face an upgrade, not a patch.",
         "url": "https://www.kbytechnologies.com/news-security/cisco-expressway-cve-2026-76466-exploited-f6-november-2026",
         "tag": "cve",
         "published": "2026-11-19"
@@ -193,7 +252,7 @@
         "vendor": "Cisco",
         "title": "Qumulo and Cisco pair storage-layer ransomware detection with Hypershield network isolation",
         "summary": "Qumulo and Cisco announced a joint ransomware defense solution pairing Qumulo NeuralProtect with Cisco Hypershield and N9300 Series Smart Switches. NeuralProtect scans file writes in real time and, on detection, locks snapshots at the storage layer and signals Hypershield, which pushes updated L4 microsegmentation policy to the N9300 switches to isolate the source host at line rate. Available now through Qumulo, Cisco, and channel partners.",
-        "why_it_matters": "This is a credible storage-plus-network ransomware story for Cisco/Hypershield accounts: detection where the data lives, containment enforced in the fabric without a separate appliance. Useful as a Hypershield attach conversation in Qumulo shops — and a competitive answer where customers ask how Cisco counters storage-vendor ransomware detection.",
+        "why_it_matters": "This is a credible storage-plus-network ransomware story for Cisco/Hypershield accounts: detection where the data lives, containment enforced in the fabric without a separate appliance. Useful as a Hypershield attach conversation in Qumulo shops \u2014 and a competitive answer where customers ask how Cisco counters storage-vendor ransomware detection.",
         "url": "https://www.businesswire.com/news/home/20261119996793/en/Qumulo-and-Cisco-Turn-Storage-and-Network-Into-a-Unified-Ransomware-Defense",
         "tag": "launch",
         "published": "2026-11-19"
@@ -216,7 +275,7 @@
         "vendor": "Rubrik",
         "title": "Rubrik launches DevOps Protection with cyber recovery for Azure DevOps and GitHub",
         "summary": "Rubrik announced Nov 18 cyber recovery capabilities for Microsoft Azure DevOps and GitHub. DevOps Protection Enterprise Edition connects anomaly detection (baselining GitHub and Azure DevOps audit logs against backup metadata), blast-radius investigation across repositories, commits, pipelines, workflows, pull requests and settings, and surgical recovery of only the attacker's changes from air-gapped, immutable backups. General availability is expected in the coming months. Foundation Edition now also backs up broader collaboration metadata including issues, boards, wikis, packages and organization settings.",
-        "why_it_matters": "Source code is now an explicit cyber-recovery workload: a stolen token or poisoned dependency can spread across thousands of repos before anyone notices, and native platform history is not a recovery plan. Note the timing — Cohesity previewed GitHub/Azure DevOps protection six days earlier (Nov 12), so both vendors are racing to the same DevOps buyer and both are pre-GA; the differentiator to probe is the investigation workflow, not the backup itself.",
+        "why_it_matters": "Source code is now an explicit cyber-recovery workload: a stolen token or poisoned dependency can spread across thousands of repos before anyone notices, and native platform history is not a recovery plan. Note the timing \u2014 Cohesity previewed GitHub/Azure DevOps protection six days earlier (Nov 12), so both vendors are racing to the same DevOps buyer and both are pre-GA; the differentiator to probe is the investigation workflow, not the backup itself.",
         "url": "https://cxotoday.com/media-coverage/rubrik-introduces-devops-protection-with-cyber-recovery-for-microsoft-azure-devops-and-github/",
         "tag": "launch",
         "published": "2026-11-18"
@@ -242,8 +301,8 @@
       {
         "vendor": "Fortinet",
         "title": "Access broker selling 500+ stolen FortiGate SSL VPN logins; no new FortiGate flaw involved",
-        "summary": "Security researchers reported Nov 17 on a Russian-speaking access broker (tcherber) selling corporate network access via more than 500 stolen or guessed FortiGate SSL VPN credentials, alongside an automated Go toolkit for VPN login and internal reconnaissance and Rust tooling including a stealer, hidden-desktop implant and ENIGMA ransomware. The operator's control panel showed 178 active infected machines and was still live when examined. There is no new FortiGate vulnerability here — the way in is weak and reused VPN credentials.",
-        "why_it_matters": "This is a credential-hygiene story, not a patch story: FortiGate SSL VPN customers without MFA and without credential auditing are the target set, and the fix is entirely within the customer's control today. Use it in security reviews to push MFA on every SSL VPN, a credential audit, and failed-login monitoring — and to position FortiToken or SAML-backed VPN auth where password-only logins still exist.",
+        "summary": "Security researchers reported Nov 17 on a Russian-speaking access broker (tcherber) selling corporate network access via more than 500 stolen or guessed FortiGate SSL VPN credentials, alongside an automated Go toolkit for VPN login and internal reconnaissance and Rust tooling including a stealer, hidden-desktop implant and ENIGMA ransomware. The operator's control panel showed 178 active infected machines and was still live when examined. There is no new FortiGate vulnerability here \u2014 the way in is weak and reused VPN credentials.",
+        "why_it_matters": "This is a credential-hygiene story, not a patch story: FortiGate SSL VPN customers without MFA and without credential auditing are the target set, and the fix is entirely within the customer's control today. Use it in security reviews to push MFA on every SSL VPN, a credential audit, and failed-login monitoring \u2014 and to position FortiToken or SAML-backed VPN auth where password-only logins still exist.",
         "url": "https://www.reef-sentinel.net/i/202",
         "tag": "cve",
         "published": "2026-11-17"
@@ -297,8 +356,8 @@
       {
         "vendor": "NVIDIA",
         "title": "NVIDIA previews Rubin HPC GPU (50,000+ CUDA cores, ships 2028) and ships DGX Spark HPC Developer Kit at SC26",
-        "summary": "Announced Nov 16 at SC26: Rubin HPC, a new Vera Rubin-platform GPU aimed at simulation and data processing with more than 50,000 CUDA cores, is slated to ship in 2028 — no FP64, memory, power or price figures disclosed yet. The DGX Spark HPC Developer Kit is available now: four DGX Spark systems linked in a ring over ConnectX-7 (no switch), 512 GB combined memory and 20 TB NVMe, aimed at desk-side multi-node scientific and AI workloads. CUDA-X libraries were also expanded.",
-        "why_it_matters": "Rubin HPC is roadmap-only for now — position it as a 2028 exascale-procurement talking point, not a buying decision. The DGX Spark kit is the actionable piece: a compact, orderable desk-side cluster for research and AI-dev customers who want local multi-node work without waiting on shared GPU clusters.",
+        "summary": "Announced Nov 16 at SC26: Rubin HPC, a new Vera Rubin-platform GPU aimed at simulation and data processing with more than 50,000 CUDA cores, is slated to ship in 2028 \u2014 no FP64, memory, power or price figures disclosed yet. The DGX Spark HPC Developer Kit is available now: four DGX Spark systems linked in a ring over ConnectX-7 (no switch), 512 GB combined memory and 20 TB NVMe, aimed at desk-side multi-node scientific and AI workloads. CUDA-X libraries were also expanded.",
+        "why_it_matters": "Rubin HPC is roadmap-only for now \u2014 position it as a 2028 exascale-procurement talking point, not a buying decision. The DGX Spark kit is the actionable piece: a compact, orderable desk-side cluster for research and AI-dev customers who want local multi-node work without waiting on shared GPU clusters.",
         "url": "https://siliconangle.com/2026/11/16/nvidia-debuts-new-rubin-hpc-chip-scientific-research-libraries/",
         "tag": "launch",
         "published": "2026-11-16"
@@ -321,15 +380,15 @@
         "vendor": "Dell Technologies",
         "title": "Critical PowerStore T advisory fixes ~40 flaws, including seven unauthenticated 9.8s in SDNAS",
         "summary": "Dell published DSA-2026-479 for PowerStore T covering roughly 40 CVEs. The worst are seven unauthenticated 9.8 flaws in the SDNAS NAS service: stack/heap buffer overflows, OS command injection as root, and path traversal in the TFTP, NFS and NAS services (CVE-2026-116443, CVE-2026-116440, CVE-2026-116448, CVE-2026-116449, CVE-2026-116439, CVE-2026-116446, CVE-2026-67271). Also fixed: root command injection (CVE-2026-111508, 9.1) and authorization-bypass privilege escalation to admin (CVE-2026-82156, CVE-2026-86356, 8.8). Fix is PowerStoreT OS 5.1.0.0-2798105. The advisory is dated Oct 30; the CVE records hit public databases Nov 16.",
-        "why_it_matters": "PowerStore is a flagship storage line and the SDNAS flaws are unauthenticated and network-reachable — a NAS-exposed array can be owned without credentials. Any customer on PowerStoreT OS 5.1.x below 5.1.0.0-2798105 needs the upgrade scheduled now, and NAS file services exposed beyond the storage network are the first thing to check. Strong opener for storage security reviews and PowerStore health-check conversations.",
+        "why_it_matters": "PowerStore is a flagship storage line and the SDNAS flaws are unauthenticated and network-reachable \u2014 a NAS-exposed array can be owned without credentials. Any customer on PowerStoreT OS 5.1.x below 5.1.0.0-2798105 needs the upgrade scheduled now, and NAS file services exposed beyond the storage network are the first thing to check. Strong opener for storage security reviews and PowerStore health-check conversations.",
         "url": "https://www.dell.com/support/kbdoc/en-us/000527640/dsa-2026-479-dell-powerstore-t-security-update-for-multiple-vulnerabilities",
         "tag": "cve",
         "published": "2026-11-16"
       },
       {
         "vendor": "Cisco",
-        "title": "Interlock exploited critical FMC flaw CVE-2026-20131 for five-plus weeks before the fix — compromise review still owed",
-        "summary": "A new Nov 15 technical analysis reconstructs how Interlock ransomware exploited CVE-2026-20131, a CVSS 10.0 unauthenticated RCE in Cisco Secure Firewall Management Center's web interface, from Jan 26 — more than five weeks before Cisco disclosed and patched it on Mar 4. Fixed software is now available for every supported on-prem FMC branch and Cisco's hosted SCC service is patched. The key point: patching alone is not enough — any FMC that ran vulnerable software after Jan 26 needs a compromise check against the published Interlock indicators.",
+        "title": "Interlock exploited critical FMC flaw CVE-2026-20131 for five-plus weeks before the fix \u2014 compromise review still owed",
+        "summary": "A new Nov 15 technical analysis reconstructs how Interlock ransomware exploited CVE-2026-20131, a CVSS 10.0 unauthenticated RCE in Cisco Secure Firewall Management Center's web interface, from Jan 26 \u2014 more than five weeks before Cisco disclosed and patched it on Mar 4. Fixed software is now available for every supported on-prem FMC branch and Cisco's hosted SCC service is patched. The key point: patching alone is not enough \u2014 any FMC that ran vulnerable software after Jan 26 needs a compromise check against the published Interlock indicators.",
         "why_it_matters": "Customers who patched in March may assume they are done; the analysis makes clear a compromise review is still owed for any FMC exposed during the Jan-Mar window. Good reason to re-open FMC patch status in security reviews and to push managed firewall customers toward the hosted SCC option where Cisco patches centrally.",
         "url": "https://www.cyberkendra.com/2026/11/cve-2026-20131-cisco-fmc-rce-interlock-ransomware.html",
         "tag": "cve",
@@ -344,7 +403,7 @@
         "vendor": "Cisco",
         "title": "Public PoC drops for critical Cisco Expressway flaw CVE-2026-76466 (CVSS 9.8)",
         "summary": "A hard-coded credential in the cluster manager of clustered Expressway-C and Expressway-E lets an unauthenticated attacker who can reach TCP port 4372 run commands as root. A proof-of-concept and a fleet detector went public on Nov 12. Affects clustered deployments through X15.5.3; fixed software is available and there is no workaround. Cisco says it has seen no exploitation yet.",
-        "why_it_matters": "Expressway boxes sit at the edge for voice and video, so they are easy to find and scan. Any customer with clustered Expressway needs the patch now — a public PoC means exploitation attempts will follow quickly.",
+        "why_it_matters": "Expressway boxes sit at the edge for voice and video, so they are easy to find and scan. Any customer with clustered Expressway needs the patch now \u2014 a public PoC means exploitation attempts will follow quickly.",
         "url": "https://carthageelectronics.com/november-12-2026-cve-threat-brief/",
         "tag": "cve",
         "published": "2026-11-12"
@@ -353,7 +412,7 @@
         "vendor": "Cisco",
         "title": "Cisco confirms live exploitation of BroadWorks XXE flaw CVE-2026-20320",
         "summary": "Cisco updated its security advisory on Nov 12 confirming live attacks in the wild against the BroadWorks Open Client Interface XML parser flaw. The unauthenticated XXE vulnerability (CVSS 7.5) lets a remote attacker read sensitive configuration information. CISA added it to the Known Exploited Vulnerabilities catalog on Nov 10 with a Nov 24 federal patch deadline. Fixed in BroadWorks release RI.2026.07; no workaround exists.",
-        "why_it_matters": "BroadWorks underpins carrier and MSP voice platforms, so unpatched systems expose customer calling infrastructure. The vendor confirmation upgrades this from 'known exploited' to 'patch now' — use it to push stalled BroadWorks upgrades before the Nov 24 deadline.",
+        "why_it_matters": "BroadWorks underpins carrier and MSP voice platforms, so unpatched systems expose customer calling infrastructure. The vendor confirmation upgrades this from 'known exploited' to 'patch now' \u2014 use it to push stalled BroadWorks upgrades before the Nov 24 deadline.",
         "url": "https://securityonline.info/cve-2026-20320-cisco-broadworks-xxe/",
         "tag": "cve",
         "published": "2026-11-12"
@@ -362,7 +421,7 @@
         "vendor": "NVIDIA",
         "title": "NVIDIA CEO Jensen Huang resigns effective immediately; CFO Colette Kress named interim CEO",
         "summary": "NVIDIA's board announced on Nov 12 that co-founder, president and CEO Jensen Huang resigned effective immediately. CFO Colette Kress serves as interim CEO while the board searches for a permanent successor, considering internal and external candidates; Harvey Jones was appointed NVIDIA's first board chair. The resignation follows reports of Huang's relationships with a subordinate executive and with a woman suspected of ties to Chinese intelligence. NVIDIA says operations, customer commitments and the product roadmap continue without interruption. Shares fell about 4.3% to $166.19; earnings are due Nov 17.",
-        "why_it_matters": "Leadership uncertainty at the vendor behind nearly every AI infrastructure deal. Expect customer questions about roadmap continuity and supply — NVIDIA's stated position is no interruption, but the CEO search and the Nov 17 earnings call are the next proof points. Don't speculate on succession in customer rooms.",
+        "why_it_matters": "Leadership uncertainty at the vendor behind nearly every AI infrastructure deal. Expect customer questions about roadmap continuity and supply \u2014 NVIDIA's stated position is no interruption, but the CEO search and the Nov 17 earnings call are the next proof points. Don't speculate on succession in customer rooms.",
         "url": "https://www.fool.com/investing/2026/11/12/why-nvidia-stock-crashed-today/?source=iedfolrf0000001",
         "tag": "competitive",
         "published": "2026-11-12"
@@ -370,7 +429,7 @@
       {
         "vendor": "Cohesity",
         "title": "Cohesity extends protection across Azure Blob, Data Lake and AKS, and pipes Gaia Catalog data into Databricks",
-        "summary": "Announced Nov 12 at Microsoft Ignite: extended protection for Azure Blob Storage, Azure Data Lake Storage and Azure Kubernetes Service with application-consistent backups and granular Kubernetes recovery; Azure Government adds SQL Database, SQL Managed Instance, PostgreSQL, MySQL, Table Storage and Cosmos DB. Entra ID recovery now covers permanently deleted objects synced to on-prem AD, with password reset on restore, plus Intune configuration objects. Gaia Catalog integration publishes curated backup data into Azure Databricks as an external data source while the data stays in Cohesity Data Cloud — no new ETL pipelines. GitHub and Azure DevOps protection is in preview.",
+        "summary": "Announced Nov 12 at Microsoft Ignite: extended protection for Azure Blob Storage, Azure Data Lake Storage and Azure Kubernetes Service with application-consistent backups and granular Kubernetes recovery; Azure Government adds SQL Database, SQL Managed Instance, PostgreSQL, MySQL, Table Storage and Cosmos DB. Entra ID recovery now covers permanently deleted objects synced to on-prem AD, with password reset on restore, plus Intune configuration objects. Gaia Catalog integration publishes curated backup data into Azure Databricks as an external data source while the data stays in Cohesity Data Cloud \u2014 no new ETL pipelines. GitHub and Azure DevOps protection is in preview.",
         "why_it_matters": "Strengthens Cohesity's Microsoft 365/Azure story against Rubrik and adds an AI-data angle: backup data becomes usable for analytics without copying it out. The Entra ID restore details are the discovery hook for identity-resilience conversations. Battlecard updated (Cohesity vs Rubrik).",
         "url": "https://www.europesays.com/ai/238438/",
         "tag": "launch",
@@ -380,7 +439,7 @@
         "vendor": "Palo Alto Networks",
         "title": "Palo Alto Networks patches PAN-OS info-disclosure flaw CVE-2026-0331 (6.6)",
         "summary": "A security advisory published Nov 11 covers CVE-2026-0331: an unauthenticated attacker with network access can obtain sensitive firewall and session information through a dataplane interface. Affects PAN-OS 10.2 through 12.2 and Prisma Access 10.2, 11.2 and 12.1, with remediation thresholds published per release. Palo Alto Networks reports fiscal Q1 2027 results after market close on Nov 18.",
-        "why_it_matters": "Medium severity, but unauthenticated and reachable via the dataplane — firewall customers should confirm they are on a fixed release. A good reason to check PAN-OS versions in upcoming calls.",
+        "why_it_matters": "Medium severity, but unauthenticated and reachable via the dataplane \u2014 firewall customers should confirm they are on a fixed release. A good reason to check PAN-OS versions in upcoming calls.",
         "url": "https://www.ad-hoc-news.de/boerse/corporate-news/palo-alto-networks-stock-faces-new-pan-os-risks-before-earnings/70499682",
         "tag": "cve",
         "published": "2026-11-11"
@@ -389,7 +448,7 @@
         "vendor": "Dell Technologies",
         "title": "Dell expands AI Data Platform with search and analytics engines, tighter NVIDIA integration",
         "summary": "Announced Nov 11: the AI Data Platform now combines storage engines (PowerScale, ObjectScale), data engines, cyber resilience and data management for AI training, fine-tuning, retrieval-augmented generation and inference. New Data Search Engine built with Elastic supports natural-language queries across large file collections; a Data Analytics Engine built with Starburst connects spreadsheets, databases, cloud warehouses and lakehouses. PowerScale is being integrated with NVIDIA GB200 and GB300 NVL72 systems, and NVIDIA cuVS adds GPU-accelerated hybrid search.",
-        "why_it_matters": "Dell's AI-storage pitch is now a full platform story — position PowerScale/ObjectScale as the data layer for RAG and inference, not just capacity. The Elastic and Starburst engines are the discovery questions for AI-data deals.",
+        "why_it_matters": "Dell's AI-storage pitch is now a full platform story \u2014 position PowerScale/ObjectScale as the data layer for RAG and inference, not just capacity. The Elastic and Starburst engines are the discovery questions for AI-data deals.",
         "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/dell-technologies-stock-retreats-3-49-from-prior-report/70499510",
         "tag": "launch",
         "published": "2026-11-11"
@@ -398,7 +457,7 @@
         "vendor": "Nutanix",
         "title": "NC2 on AWS adds six Intel Xeon 6 bare-metal instance types",
         "summary": "Nutanix Cloud Clusters (NC2) on AWS now supports six additional EC2 bare-metal instance types built on Intel Xeon 6 processors: c8id, m8id and r8id, each in metal-48xl and metal-96xl sizes. Requires AOS 7.5.1.x or later with AHV 11.0.1; availability varies by AWS region.",
-        "why_it_matters": "More sizing options for hybrid-cloud and DR footprints on AWS — useful when right-sizing NC2 clusters. Check region availability before quoting a specific instance type.",
+        "why_it_matters": "More sizing options for hybrid-cloud and DR footprints on AWS \u2014 useful when right-sizing NC2 clusters. Check region availability before quoting a specific instance type.",
         "url": "https://www.nutanix.com/blog/nc2-on-aws-intel-xeon-6-instances",
         "tag": "launch",
         "published": "2026-11-12"
@@ -407,7 +466,7 @@
         "vendor": "HPE",
         "title": "HPE launches hybrid Cray E2000 storage and liquid-cooling rack controller for HPC/AI",
         "summary": "Announced Nov 12: new hybrid configurations of HPE Cray Supercomputing Storage Systems E2000 pair SSDs with new 32TB SAS-4 hard drives in enclosures holding 74 or 100 drives. HPE claims 41% more throughput per storage rack than competing DDN products, 82% lower cost than a comparable all-flash system, and up to 32% more usable capacity per rack. The new Rack Management Controller adds real-time monitoring, liquid-leak detection, automated controls and rack-level status management. E2000 hybrid configurations are planned for early 2027; the controller ships March 2027 for Cray GX systems, with AMD and NVIDIA rack-scale support in June 2027.",
-        "why_it_matters": "An HPC/AI storage-economics pitch — hybrid flash plus high-density HDD at scale. Nothing ships until 2027, so this is a roadmap conversation for AI-infrastructure deals, not a quote-today item.",
+        "why_it_matters": "An HPC/AI storage-economics pitch \u2014 hybrid flash plus high-density HDD at scale. Nothing ships until 2027, so this is a roadmap conversation for AI-infrastructure deals, not a quote-today item.",
         "url": "https://markets.financialcontent.com/tamarsecurities/article/bizwire-2026-11-12-hpe-addresses-industry-demand-for-scalable-hpc-solutions-with-worlds-fastest-hybrid-supercomputing-storage-and-intelligent-rack-management",
         "tag": "launch",
         "published": "2026-11-12"
@@ -419,9 +478,9 @@
     "items": [
       {
         "vendor": "Fortinet",
-        "title": "Fortinet drops 89 advisories fixing nearly 100 flaws, ~17 critical — including pre-auth RCE on FortiManager",
-        "summary": "Fortinet's November PSIRT batch (published Nov 10) covers nearly 100 vulnerabilities across FortiOS, FortiManager, FortiAnalyzer, FortiMail, FortiAuthenticator, FortiSASE and FortiClient. Around 17 are critical, several allowing unauthenticated remote code execution — worst is CVE-2026-126170 (CVSS 9.8) in the FortiManager/FortiAnalyzer JSON-RPC API, plus CVE-2026-126261 (CVSS 9.0, FGFM pre-auth RCE) and CVE-2026-126262 (CVSS 9.3, OFTP SQL injection). Fortinet reports no known exploitation and none of the flaws were in CISA KEV as of Nov 11. Some fixes are still listed as upcoming.",
-        "why_it_matters": "FortiManager/FortiAnalyzer control whole FortiGate fleets, so a pre-auth RCE there is a worst-case management-plane exposure. Any customer with FortiManager, FortiAnalyzer or FortiMail should be patching this week — check whether FGFM (TCP/541) and OFTP (TCP/514) are internet-reachable first, and confirm the JSON-RPC API is disabled where the 9.8 fix is still pending.",
+        "title": "Fortinet drops 89 advisories fixing nearly 100 flaws, ~17 critical \u2014 including pre-auth RCE on FortiManager",
+        "summary": "Fortinet's November PSIRT batch (published Nov 10) covers nearly 100 vulnerabilities across FortiOS, FortiManager, FortiAnalyzer, FortiMail, FortiAuthenticator, FortiSASE and FortiClient. Around 17 are critical, several allowing unauthenticated remote code execution \u2014 worst is CVE-2026-126170 (CVSS 9.8) in the FortiManager/FortiAnalyzer JSON-RPC API, plus CVE-2026-126261 (CVSS 9.0, FGFM pre-auth RCE) and CVE-2026-126262 (CVSS 9.3, OFTP SQL injection). Fortinet reports no known exploitation and none of the flaws were in CISA KEV as of Nov 11. Some fixes are still listed as upcoming.",
+        "why_it_matters": "FortiManager/FortiAnalyzer control whole FortiGate fleets, so a pre-auth RCE there is a worst-case management-plane exposure. Any customer with FortiManager, FortiAnalyzer or FortiMail should be patching this week \u2014 check whether FGFM (TCP/541) and OFTP (TCP/514) are internet-reachable first, and confirm the JSON-RPC API is disabled where the 9.8 fix is still pending.",
         "url": "https://www.securityweek.com/fortinet-patches-nearly-100-vulnerabilities/",
         "tag": "cve",
         "published": "2026-11-10"
@@ -430,7 +489,7 @@
         "vendor": "Dell Technologies",
         "title": "KIOXIA and Dell claim the first 157 PB single-rack object store, built on ObjectScale and 245.76 TB SSDs",
         "summary": "KIOXIA's 245.76 TB LC9 Series SSDs power a Dell ObjectScale deployment delivering 157 PB of raw flash in one 42U rack: 16 PowerEdge R7725xd servers with 640 LC9 drives. Positioned for AI training, data lakes and cloud-native apps, with SIE/SED and FIPS 140-3 drive security options. Announced Nov 11.",
-        "why_it_matters": "A concrete density datapoint for AI-storage conversations: one rack of object storage now holds what used to take a row. Useful when a customer is sizing AI data lakes or pushing back on footprint/power — and a reason to re-open ObjectScale where object capacity, not block performance, is the constraint.",
+        "why_it_matters": "A concrete density datapoint for AI-storage conversations: one rack of object storage now holds what used to take a row. Useful when a customer is sizing AI data lakes or pushing back on footprint/power \u2014 and a reason to re-open ObjectScale where object capacity, not block performance, is the constraint.",
         "url": "https://www.businesswire.com/news/home/20261111365949/en/KIOXIA-and-Dell-Technologies-Collaborate-on-the-Industrys-First-157-PB-Single-Rack-Object-Store-Redefining-Storage-Economics",
         "tag": "launch",
         "published": "2026-11-11"
@@ -438,17 +497,17 @@
       {
         "vendor": "Rubrik",
         "title": "Rubrik makes agentless, immutable BigQuery backup GA; Google Cloud Storage protection follows in coming months",
-        "summary": "Announced Nov 10 at Rubrik's Cloud Resilience Summit: agentless, immutable backup for Google BigQuery is now generally available — whole-dataset or single-table restore with views and routines intact, backups in the customer's own GCS bucket or Rubrik Cloud Vault, unlimited retention past BigQuery's native 7-day Time Travel. Extended protection for Google Cloud Storage itself is announced but not yet GA, expected in the coming months.",
-        "why_it_matters": "Rubrik's pitch is that BigQuery is now the layer AI agents reason over, so it needs recoverability beyond native snapshots. In GCP-heavy shops this closes a real gap — ask whether the customer's analytics estate is covered by anything beyond 7-day Time Travel, and keep the GCS half straight: announced, not shipping yet.",
+        "summary": "Announced Nov 10 at Rubrik's Cloud Resilience Summit: agentless, immutable backup for Google BigQuery is now generally available \u2014 whole-dataset or single-table restore with views and routines intact, backups in the customer's own GCS bucket or Rubrik Cloud Vault, unlimited retention past BigQuery's native 7-day Time Travel. Extended protection for Google Cloud Storage itself is announced but not yet GA, expected in the coming months.",
+        "why_it_matters": "Rubrik's pitch is that BigQuery is now the layer AI agents reason over, so it needs recoverability beyond native snapshots. In GCP-heavy shops this closes a real gap \u2014 ask whether the customer's analytics estate is covered by anything beyond 7-day Time Travel, and keep the GCS half straight: announced, not shipping yet.",
         "url": "https://www.businesswire.com/news/home/20261110610408/en/Rubrik-Extends-Protection-to-Google-BigQuery-and-Google-Cloud-Storage",
         "tag": "launch",
         "published": "2026-11-10"
       },
       {
         "vendor": "VMware by Broadcom",
-        "title": "Site Recovery Manager is now included with VCF and VVF subscriptions — no longer sold standalone",
-        "summary": "Broadcom's Nov 2 packaging change (KB 461219) folds VMware Site Recovery Manager into active VMware Cloud Foundation and VMware vSphere Foundation subscriptions; SRM is no longer sold standalone. Customers on the new Nov 2 packaging already have it included. Existing subscribers on older packaging get an interim key via the Support Portal until the integrated entitlement lands in Protection and Recovery 9.1.3, anticipated Feb–Apr 2027; the interim key expires May 2, 2027.",
-        "why_it_matters": "Every VCF/VVF renewal conversation now has a DR line item to check: customers who never bought SRM may already be entitled, and customers on older packaging need the interim key before May 2, 2027. Ask whether DR is actually licensed and tested — this is a free entitlement many accounts are sitting on unclaimed.",
+        "title": "Site Recovery Manager is now included with VCF and VVF subscriptions \u2014 no longer sold standalone",
+        "summary": "Broadcom's Nov 2 packaging change (KB 461219) folds VMware Site Recovery Manager into active VMware Cloud Foundation and VMware vSphere Foundation subscriptions; SRM is no longer sold standalone. Customers on the new Nov 2 packaging already have it included. Existing subscribers on older packaging get an interim key via the Support Portal until the integrated entitlement lands in Protection and Recovery 9.1.3, anticipated Feb\u2013Apr 2027; the interim key expires May 2, 2027.",
+        "why_it_matters": "Every VCF/VVF renewal conversation now has a DR line item to check: customers who never bought SRM may already be entitled, and customers on older packaging need the interim key before May 2, 2027. Ask whether DR is actually licensed and tested \u2014 this is a free entitlement many accounts are sitting on unclaimed.",
         "url": "https://www.pkguild.com/2026/11/09/vmware-srm-included-vcf-vvf-disaster-recovery-license-guide-2026/",
         "tag": "licensing",
         "published": "2026-11-09"
@@ -462,7 +521,7 @@
         "vendor": "Cisco",
         "title": "CISA adds actively exploited Cisco BroadWorks XXE flaw (CVE-2026-20320) to KEV; federal patch deadline Nov 24",
         "summary": "CISA added CVE-2026-20320, an XML External Entity flaw in Cisco BroadWorks' Open Client Interface, to its Known Exploited Vulnerabilities catalog on Nov 10, confirming exploitation in the wild. The unauthenticated flaw (CVSS 7.5) lets a remote attacker read sensitive files via crafted XML sent to the OCI-P service. Cisco fixed it in BroadWorks release RI.2026.07 back in August; there is no workaround. Federal civilian agencies must patch by Nov 24, 2026.",
-        "why_it_matters": "BroadWorks underpins many service-provider voice platforms, so this lands directly in SP and large-enterprise voice estates. The KEV listing means exploitation is confirmed, not theoretical — any customer still on a pre-RI.2026.07 release needs the upgrade now, and the fix is a version upgrade, not a config toggle. Good opener for a BroadWorks version audit in accounts you haven't touched in a while.",
+        "why_it_matters": "BroadWorks underpins many service-provider voice platforms, so this lands directly in SP and large-enterprise voice estates. The KEV listing means exploitation is confirmed, not theoretical \u2014 any customer still on a pre-RI.2026.07 release needs the upgrade now, and the fix is a version upgrade, not a config toggle. Good opener for a BroadWorks version audit in accounts you haven't touched in a while.",
         "url": "https://undercodenews.com/cisa-adds-two-actively-exploited-vulnerabilities-to-kev-catalog-urges-federal-agencies-to-patch-cisco-and-openwave-systems-video/",
         "tag": "cve",
         "published": "2026-11-10"
@@ -471,7 +530,7 @@
         "vendor": "Rubrik",
         "title": "Rubrik expands Project Hourglass with Code Guardian, adding Anthropic Claude Mythos red teaming for AI-generated code",
         "summary": "Rubrik expanded Project Hourglass, its partner alliance built around Rubrik Agent Cloud, with Rubrik Code Guardian: a service that lets partners proactively red-team client code in air-gapped environments using Anthropic's Claude Mythos 5, prioritizing realistic multi-step attack chains and keeping instant codebase recovery. AHEAD, Trace3, and WWT join the alliance alongside Cognizant, Deloitte, HCLTech, NTT DATA, and Wipro. Rubrik Zero Labs cites 86% of security and IT leaders expecting AI agent proliferation to outpace their security guardrails within a year.",
-        "why_it_matters": "Rubrik is moving from backup-and-recovery into AI-agent governance, and doing it through the channel — Code Guardian is a partner-delivered service, not a product SKU, so it creates services attach for AHEAD/Trace3/WWT-type partners. For Cohesity-leaning accounts, this is the 'what does Rubrik do that Cohesity doesn't' talking point to prepare for; for Rubrik accounts, it's a discovery hook into AI code pipelines customers are already running without guardrails.",
+        "why_it_matters": "Rubrik is moving from backup-and-recovery into AI-agent governance, and doing it through the channel \u2014 Code Guardian is a partner-delivered service, not a product SKU, so it creates services attach for AHEAD/Trace3/WWT-type partners. For Cohesity-leaning accounts, this is the 'what does Rubrik do that Cohesity doesn't' talking point to prepare for; for Rubrik accounts, it's a discovery hook into AI code pipelines customers are already running without guardrails.",
         "url": "https://securitymea.com/2026/11/10/rubrik-expands-project-hourglass-with-rubrik-code-guardian/",
         "tag": "launch",
         "published": "2026-11-10"
@@ -489,7 +548,7 @@
         "vendor": "Everpure",
         "title": "Portworx unveils pre-staged volumes and GA of Kube Datastore for VMs on Kubernetes at KubeCon; named IDC MarketScape Leader",
         "summary": "At KubeCon 2026, Portworx by Everpure announced pre-staged volumes for AI/ML workloads (expected Q1 2027), which distribute warm local copies of persistent volume data across cluster nodes so inference workloads start faster, and general availability of Kube Datastore (KDS) for VMs on Kubernetes on supported SAN arrays, extending enterprise storage capabilities to virtual machines running on Kubernetes. Everpure was also named a Leader in the 2026 IDC MarketScape for Container Data and Infrastructure Management Software.",
-        "why_it_matters": "KDS going GA matters for VMware-alternative conversations: it gives K8s-native VM storage with enterprise SAN backing, which is exactly the story Nutanix NKP and VCF/VKS are also telling. Pre-staged volumes are a roadmap item (Q1 2027), not shipping — don't let it be sold as available today. The IDC Leader badge is a useful third-party proof point for Portworx in competitive deals.",
+        "why_it_matters": "KDS going GA matters for VMware-alternative conversations: it gives K8s-native VM storage with enterprise SAN backing, which is exactly the story Nutanix NKP and VCF/VKS are also telling. Pre-staged volumes are a roadmap item (Q1 2027), not shipping \u2014 don't let it be sold as available today. The IDC Leader badge is a useful third-party proof point for Portworx in competitive deals.",
         "url": "https://blog.everpuredata.com/news-events/portworx-unveils-advanced-ai-and-vm-capabilities-on-kubernetes/",
         "tag": "launch",
         "published": "2026-11-10"
@@ -512,7 +571,7 @@
         "vendor": "Cisco",
         "title": "Cisco adds Claude Mythos red teaming to AI Defense, plus Splunk agent observability",
         "summary": "At Cisco Live APJC, Cisco announced Anthropic's Claude Mythos is joining AI Defense for adaptive AI red teaming, letting defenders stress-test AI agents with frontier adversarial reasoning. Splunk Agent Observability gains Tokenomics cost governance (private preview in December, GA on AWS Marketplace early 2027) and eval models/Tuner go GA this month. Cisco IQ now correlates live threat data with exposed network infrastructure to speed remediation.",
-        "why_it_matters": "AI agent security is now a budget line, not a lab topic: red teaming, agent observability, and token-spend governance arrive as one story. For shops already on Splunk or Cisco security, this is the discovery opener for AI governance conversations — ask what agents are already running in production without oversight.",
+        "why_it_matters": "AI agent security is now a budget line, not a lab topic: red teaming, agent observability, and token-spend governance arrive as one story. For shops already on Splunk or Cisco security, this is the discovery opener for AI governance conversations \u2014 ask what agents are already running in production without oversight.",
         "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-unveils-frontier-ai-red-teaming-and-agent-observability-to-secure-the-agentic-enterprise.html",
         "tag": "launch",
         "published": "2026-11-09"
@@ -520,8 +579,8 @@
       {
         "vendor": "VMware by Broadcom",
         "title": "Broadcom contributes VM API to CNCF Sandbox; 20+ partner solutions validated for VKS",
-        "summary": "At KubeCon North America, Broadcom announced the VM API project — a vendor-neutral Kubernetes API for provisioning and managing VMs across heterogeneous infrastructure — has been accepted into the CNCF Sandbox. Broadcom is also co-chairing a new Workload Conformance Working Group, and more than 20 new partner solutions were validated for VMware vSphere Kubernetes Service (VKS), spanning observability (Datadog, Splunk), security (CrowdStrike Falcon, Sysdig), data/AI, and storage (Dell PowerProtect Data Manager, Scality RING).",
-        "why_it_matters": "Broadcom is positioning VKS/VCF as the place where VMs and containers share one Kubernetes control plane — and now trying to own the open standard for it. For VMware shops modernizing toward Kubernetes, VKS is the 'no second stack' pitch; for Nutanix NKP conversations, ask whether the customer wants an open API standard or a complete platform, and note VM API is Sandbox-stage, not a shipped product.",
+        "summary": "At KubeCon North America, Broadcom announced the VM API project \u2014 a vendor-neutral Kubernetes API for provisioning and managing VMs across heterogeneous infrastructure \u2014 has been accepted into the CNCF Sandbox. Broadcom is also co-chairing a new Workload Conformance Working Group, and more than 20 new partner solutions were validated for VMware vSphere Kubernetes Service (VKS), spanning observability (Datadog, Splunk), security (CrowdStrike Falcon, Sysdig), data/AI, and storage (Dell PowerProtect Data Manager, Scality RING).",
+        "why_it_matters": "Broadcom is positioning VKS/VCF as the place where VMs and containers share one Kubernetes control plane \u2014 and now trying to own the open standard for it. For VMware shops modernizing toward Kubernetes, VKS is the 'no second stack' pitch; for Nutanix NKP conversations, ask whether the customer wants an open API standard or a complete platform, and note VM API is Sandbox-stage, not a shipped product.",
         "url": "https://www.globenewswire.com/news-release/2026/11/09/3398447/19933/en/broadcom-contributes-vm-api-open-source-project-to-cloud-native-computing-foundation.html",
         "tag": "launch",
         "published": "2026-11-09"
@@ -530,7 +589,7 @@
         "vendor": "NVIDIA",
         "title": "NVIDIA board opens independent probe into CEO Jensen Huang",
         "summary": "NVIDIA's board announced an independent investigation, led by independent directors with outside counsel, into reports that CEO Jensen Huang was targeted by a foreign intelligence effort, following a New York Times report about his relationship with a former executive of Singapore-based Megaspeed, whom US authorities concluded was a Chinese intelligence asset. The board said it has no reason to believe national security or NVIDIA secrets were compromised; Huang remains CEO. Shares fell about 4% on Monday, November 9, ahead of earnings scheduled for November 17.",
-        "why_it_matters": "Customers will ask about this — it's the biggest AI-vendor governance story of the week. Nothing in the probe touches product, supply, or support today, so don't let it derail an AI infrastructure conversation, but be ready with the facts: board-led inquiry, no finding of compromised secrets, earnings November 17.",
+        "why_it_matters": "Customers will ask about this \u2014 it's the biggest AI-vendor governance story of the week. Nothing in the probe touches product, supply, or support today, so don't let it derail an AI infrastructure conversation, but be ready with the facts: board-led inquiry, no finding of compromised secrets, earnings November 17.",
         "url": "https://bworldonline.com/technology/2026/11/09/792352/nvidias-shares-slide-as-chip-giant-probes-ceo-over-spy-claims/",
         "tag": "competitive",
         "published": "2026-11-09"
@@ -544,7 +603,7 @@
         "vendor": "Everpure",
         "title": "Everpure joins Proxmox partner ecosystem; FlashArray now officially supported on Proxmox VE",
         "summary": "Proxmox announced on Nov 5 that Everpure is now an official Proxmox Solution Provider, with Proxmox VE supported across the full FlashArray family over iSCSI, Fibre Channel, NVMe/TCP and NFS. FlashArray gives Proxmox clusters shared storage, so VMs live-migrate between nodes and HA restarts them elsewhere without copying disks; ActiveCluster cross-site recovery was validated at about 170 seconds with zero RPO. A native Proxmox storage plugin is in development.",
-        "why_it_matters": "Storage was a real blocker in VMware-exit conversations — customers didn't want to rip out their array to leave vSphere. This removes it for FlashArray shops and lets an SE position Everpure as the storage layer that survives a hypervisor swap. Expect Proxmox to come up more often in VMware renewal pushback.",
+        "why_it_matters": "Storage was a real blocker in VMware-exit conversations \u2014 customers didn't want to rip out their array to leave vSphere. This removes it for FlashArray shops and lets an SE position Everpure as the storage layer that survives a hypervisor swap. Expect Proxmox to come up more often in VMware renewal pushback.",
         "url": "https://www.proxmox.com/en/about/company-details/press-releases/proxmox-ve-everpure-flasharray",
         "tag": "competitive",
         "published": "2026-11-05"
@@ -553,7 +612,7 @@
         "vendor": "NVIDIA",
         "title": "NVIDIA opens NVLink Fusion to Rebellions' R200 NPUs for Korean sovereign AI",
         "summary": "NVIDIA, Rebellions and SK Telecom announced on Nov 8 a collaboration to connect Rebellions' next-generation R200 neural processing units to NVLink Fusion and build rack-scale systems on NVIDIA's MGX architecture, for deployment in SK Telecom's AI data center. Systems are expected ready in 2028, with backing from Korea's Ministry of Science and ICT. NVIDIA also published Dynamo deployment recipes for four Korean open models, claiming up to 2x performance on B200 GPUs.",
-        "why_it_matters": "NVLink Fusion is NVIDIA's pitch that third-party silicon can ride its scale-up fabric instead of competing with it — this is the first sovereign-AI proof point of that model. Worth knowing when customers ask whether NVIDIA's moat is the chip or the interconnect: the answer is increasingly the interconnect.",
+        "why_it_matters": "NVLink Fusion is NVIDIA's pitch that third-party silicon can ride its scale-up fabric instead of competing with it \u2014 this is the first sovereign-AI proof point of that model. Worth knowing when customers ask whether NVIDIA's moat is the chip or the interconnect: the answer is increasingly the interconnect.",
         "url": "https://www.unite.ai/rebellions-to-use-nvidia-nvlink-fusion-for-korean-sovereign-ai/",
         "tag": "launch",
         "published": "2026-11-08"
@@ -562,7 +621,7 @@
         "vendor": "CrowdStrike",
         "title": "CrowdStrike adds Agentic Adversary Emulation and Agent Insider Threat Detection to Falcon",
         "summary": "Announced Nov 4 at Fal.Con Europe, Agentic Adversary Emulation uses SafeMind's Red Tempest offensive AI model to autonomously chain vulnerabilities and weaknesses into attack paths to critical assets, drive prioritized remediation, and re-run the attack to confirm the path is closed. Agent Insider Threat Detection watches AI agents for rogue, misconfigured or drifted behavior. Emulation is in early access for select customers through Project QuiltWorks partners; no GA date or pricing yet.",
-        "why_it_matters": "Turns the 'AI agents are the new insider threat' pitch into a Falcon-native test-and-validate loop — a concrete answer when customers ask how to prove their agent estate is safe. But it is early access, not GA: don't let anyone quote it as generally available, and ask which customer environments qualify for the early-access program.",
+        "why_it_matters": "Turns the 'AI agents are the new insider threat' pitch into a Falcon-native test-and-validate loop \u2014 a concrete answer when customers ask how to prove their agent estate is safe. But it is early access, not GA: don't let anyone quote it as generally available, and ask which customer environments qualify for the early-access program.",
         "url": "https://www.tradingview.com/news/business_wire:d044a51b6fcc7:0-crowdstrike-unveils-agentic-adversary-emulation-on-the-falcon-platform-to-identify-and-close-exploitable-attack-paths/",
         "tag": "launch",
         "published": "2026-11-04"
@@ -571,7 +630,7 @@
         "vendor": "Nutanix",
         "title": "Nutanix expands Elevate partner program to systems integrators for FY27",
         "summary": "Nutanix expanded its FY27 Elevate Partner Program (announced Nov 5) to formally include systems integrators, adding incentives for referrals, renewals and customer expansion plus support for partner-led services, and introducing a 'Powered by Nutanix: Verified Services' badge. An AI-powered Deal Coach tool in Partner Central is planned for later in the fiscal year.",
-        "why_it_matters": "As a VAR, the SI inclusion and expansion incentives change who gets paid for Nutanix influence — worth knowing before the next joint Nutanix pursuit, and Verified Services is a new badge to ask about in partner conversations.",
+        "why_it_matters": "As a VAR, the SI inclusion and expansion incentives change who gets paid for Nutanix influence \u2014 worth knowing before the next joint Nutanix pursuit, and Verified Services is a new badge to ask about in partner conversations.",
         "url": "https://www.computerweekly.com/microscope/news/366653716/Expansion-the-theme-with-Nutanix-Elevate-enhancements",
         "tag": "promo",
         "published": "2026-11-05"
@@ -585,16 +644,16 @@
         "vendor": "Dell Technologies",
         "title": "Dell expands cyber resilience: quantum-safe PowerStore encryption, identity resilience, MDR for Identity",
         "summary": "Dell broadened its security and resilience portfolio: the latest PowerStore software adds quantum-safe data-in-flight encryption over Fibre Channel (available November 2026), PowerProtect gains identity resilience for Active Directory, Entra ID and Okta, Managed Detection and Response for Identity is now available, and Resilience Operations for AI plus an expanded PowerProtect AI Assistant are live. A Post-Quantum Readiness Assessment service also lands in November, with PowerProtect/PowerScale snapshot orchestration following in December.",
-        "why_it_matters": "Identity is now the front door in most breaches, and Dell is selling resilience as a bundle — storage encryption, identity recovery, and AI-factory hardening in one conversation. For SEs this is a cross-sell wedge into existing PowerStore/PowerProtect accounts: ask who owns identity recovery today, and whether their FC encryption story covers harvest-now-decrypt-later risk.",
+        "why_it_matters": "Identity is now the front door in most breaches, and Dell is selling resilience as a bundle \u2014 storage encryption, identity recovery, and AI-factory hardening in one conversation. For SEs this is a cross-sell wedge into existing PowerStore/PowerProtect accounts: ask who owns identity recovery today, and whether their FC encryption story covers harvest-now-decrypt-later risk.",
         "url": "https://techbuzzireland.com/2026/11/05/dell-technologies-strengthens-cybersecurity-and-resilience-across-ai-environments-identity-and-infrastructure/",
         "tag": "launch",
         "published": "2026-11-05"
       },
       {
         "vendor": "Cisco",
-        "title": "Second critical Secure Email Gateway RCE (CVE-2026-76519, CVSS 9.8) actively exploited — patch Content Scanner Tools",
+        "title": "Second critical Secure Email Gateway RCE (CVE-2026-76519, CVSS 9.8) actively exploited \u2014 patch Content Scanner Tools",
         "summary": "Cisco rates CVE-2026-76519 critical (CVSS 9.8): a single email with a crafted attachment can give an unauthenticated attacker root on Secure Email Gateway, with Cisco aware of active exploitation in October. Only gateways with the File Reputation service (AMP) enabled on a mail policy and Content Scanner Tools below 25.3.0.5525 are affected. Fix is Content Scanner Tools 25.3.0.5525 or later (no reboot), or AsyncOS 15.5.5-014 / 16.5.0-780. There is no workaround.",
-        "why_it_matters": "A second critical SEG remote-root flaw in as many days (yesterday's briefing covered CVE-2026-76461) means every self-hosted SEG customer needs a version check this week, not next quarter. The fix is a tools update, not a full upgrade — low friction, so there is no good reason to defer. Ask customers whether File Reputation is even enabled; if it is off, they are not exposed to this one.",
+        "why_it_matters": "A second critical SEG remote-root flaw in as many days (yesterday's briefing covered CVE-2026-76461) means every self-hosted SEG customer needs a version check this week, not next quarter. The fix is a tools update, not a full upgrade \u2014 low friction, so there is no good reason to defer. Ask customers whether File Reputation is even enabled; if it is off, they are not exposed to this one.",
         "url": "https://clearsecurity.vision/en/blog/2026-11-04-patches-that-cannot-wait-november-2026/",
         "tag": "cve",
         "published": "2026-11-05"
@@ -603,16 +662,16 @@
         "vendor": "VMware by Broadcom",
         "title": "vSphere 8 gets an EEA-only lifeline: Standard and Enterprise Plus on sale to Oct 31, 2027, support to Oct 31, 2028",
         "summary": "Broadcom quietly carved out European Economic Area customers from the vSphere 8 end-of-life calendar: in the EEA, vSphere Standard 8 and Enterprise Plus 8 stay on sale until October 31, 2027, with Extended Support included in active subscriptions until the earlier of the subscription end date or October 31, 2028. Everywhere else, end of general support is still October 11, 2027. The carve-out follows an EU antitrust investigation into Broadcom's VMware channel changes and a General Court ruling on November 3.",
-        "why_it_matters": "VMware's EOL date is now a regional variable — a US customer and an EEA customer on the same vSphere 8 build have different deadlines, and the EEA one gets roughly a year more. That changes renewal conversations immediately: EEA accounts can slow-walk a VCF 9 migration, while US accounts cannot. It also signals Broadcom will bend under regulatory pressure, which is leverage in renewal negotiations.",
+        "why_it_matters": "VMware's EOL date is now a regional variable \u2014 a US customer and an EEA customer on the same vSphere 8 build have different deadlines, and the EEA one gets roughly a year more. That changes renewal conversations immediately: EEA accounts can slow-walk a VCF 9 migration, while US accounts cannot. It also signals Broadcom will bend under regulatory pressure, which is leverage in renewal negotiations.",
         "url": "https://www.theregister.com/virtualization/2026/11/05/vmware-quietly-offers-european-users-extended-sales-and-support-for-low-end-vsphere/5307732",
         "tag": "eol",
         "published": "2026-11-05"
       },
       {
         "vendor": "Rubrik",
-        "title": "Rubrik-Hosted Protection for on-prem NAS goes GA — hosted backup storage, no customer hardware",
-        "summary": "Rubrik announced Rubrik-Hosted Protection for On-Premise Unstructured Data, generally available since November 3, 2026. Built on NAS Cloud Direct, Rubrik operates the backup storage, capacity and updates in its own cloud while lightweight data movers on the customer's existing servers connect NAS to it — no backup appliances to buy, rack or maintain. Backups land in an isolated, immutable vault on a separate identity domain; recovery can target a different array, cloud storage, or an isolated recovery environment. Anomaly detection runs on every backup; sensitive-data discovery for primary shares is still in preview.",
-        "why_it_matters": "This removes the biggest objection in NAS backup deals — the customer having to buy and size backup hardware for petabytes of unstructured data. It turns a capex-heavy conversation into an opex one and directly challenges Cohesity's appliance/software story. Ask NAS-heavy accounts (medical imaging, seismic, design, AI datasets) how much unstructured data sits unprotected because the hardware business case never cleared.",
+        "title": "Rubrik-Hosted Protection for on-prem NAS goes GA \u2014 hosted backup storage, no customer hardware",
+        "summary": "Rubrik announced Rubrik-Hosted Protection for On-Premise Unstructured Data, generally available since November 3, 2026. Built on NAS Cloud Direct, Rubrik operates the backup storage, capacity and updates in its own cloud while lightweight data movers on the customer's existing servers connect NAS to it \u2014 no backup appliances to buy, rack or maintain. Backups land in an isolated, immutable vault on a separate identity domain; recovery can target a different array, cloud storage, or an isolated recovery environment. Anomaly detection runs on every backup; sensitive-data discovery for primary shares is still in preview.",
+        "why_it_matters": "This removes the biggest objection in NAS backup deals \u2014 the customer having to buy and size backup hardware for petabytes of unstructured data. It turns a capex-heavy conversation into an opex one and directly challenges Cohesity's appliance/software story. Ask NAS-heavy accounts (medical imaging, seismic, design, AI datasets) how much unstructured data sits unprotected because the hardware business case never cleared.",
         "url": "https://www.businesswire.com/news/home/20261105439575/en/Rubrik-Extends-Cyber-Resilience-Across-Enterprise-Unstructured-Data",
         "tag": "launch",
         "published": "2026-11-05"
@@ -621,7 +680,7 @@
         "vendor": "Nutanix",
         "title": "Expedient adds multitenant cloud on Nutanix SP Central, lowering the on-ramp to managed cloud and governed AI",
         "summary": "Expedient expanded its Nutanix partnership with a multitenant deployment model for Expedient Cloud Powered by Nutanix, built on Nutanix SP Central. The same AHV-based platform now spans multitenant and dedicated cloud, edge, disaster recovery and AI workloads, with workloads portable across on-premises, dedicated and multitenant environments without conversion. Expedient earned Powered by Nutanix: Verified Solutions qualification for its dedicated private cloud, multitenant private cloud and DR-as-a-service offerings.",
-        "why_it_matters": "Multitenancy is the service-provider story Nutanix has been building toward — it lets SPs serve smaller customers profitably on the same platform, which is exactly the segment VMware's VCSP changes stranded. For SEs, this is a proof point that the Nutanix SP ecosystem is maturing: ask VMware-dependent SPs and midmarket accounts whether their provider can offer a managed Nutanix path at a price point dedicated cloud never reached.",
+        "why_it_matters": "Multitenancy is the service-provider story Nutanix has been building toward \u2014 it lets SPs serve smaller customers profitably on the same platform, which is exactly the segment VMware's VCSP changes stranded. For SEs, this is a proof point that the Nutanix SP ecosystem is maturing: ask VMware-dependent SPs and midmarket accounts whether their provider can offer a managed Nutanix path at a price point dedicated cloud never reached.",
         "url": "https://www.prnewswire.com/news-releases/expedient-expands-partnership-with-nutanix-with-multitenant-cloud-lowering-the-barrier-to-modern-cloud-and-governed-ai-302930942.html",
         "tag": "competitive",
         "published": "2026-11-05"
@@ -630,7 +689,7 @@
         "vendor": "NVIDIA",
         "title": "NVIDIA publishes Vera CPU benchmarks: 2x agent speed, 1.6x more agents per watt than the fastest x86",
         "summary": "NVIDIA published Vera CPU results from a 100 MW datacenter comparison, claiming 2x faster agent speed than the most energy-efficient x86 CPU and 1.6x more agents per watt than the fastest x86 CPU. Partner data: Perplexity ran agentic coding tasks ~1.5x faster and plans a production Vera deployment; DeepInfra measured up to 2.2x on agentic orchestration; ClickHouse topped the ClickBench leaderboard on a dual-socket Vera box; Daytona spun up 1,000 agent sandboxes in 10.8s. Vera is an 88-core (176-thread) Arm CPU that can host Vera Rubin systems or run standalone for agentic AI and analytics.",
-        "why_it_matters": "NVIDIA is now benchmarking a CPU against x86 on agent workloads — the host CPU is becoming a selling point in AI deals, not an afterthought. Dell is already shipping Vera servers (PowerEdge R8822 this month, M9882 in Q1 2027), so expect Vera to show up in AI Factory quotes. Treat the numbers as vendor benchmarks: the Perplexity/DeepInfra production data points are the credible part, not the headline multiples.",
+        "why_it_matters": "NVIDIA is now benchmarking a CPU against x86 on agent workloads \u2014 the host CPU is becoming a selling point in AI deals, not an afterthought. Dell is already shipping Vera servers (PowerEdge R8822 this month, M9882 in Q1 2027), so expect Vera to show up in AI Factory quotes. Treat the numbers as vendor benchmarks: the Perplexity/DeepInfra production data points are the credible part, not the headline multiples.",
         "url": "https://www.unite.ai/nvidia-pits-vera-cpu-against-x86-on-agent-speed-and-power-capacity/",
         "tag": "competitive",
         "published": "2026-11-05"
@@ -639,7 +698,7 @@
         "vendor": "CrowdStrike",
         "title": "CrowdStrike launches sovereign cloud in Saudi Arabia for in-country data residency",
         "summary": "CrowdStrike launched a sovereign cloud deployment of the Falcon platform in Saudi Arabia, available immediately to customers and authorized partners. Government entities, critical national infrastructure and enterprises get the full Falcon platform with in-country data residency combined with global threat intelligence.",
-        "why_it_matters": "Data residency is the gating requirement in regulated and government deals across the Gulf, and Falcon being available in-country removes a common objection in those accounts. For SEs with Middle East exposure, this is a check-box win against vendors still routing regional telemetry offshore — ask prospects whether their current EDR/XDR keeps their data inside the Kingdom.",
+        "why_it_matters": "Data residency is the gating requirement in regulated and government deals across the Gulf, and Falcon being available in-country removes a common objection in those accounts. For SEs with Middle East exposure, this is a check-box win against vendors still routing regional telemetry offshore \u2014 ask prospects whether their current EDR/XDR keeps their data inside the Kingdom.",
         "url": "https://mid-east.info/crowdstrike-launches-sovereign-cloud-in-saudi-arabia-bringing-ai-native-cybersecurity-to-the-kingdom/",
         "tag": "launch",
         "published": "2026-11-06"
@@ -651,7 +710,7 @@
     "items": [
       {
         "vendor": "Cisco",
-        "title": "Nov 4 advisories: UCS Central RCE (CVE-2026-76506), ISE auth bypass, Unified CM XSS — no workarounds",
+        "title": "Nov 4 advisories: UCS Central RCE (CVE-2026-76506), ISE auth bypass, Unified CM XSS \u2014 no workarounds",
         "summary": "Cisco's Nov 4 PSIRT batch fixes three flaws: CVE-2026-76506 (CVSS 7.6), an authenticated remote code execution flaw in the UCS Central web interface via insufficient input validation; CVE-2026-20241 (CVSS 5.3), an authorization bypass in ISE/ISE-PIC that lets an unauthenticated remote attacker obtain an endpoint identity certificate; and CVE-2026-76419 (CVSS 6.1), a cross-site scripting flaw in the Unified CM web interface. Cisco lists no workarounds for any of the three and says it is not aware of public announcements or malicious use.",
         "why_it_matters": "UCS Central is the patch-now item: any authenticated user can turn a web session into command execution, file writes, or data disclosure, and the fix is 2.1(2c) or migrating off 2.0 and earlier. ISE customers should check certificate issuance, and Unified CM shops should confirm they are on 15SU5 or a fixed release. Cisco also notes it does not plan to publish more security hardening advisories for the rest of calendar 2026.",
         "url": "https://securityonline.info/cisco-ucs-central-cve-2026-76506-rce-patched/",
@@ -661,8 +720,8 @@
       {
         "vendor": "VMware by Broadcom",
         "title": "vSphere Express launches: standalone VMware returns as a 128-core tier; legacy standalone SKUs end Oct 11, 2027",
-        "summary": "Broadcom's Nov 4 VMware portfolio update introduces VMware vSphere Express, a fixed subscription SKU (VCF-VSP-EXP) built on vSphere 9 and available immediately in all regions, covering up to 128 cores per customer with vCenter Standard, ESX, Distributed Switch, vMotion, HA and vTPM 2.0 — but no vSAN or DRS, and one bundle maximum per customer. The same update adds VMware Live Recovery and VMware Compliance and Configuration Management to the VCF Advanced Services catalog, and previews AI Infrastructure Quickstart and native vSAN S3 object storage for the next VCF release in Broadcom's fiscal Q1 2027. Standalone vSphere Standard and Enterprise Plus reach end of service Oct 11, 2027; in the EEA they stay on sale until Oct 31, 2027 with extended support to Oct 31, 2028.",
-        "why_it_matters": "This is the answer for every small VMware shop that has been pushed toward VCF since perpetual licensing ended — a right-sized standalone tier finally exists. But Broadcom has not published pricing, so do not quote third-party channel estimates as official. Discovery should separate 'just need a hypervisor' accounts (Express fits) from shops that also need storage and networking (the Express math changes fast without vSAN/DRS), and every legacy standalone customer now has a hard Oct 11, 2027 deadline to plan around.",
+        "summary": "Broadcom's Nov 4 VMware portfolio update introduces VMware vSphere Express, a fixed subscription SKU (VCF-VSP-EXP) built on vSphere 9 and available immediately in all regions, covering up to 128 cores per customer with vCenter Standard, ESX, Distributed Switch, vMotion, HA and vTPM 2.0 \u2014 but no vSAN or DRS, and one bundle maximum per customer. The same update adds VMware Live Recovery and VMware Compliance and Configuration Management to the VCF Advanced Services catalog, and previews AI Infrastructure Quickstart and native vSAN S3 object storage for the next VCF release in Broadcom's fiscal Q1 2027. Standalone vSphere Standard and Enterprise Plus reach end of service Oct 11, 2027; in the EEA they stay on sale until Oct 31, 2027 with extended support to Oct 31, 2028.",
+        "why_it_matters": "This is the answer for every small VMware shop that has been pushed toward VCF since perpetual licensing ended \u2014 a right-sized standalone tier finally exists. But Broadcom has not published pricing, so do not quote third-party channel estimates as official. Discovery should separate 'just need a hypervisor' accounts (Express fits) from shops that also need storage and networking (the Express math changes fast without vSAN/DRS), and every legacy standalone customer now has a hard Oct 11, 2027 deadline to plan around.",
         "url": "https://blogs.vmware.com/cloud-foundation/2026/11/04/broadcom-vcf-portfolio-updates/",
         "tag": "launch",
         "published": "2026-11-04"
@@ -671,7 +730,7 @@
         "vendor": "Palo Alto Networks",
         "title": "Reportedly in talks to acquire AI-agent identity startup Clutch Security for ~$500M",
         "summary": "The Information reported Nov 4 that Palo Alto Networks is in talks to acquire Clutch Security, an Israeli startup whose software tracks the passwords and identity verification codes AI agents use to access systems (non-human identity security), for about $500 million. Neither side has confirmed a price or a deal. A separate Nov 5 report says Palo Alto is also in talks to acquire Beacon Security, a startup that builds AI agents for threat detection, investigation and response. If signed, Clutch would be Palo Alto's fifth announced acquisition this year.",
-        "why_it_matters": "Non-human identity is becoming the next platformization battleground: Palo Alto already bought Console (~$500M) in the same space this year, and CrowdStrike is buying Fiddler and Dreadnode for agent security. For SEs, this is a positioning signal, not a product yet — ask customers how they govern what their AI agents can log into, and note that agent identity is now a board-level acquisition theme across the security vendors.",
+        "why_it_matters": "Non-human identity is becoming the next platformization battleground: Palo Alto already bought Console (~$500M) in the same space this year, and CrowdStrike is buying Fiddler and Dreadnode for agent security. For SEs, this is a positioning signal, not a product yet \u2014 ask customers how they govern what their AI agents can log into, and note that agent identity is now a board-level acquisition theme across the security vendors.",
         "url": "https://aiweekly.co/alerts/palo-alto-in-talks-to-buy-ai-agent-startup-clutch-for-500m",
         "tag": "competitive",
         "published": "2026-11-04"
@@ -717,7 +776,7 @@
         "vendor": "Dell Technologies",
         "title": "CrowdStrike Falcon joins the Dell AI Factory with NVIDIA",
         "summary": "Announced Nov 2 at Fal.Con Europe, customers can buy CrowdStrike security together with Dell AI infrastructure through Dell's AI Ecosystem Program, aligned with NVIDIA's AI Factory Reference Architecture. Three Falcon capabilities are included: Falcon Guardian for runtime protection of AI agents (prompt injection, malicious behavior, data exposure) on NVIDIA OpenShell, Falcon Cloud Security for containers and Kubernetes, and Falcon Next-Gen SIEM; Dell MDR Services will exclusively manage these capabilities with 24x7 monitoring across the AI stack.",
-        "why_it_matters": "AI infrastructure deals now carry a security line item from day one, sold through Dell rather than bolted on later. For Dell AI Factory prospects, the discovery question is who owns agent and workload security in their AI build — and whether they want it on the Dell order.",
+        "why_it_matters": "AI infrastructure deals now carry a security line item from day one, sold through Dell rather than bolted on later. For Dell AI Factory prospects, the discovery question is who owns agent and workload security in their AI build \u2014 and whether they want it on the Dell order.",
         "url": "https://www.crowdstrike.com/en-us/press-releases/crowdstrike-dell-technologies-announce-integrated-ai-security-dell-ai-factory-nvidia/",
         "tag": "launch",
         "published": "2026-11-02"
@@ -726,7 +785,7 @@
         "vendor": "CrowdStrike",
         "title": "CrowdStrike buys Fiddler AI and Dreadnode, adds Falcon Guardian kill switch",
         "summary": "Announced Nov 3 at Fal.Con Europe, CrowdStrike agreed to acquire Fiddler AI (agent observability and explainability, to become Falcon Observe) and Dreadnode (automated pre-deployment AI security testing across 100+ attack strategies, mapped to OWASP, MITRE ATLAS and NIST). Both deals are expected to close in CrowdStrike's Q4 FY27 with capabilities generally available then; the combined price was reported by WSJ at about $495M (about $400M Fiddler, $95M Dreadnode) while CrowdStrike itself did not disclose terms. Separately, Falcon Guardian gained a kill switch that terminates agents acting abnormally.",
-        "why_it_matters": "CrowdStrike is now selling the full agent lifecycle: Dreadnode tests before deployment, Guardian enforces at runtime (including kill), Falcon Observe explains what the agent did afterward. That audit-trail story lands with regulated customers; the catch is timing — none of it is GA until Q4 FY27, so don't quote it as shipping today.",
+        "why_it_matters": "CrowdStrike is now selling the full agent lifecycle: Dreadnode tests before deployment, Guardian enforces at runtime (including kill), Falcon Observe explains what the agent did afterward. That audit-trail story lands with regulated customers; the catch is timing \u2014 none of it is GA until Q4 FY27, so don't quote it as shipping today.",
         "url": "https://cryptobriefing.com/crowdstrike-acquires-fiddler-ai-dreadnode/",
         "tag": "competitive",
         "published": "2026-11-03"
@@ -735,7 +794,7 @@
         "vendor": "NetApp",
         "title": "NetApp completes PEAK:AIO acquisition for AI-scale storage",
         "summary": "Announced Nov 2, NetApp completed its acquisition of PEAK:AIO, a UK software-defined storage vendor specializing in metadata services and parallel file systems. The technology will feed NetApp Novus, aimed at zettabyte-scale file systems for AI clouds and GPU-as-a-service providers, integrated into NetApp's ONTAP-based architecture. Terms were not disclosed and no commercial availability date or pricing for Novus was announced.",
-        "why_it_matters": "NetApp's AI-storage answer is now a metadata story: keep GPUs fed by scaling metadata and namespace independently of data. For AI-infrastructure prospects, ask about their metadata bottleneck and namespace growth — but position Novus as a direction, not a shippable product, until a GA date lands.",
+        "why_it_matters": "NetApp's AI-storage answer is now a metadata story: keep GPUs fed by scaling metadata and namespace independently of data. For AI-infrastructure prospects, ask about their metadata bottleneck and namespace growth \u2014 but position Novus as a direction, not a shippable product, until a GA date lands.",
         "url": "https://www.hpcwire.com/off-the-wire/netapp-completes-acquisition-of-peakaio/",
         "tag": "competitive",
         "published": "2026-11-02"
@@ -744,7 +803,7 @@
         "vendor": "VMware by Broadcom",
         "title": "LSEG renews VMware for five years on VCF 9 as NHS board exits to Nutanix",
         "summary": "The London Stock Exchange Group renewed its Broadcom agreement for another five years, with professional services to roll out VMware Cloud Foundation 9 across its private cloud. In the same week, the UK's NHS North East London Integrated Care Board said it exited legacy NetApp and VMware infrastructure for a Nutanix Cloud Infrastructure private cloud, cutting 22 NetApp nodes to eight Nutanix nodes and citing cost savings, simpler administration, and single-pane management.",
-        "why_it_matters": "Two opposite reference points in one week: a flagship financial-infrastructure customer doubling down on VCF 9, and a public-sector board using the Broadcom pricing change as its exit business case. Use LSEG against 'everyone is fleeing' claims with full-stack accounts, and the NHS story with cost-driven shops — but note the NHS win is about consolidation (22 nodes to 8), not just the hypervisor swap.",
+        "why_it_matters": "Two opposite reference points in one week: a flagship financial-infrastructure customer doubling down on VCF 9, and a public-sector board using the Broadcom pricing change as its exit business case. Use LSEG against 'everyone is fleeing' claims with full-stack accounts, and the NHS story with cost-driven shops \u2014 but note the NHS win is about consolidation (22 nodes to 8), not just the hypervisor swap.",
         "url": "https://www.datacenterdynamics.com/en/news/lseg-renews-agreement-with-broadcom-to-continue-using-vmware/",
         "tag": "competitive",
         "published": "2026-11-02"
