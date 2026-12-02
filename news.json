@@ -1,37 +1,64 @@
 {
-  "date": "2026-12-01",
-  "updated_at": "2026-12-01T07:15:00-05:00",
+  "date": "2026-12-02",
+  "updated_at": "2026-12-02T07:15:00-05:00",
   "items": [
     {
-      "vendor": "Dell Technologies",
-      "title": "Dell AI Data Platform adds NVIDIA cuDF GPU acceleration and OpenShell agent-access controls",
-      "summary": "Announced Dec 1 at NVIDIA GTC DC: Dell is adding NVIDIA cuDF acceleration to the Dell AI Data Platform's data engines — cuDF-accelerated Trino in the Data Analytics Engine ships in December 2026, and cuDF-accelerated Apache Spark with Apache Arrow plus a cuDF Router for automatic CPU/GPU job placement follow in the first half of 2027. Dell claims up to 5.84x faster TPC-DS runs in its testing. Separately, the NVIDIA OpenShell Reference Architecture with Dell PowerScale and ObjectScale is available now, giving AI agents policy-governed, audited access to enterprise file and object data. Dell also plans to support NVIDIA Vera RTX PRO and the Reference Architecture for Accelerated Data Processing on PowerEdge servers.",
-      "why_it_matters": "This is the sellable next step of the Dell AI Factory story: GPU-accelerated data prep plus a governance layer for agent access, which is exactly the objection security-conscious customers raise about agentic AI. Trino lands this month so it's quotable now; Spark is H1 2027, so don't let anyone sell it as shipping. The OpenShell integration is the differentiator to lead with against VAST/WEKA-style AI storage pitches — governed agent access, not just fast storage.",
-      "url": "https://www.dell.com/en-us/blog/dell-ai-data-platform-accelerates-enterprise-ai",
+      "vendor": "HPE",
+      "title": "HPE expands AI Factory with NVIDIA for governed agentic AI: hybrid model routing, CPU agent tier, token metering",
+      "summary": "Announced Dec 1 at NVIDIA GTC DC: HPE Private Cloud AI adds hybrid model routing (Q1 2027) using NVIDIA NeMo Switchyard to route inference across local and frontier models against customer-defined quality, performance and cost criteria, with pre-invocation token-cost estimates, budgets, rate limits and per-workload/team/agent consumption reporting. A dedicated CPU execution tier for AI agents runs on HPE ProLiant DL394 Gen12 powered by NVIDIA Vera, handling orchestration, tool calls and sandboxed code execution so GPUs stay free for token generation. Also new: Alletra Storage MP X10000 for multi-tenant AI on shared infrastructure, NVIDIA Vera RTX PRO Servers by HPE, chat-based agentic AIOps in AI Factory composer, and OpenShell Reference Architecture support. HPE claims Private Cloud AI cuts token costs up to 14x vs public cloud.",
+      "why_it_matters": "This is the governed-agentic-AI pitch in a box: routing, agent permissions, audit records and token economics in one turnkey stack \u2014 exactly the control questions customers raise before moving agents to production. The CPU tier is the sharpest SE angle: it answers 'why am I burning GPU time on tool calls?' Routing lands Q1 2027, so position it as coming, not shipping; the 14x/92% cost claims are HPE's own benchmarks, so make them prove it on the customer's workload mix.",
+      "url": "https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-advances-agentic-ai-with-nvidia-to-give-enterprises-control-over-ai-agents-data-and-token-costs.html",
       "tag": "launch",
       "published": "2026-12-01"
     },
     {
-      "vendor": "NVIDIA",
-      "title": "NVIDIA launches Vera RTX PRO Server and widens OpenShell agent governance at GTC DC",
-      "summary": "Announced Dec 1 at GTC Washington, D.C.: the new NVIDIA Vera RTX PRO Server pairs Vera CPUs with RTX PRO 6000 Blackwell Server Edition GPUs, ConnectX-9 SuperNICs and BlueField-4 DPUs, aimed at agentic AI workloads and enterprise knowledge access — NVIDIA claims up to 200x faster performance than x86 CPU-only servers for CUDA-X-accelerated tools, with systems offered by Cisco, Dell Technologies, HPE and Lenovo. NVIDIA-verified agent skills are claimed to improve agent task accuracy by 60%. OpenShell, the open agent runtime now hosted by the CNCF, was adopted by CrowdStrike, Databricks, EY, IBM, Nous Research, Palantir, Perplexity, Rockwell Automation, ServiceNow and Skild AI. Groq 3 LPX is in full production, with CrowdStrike, Cisco, Cloudflare, Fortinet, Palo Alto Networks and TrendAI reporting up to 20x faster agent safety and security models on it.",
-      "why_it_matters": "Two presales angles in one announcement: a new server platform to spec for agent workloads (Dell, HPE, Cisco and Lenovo will all sell it), and OpenShell becoming the de facto governance layer for enterprise agents — with the big security vendors all signing on. When customers ask how to control autonomous agents, OpenShell is now the vendor-neutral answer with real backing, and the Vera RTX PRO Server is the hardware that runs those agent tools locally instead of via cloud APIs.",
-      "url": "https://www.tradingview.com/news/globenewswire:a42f1ad08094b:0-nvidia-and-us-technology-leaders-make-agents-faster-and-safer/",
+      "vendor": "HPE",
+      "title": "HPE adds sovereign cloud controls at Discover Barcelona: air-gapped Private Cloud PC3000, Zerto multitenant recovery",
+      "summary": "Announced Dec 2 at HPE Discover Barcelona: HPE CloudOps Software now extends to sovereign cloud providers, with locally deployed software, reference architectures and operating controls for building cloud services inside defined geographic boundaries (founding members include Aveniq, Cegeka, Cheops, Inetum, Simac IT and Tinext Cloud). HPE Private Cloud PC3000 air-gapped goes GA in January 2027 for fully isolated private cloud across edge and core sites. The latest HPE Zerto Software adds multitenant recovery-as-a-service, HPE Morpheus HVM is validated for Red Hat Enterprise Linux guests, and OpsRamp gains an on-premises deployment option so operational telemetry stays in-country.",
+      "why_it_matters": "Sovereignty is now a full-stack HPE story \u2014 deployment, operations, cost and recovery \u2014 not just data residency, which is the frame regulated and public-sector customers are buying. The air-gapped PC3000 GA date (Jan 2027) is quotable now for pipeline; Zerto multitenant RaaS gives service providers a new managed-recovery offer to sell. Use it to re-open sovereignty conversations where the customer previously settled for 'data stays in-region.'",
+      "url": "https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-strengthens-sovereign-cloud-control-from-deployment-to-recovery.html",
+      "tag": "launch",
+      "published": "2026-12-02"
+    },
+    {
+      "vendor": "CrowdStrike",
+      "title": "CrowdStrike expands AWS collaboration with multi-billion-dollar AI security commitment, passes $5B in Marketplace sales",
+      "summary": "Announced Dec 1 at AWS re:Invent: CrowdStrike and AWS expanded their strategic collaboration with a multi-billion-dollar commitment aligning technology investment and joint go-to-market to secure AI adoption at scale \u2014 CrowdStrike invests more in AWS infrastructure, AWS invests more in the Falcon platform, with AWS as a design partner for Falcon Guardian, CrowdStrike's AI detection and response for AI agents. Separately, CrowdStrike passed $5 billion in cumulative AWS Marketplace sales, adding $3 billion in under two years, and was named AWS Global Security Technology Partner of the Year for the second consecutive year.",
+      "why_it_matters": "Two presales levers: Falcon purchases can burn down a customer's existing AWS commitments, which is the consolidation pitch in AWS-heavy accounts \u2014 and the $5B Marketplace figure is a scale proof point when a customer asks whether Falcon is a safe platform bet. Falcon Guardian's AWS design-partner status also strengthens the agent-security story against Palo Alto's Cortex XDR One. Note the dollar figure is a strategic commitment, not an itemized spend \u2014 don't quote it as a contract value.",
+      "url": "https://www.businesswire.com/news/home/20261130054222/en/CrowdStrike-Surpasses-%245-Billion-in-AWS-Marketplace-Sales",
+      "tag": "competitive",
+      "published": "2026-12-01"
+    },
+    {
+      "vendor": "Rubrik",
+      "title": "Rubrik unveils identity-based Blast Radius Investigation for AWS",
+      "summary": "Announced Dec 1 at AWS re:Invent: Rubrik Blast Radius Investigation for AWS, delivered through Rubrik AI, starts from a compromised identity to map which AWS resources were tampered with or reconfigured, identifies the last clean restore point before the first malicious change, and generates a guided, step-by-step recovery plan (including security groups, bucket policies and encryption settings) that teams review and approve before execution. Rubrik positions it against manual log-stitching across disconnected tools. Expected to be generally available in the coming months.",
+      "why_it_matters": "Identity is the attack path customers actually suffer now \u2014 attackers log in rather than break in \u2014 so an identity-scoped blast radius is a sharper incident-response story than generic anomaly detection. It is also the named version of the blast-radius bundle Rubrik teased as not-yet-GA with Autonomous Business Recovery in November, so track it as one capability maturing, not two. Not GA yet: don't let it be sold as shipping, and ask Cohesity to show its equivalent identity-scoping story for AWS.",
+      "url": "https://www.businesswire.com/news/home/20261201578926/en/Rubrik-Unveils-Blast-Radius-Investigation-for-AWS",
       "tag": "launch",
       "published": "2026-12-01"
     },
     {
-      "vendor": "Cohesity",
-      "title": "AWS Backup extends to on-premises and self-managed workloads on Cohesity technology",
-      "summary": "Announced Nov 30 at AWS re:Invent: AWS Backup has expanded beyond fully managed AWS services to protect on-premises workloads and self-managed workloads on Amazon EC2, using Cohesity's data protection technology integrated into AWS Backup. Customers manage those backups alongside their AWS resources in AWS Backup with unified management, governance and recovery. Cohesity also showcased Agent Resilience (protects agent memory, configurations, credentials and guardrails, starting with Amazon Bedrock), cloud application recovery via Cohesity Cloud Rebuild, and sovereign-cloud support through the AWS European Sovereign Cloud.",
-      "why_it_matters": "AWS putting Cohesity's engine inside its own backup service is a major endorsement to use in competitive deals — the hyperscaler's backup brand now runs on Cohesity, not Rubrik. For AWS-heavy customers it also collapses a tooling objection: on-prem protection now lives in the same AWS Backup console they already use. Note Agent Resilience is still select-customers only with GA targeted for end of 2026, so don't quote it as shipping.",
-      "url": "https://www.businesswire.com/news/home/20261130006660/en/",
+      "vendor": "Fortinet",
+      "title": "Fortinet launches FortiAIGate-as-a-Service, previews FortiAppSec Cloud traffic intelligence, ties FortiSASE to AWS VPC SSE",
+      "summary": "Announced Dec 1 at AWS re:Invent: FortiAIGate-as-a-Service delivers the guardrails, usage policies and spend controls of self-hosted FortiAIGate \u2014 blocking prompt injection and jailbreaks, preventing leaks of 35 types of sensitive data, capping spend by org, workspace, project and user \u2014 as a cloud service with no infrastructure to deploy or manage. Self-hosted FortiAIGate is scheduled for AWS Marketplace in Q4 2026; the as-a-service version is expected in early Q1 2027. Fortinet also previewed FortiAppSec Cloud traffic intelligence for coordinated attacks on web apps and APIs, and integrated FortiSASE with Amazon VPC SSE connect for simpler secure cloud access.",
+      "why_it_matters": "AI guardrails as a managed service removes the deployment objection that has slowed FortiAIGate adoption \u2014 customers who wouldn't self-host a gateway can now buy the same controls through Marketplace. The spend caps by project/user are the hook for customers worried about runaway agent token bills. Timeline discipline matters: the as-a-service version is early Q1 2027, so it's a roadmap conversation today, and the traffic-intelligence piece is only a preview with no date.",
+      "url": "https://kbi.media/press-release/fortinet-advances-ai-and-cloud-security/",
       "tag": "launch",
-      "published": "2026-11-30"
+      "published": "2026-12-01"
+    },
+    {
+      "vendor": "Cisco",
+      "title": "Cisco nginx advisory updated to v1.8 (Dec 1): ISE, NX-OS, Catalyst Center confirmed affected; IOS XR cleared",
+      "summary": "Cisco revised advisory cisco-sa-nginx-nov-2026-e8jska2s to v1.8 on Dec 1 (still Interim, High, CVSS 8.1). ISE, standalone NX-OS, Catalyst Center, UCS Director and Nexus 7000 are confirmed affected; IOS XR is now listed as not affected and no product remains under investigation. The advisory covers five nginx CVEs (CVE-2026-113425, CVE-2026-121810, CVE-2026-123007, CVE-2026-123633, CVE-2026-123634) that can lead to remote code execution via the mail proxy, HTTP/2, HTTP/3 and resolver components. v1.8 also filled in fixed-release dates for several products.",
+      "why_it_matters": "The affected-product list is now settled enough to act on: ISE and Catalyst Center in the estate means patch planning starts now, and IOS XR shops can stand down. Fixed releases are dated for several products, so the conversation moves from 'are we affected?' to 'which release and when?' \u2014 and because the advisory is still Interim, keep watching for further product additions.",
+      "url": "https://jdneer.com/blog/cisco-nginx-advisory-ise-nxos-catalyst-center",
+      "tag": "cve",
+      "published": "2026-12-01"
     }
   ],
   "prompt_of_the_day": {
-    "category": "Customer outreach",
-    "prompt": "Draft a short customer email about Dell's Dec 1, 2026 announcement at NVIDIA GTC DC: the Dell AI Data Platform is adding NVIDIA cuDF GPU acceleration — cuDF-accelerated Trino in the Data Analytics Engine ships in December 2026, and cuDF-accelerated Apache Spark with Apache Arrow plus a cuDF Router for automatic CPU/GPU job placement follow in the first half of 2027 (Dell claims up to 5.84x faster TPC-DS runs in its testing). The NVIDIA OpenShell Reference Architecture with Dell PowerScale and ObjectScale is available now, giving AI agents policy-governed, audited access to enterprise file and object data. Frame it for a customer piloting AI agents: the pitch is governed agent access to their data plus faster data prep, on infrastructure they own. Ask one discovery question about how they currently control what their AI agents can read or change. Keep it under 150 words, technical and direct."
+    "category": "Call prep",
+    "prompt": "Prepare 5 discovery questions for a customer who is moving AI agents from pilot to production, using these Dec 1-2, 2026 announcements: HPE Private Cloud AI now offers hybrid model routing (Q1 2027, via NVIDIA NeMo Switchyard) that routes inference across local and frontier models on quality/performance/cost criteria, a dedicated CPU execution tier on ProLiant DL394 Gen12 with NVIDIA Vera for agent tool calls and sandboxed code execution, and token metering with budgets and per-agent consumption reporting (HPE claims up to 14x lower token costs vs public cloud). Fortinet's FortiAIGate-as-a-Service (expected AWS Marketplace early Q1 2027) adds prompt-injection/jailbreak blocking, leak prevention for 35 sensitive-data types, and spend caps by org, workspace, project and user. CrowdStrike's Falcon Guardian is now an AWS design-partnered AI detection and response for agents. Rubrik's Blast Radius Investigation for AWS (GA in coming months) maps a compromised identity's blast radius across AWS resources and finds the last clean restore point. Frame each question to surface the customer's current controls: where inference runs, what agents are allowed to touch, how token spend is tracked, and how they would scope and recover from a compromised agent identity. End with one sentence on which vendor story fits each gap."
   }
 }
