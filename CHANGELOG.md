@@ -1,4 +1,7 @@
 # Changelog
+## 2026-12-03
+- Morning briefing: 3 items (HPE x2, CrowdStrike). Archive updated.
+
 ## 2026-12-02
 - Morning briefing: 6 items (HPE, CrowdStrike, Rubrik, Fortinet, Cisco). Archive updated.
 
