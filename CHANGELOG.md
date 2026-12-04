@@ -1,4 +1,7 @@
 # Changelog
+## 2026-12-04
+- Morning briefing: 5 items (Nutanix, Palo Alto Networks, CrowdStrike, Cisco, Dell Technologies). Archive updated.
+
 ## 2026-12-03
 - Morning briefing: 3 items (HPE x2, CrowdStrike). Archive updated.
 
