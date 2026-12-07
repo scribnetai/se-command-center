@@ -1,5 +1,46 @@
 [
   {
+    "date": "2026-12-07",
+    "items": [
+      {
+        "vendor": "Fortinet",
+        "title": "Fortinet drops 89 advisories covering ~100 flaws, 17 of them critical",
+        "summary": "Fortinet published 89 security advisories in a single day (Dec 4) addressing nearly 100 vulnerabilities across its portfolio, about 17 rated critical. FortiMail, FortiAuthenticator, FortiOS, FortiManager and FortiAnalyzer took the largest batches of critical fixes, and FortiSASE and FortiClient updates address critical bugs too. The standout is a FortiClient flaw dubbed Fortinet2Shell: a CORS misconfiguration that lets a malicious website execute arbitrary code on the victim's machine when FortiPAM is enabled. Fortinet reports no in-the-wild exploitation for this batch; the fixes are in the released updates, so the remediation is a patching cycle, not a config change.",
+        "why_it_matters": "A batch this wide means almost every Fortinet shop has something to patch, and the FortiClient RCE is the one to lead with \u2014 it only needs a user to visit a malicious site while FortiPAM is on, so the exposure is any managed endpoint, not just edge devices. Lead customer conversations with an inventory check (FortiClient + FortiPAM, FortiMail, FortiManager/FortiAnalyzer versions), then a patch window. Note the AI angle for credibility: Fortinet says frontier AI models in its product-security testing helped surface these defects.",
+        "url": "https://techbytes.app/posts/fortinet-patches-nearly-100-vulnerabilities/",
+        "tag": "cve",
+        "published": "2026-12-04"
+      },
+      {
+        "vendor": "Cisco",
+        "title": "Cisco patches ClamAV flaws in Secure Endpoint Connector; rated High on Windows",
+        "summary": "Cisco PSIRT published its ClamAV advisory on Dec 4, covering ten CVEs (including CVE-2026-76411, CVE-2026-76414 through CVE-2026-76417, CVE-2026-76421, CVE-2026-76422, CVE-2026-76430, CVE-2026-76515 and CVE-2026-76516) in the ClamAV engine bundled with Cisco Secure Endpoint Connector for Windows, Linux and Mac. The flaws can let a remote attacker bypass configured file and scan time limits and cause denial of service, interrupting scanning. Cisco rates the impact High on Windows because the ClamAV process runs in a privileged context there, and states there are no workarounds \u2014 software updates are released.",
+        "why_it_matters": "Secure Endpoint is in a lot of estates, and a scanning DoS is the kind of thing that quietly degrades protection rather than announcing itself \u2014 customers won't see an alert, they'll see scans timing out. The Windows High rating is the urgency lever: the privileged scanning context makes it more than a nuisance. Ask customers which connector version they're on and whether Windows endpoints are covered by the update; there is no workaround to fall back on.",
+        "url": "https://www.enterprotect.com/advisories/cisco-secure-endpoint-connector-clamav-vulnerability-what-msps-need-to-know",
+        "tag": "cve",
+        "published": "2026-12-04"
+      },
+      {
+        "vendor": "Everpure",
+        "title": "Everpure: hyperscaler revenue scaling up as component price hikes push customers toward subscription",
+        "summary": "Speaking at the UBS Global Technology and AI Conference (reported Dec 5), Everpure CTO and Growth Officer Rob Lee said hyperscaler revenue is beginning to contribute materially and should grow further in Q4, with a second top-five hyperscaler design win already banked. He described the year's price increases across storage, computing and networking as 'unprecedented,' said the shift toward higher-end products continues, and noted more customers are considering Evergreen//One, the storage subscription offering, in response to pricing pressure. Everpure reduced prices on average across its portfolio for fiscal Q4, and intends to run its core array business near the low end of its 65-70% gross margin range.",
+        "why_it_matters": "Two usable angles: first, the hyperscaler ramp is third-party validation for FlashBlade in AI workloads \u2014 useful when a customer asks whether all-flash still wins at AI scale. Second, the pricing story is a live objection-handler: with component costs pushing list prices up across the industry, Evergreen//One subscription is Everpure's own answer to sticker shock, so position it early in deals where capex approval is the blocker rather than letting it surface as a discount request.",
+        "url": "https://transcriptdaily.com/2026/12/05/everpure-sees-hyperscaler-revenue-grow-as-enterprise-storage-demand-holds-strong.html",
+        "tag": "pricing",
+        "published": "2026-12-05"
+      },
+      {
+        "vendor": "HPE",
+        "title": "HPE: server and networking orders running ~2x revenue growth, but component costs keep rising into 2027",
+        "summary": "HPE Chief Strategy Officer Shannon Cross told the UBS Global Tech and AI Conference (reported Dec 6) that order growth was more than twice revenue growth last fiscal year and nearly twice in Q4, with particularly strong enterprise and sovereign demand \u2014 including a $3.5B hyperscaler order for on-premises inferencing discussed last quarter. The constraint is supply: HPE is watching for cancellations and double-ordering but has seen neither. Cross said HPE expects component costs to keep increasing through 2027, though more slowly, with costs passed through to customers roughly one-to-one. Networking revenue grew 12% last quarter (campus/branch +16%), and HPE raised its Juniper synergy target to at least $800M from $600M.",
+        "why_it_matters": "This is a quote-validity and lead-time story: demand is outrunning supply on ProLiant and HPE networking, and component costs are being passed through 1:1 into 2027, so quotes will move and delivery dates are the risk, not the price alone. Use it to set expectations early on server and switching deals and to justify locking pricing now. The Juniper synergy raise is also a useful proof point that the networking integration is ahead of plan \u2014 worth citing when a customer asks whether HPE's switching roadmap is stable post-acquisition.",
+        "url": "https://www.defenseworld.net/2026/12/06/hewlett-packard-enterprise-orders-surge-but-supply-constraints-threaten-revenue-growth.html",
+        "tag": "pricing",
+        "published": "2026-12-06"
+      }
+    ]
+  },
+  {
     "date": "2026-12-04",
     "items": [
       {
@@ -716,138 +757,6 @@
         "url": "https://www.computerweekly.com/microscope/news/366653716/Expansion-the-theme-with-Nutanix-Elevate-enhancements",
         "tag": "promo",
         "published": "2026-11-05"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-06",
-    "items": [
-      {
-        "vendor": "Dell Technologies",
-        "title": "Dell expands cyber resilience: quantum-safe PowerStore encryption, identity resilience, MDR for Identity",
-        "summary": "Dell broadened its security and resilience portfolio: the latest PowerStore software adds quantum-safe data-in-flight encryption over Fibre Channel (available November 2026), PowerProtect gains identity resilience for Active Directory, Entra ID and Okta, Managed Detection and Response for Identity is now available, and Resilience Operations for AI plus an expanded PowerProtect AI Assistant are live. A Post-Quantum Readiness Assessment service also lands in November, with PowerProtect/PowerScale snapshot orchestration following in December.",
-        "why_it_matters": "Identity is now the front door in most breaches, and Dell is selling resilience as a bundle \u2014 storage encryption, identity recovery, and AI-factory hardening in one conversation. For SEs this is a cross-sell wedge into existing PowerStore/PowerProtect accounts: ask who owns identity recovery today, and whether their FC encryption story covers harvest-now-decrypt-later risk.",
-        "url": "https://techbuzzireland.com/2026/11/05/dell-technologies-strengthens-cybersecurity-and-resilience-across-ai-environments-identity-and-infrastructure/",
-        "tag": "launch",
-        "published": "2026-11-05"
-      },
-      {
-        "vendor": "Cisco",
-        "title": "Second critical Secure Email Gateway RCE (CVE-2026-76519, CVSS 9.8) actively exploited \u2014 patch Content Scanner Tools",
-        "summary": "Cisco rates CVE-2026-76519 critical (CVSS 9.8): a single email with a crafted attachment can give an unauthenticated attacker root on Secure Email Gateway, with Cisco aware of active exploitation in October. Only gateways with the File Reputation service (AMP) enabled on a mail policy and Content Scanner Tools below 25.3.0.5525 are affected. Fix is Content Scanner Tools 25.3.0.5525 or later (no reboot), or AsyncOS 15.5.5-014 / 16.5.0-780. There is no workaround.",
-        "why_it_matters": "A second critical SEG remote-root flaw in as many days (yesterday's briefing covered CVE-2026-76461) means every self-hosted SEG customer needs a version check this week, not next quarter. The fix is a tools update, not a full upgrade \u2014 low friction, so there is no good reason to defer. Ask customers whether File Reputation is even enabled; if it is off, they are not exposed to this one.",
-        "url": "https://clearsecurity.vision/en/blog/2026-11-04-patches-that-cannot-wait-november-2026/",
-        "tag": "cve",
-        "published": "2026-11-05"
-      },
-      {
-        "vendor": "VMware by Broadcom",
-        "title": "vSphere 8 gets an EEA-only lifeline: Standard and Enterprise Plus on sale to Oct 31, 2027, support to Oct 31, 2028",
-        "summary": "Broadcom quietly carved out European Economic Area customers from the vSphere 8 end-of-life calendar: in the EEA, vSphere Standard 8 and Enterprise Plus 8 stay on sale until October 31, 2027, with Extended Support included in active subscriptions until the earlier of the subscription end date or October 31, 2028. Everywhere else, end of general support is still October 11, 2027. The carve-out follows an EU antitrust investigation into Broadcom's VMware channel changes and a General Court ruling on November 3.",
-        "why_it_matters": "VMware's EOL date is now a regional variable \u2014 a US customer and an EEA customer on the same vSphere 8 build have different deadlines, and the EEA one gets roughly a year more. That changes renewal conversations immediately: EEA accounts can slow-walk a VCF 9 migration, while US accounts cannot. It also signals Broadcom will bend under regulatory pressure, which is leverage in renewal negotiations.",
-        "url": "https://www.theregister.com/virtualization/2026/11/05/vmware-quietly-offers-european-users-extended-sales-and-support-for-low-end-vsphere/5307732",
-        "tag": "eol",
-        "published": "2026-11-05"
-      },
-      {
-        "vendor": "Rubrik",
-        "title": "Rubrik-Hosted Protection for on-prem NAS goes GA \u2014 hosted backup storage, no customer hardware",
-        "summary": "Rubrik announced Rubrik-Hosted Protection for On-Premise Unstructured Data, generally available since November 3, 2026. Built on NAS Cloud Direct, Rubrik operates the backup storage, capacity and updates in its own cloud while lightweight data movers on the customer's existing servers connect NAS to it \u2014 no backup appliances to buy, rack or maintain. Backups land in an isolated, immutable vault on a separate identity domain; recovery can target a different array, cloud storage, or an isolated recovery environment. Anomaly detection runs on every backup; sensitive-data discovery for primary shares is still in preview.",
-        "why_it_matters": "This removes the biggest objection in NAS backup deals \u2014 the customer having to buy and size backup hardware for petabytes of unstructured data. It turns a capex-heavy conversation into an opex one and directly challenges Cohesity's appliance/software story. Ask NAS-heavy accounts (medical imaging, seismic, design, AI datasets) how much unstructured data sits unprotected because the hardware business case never cleared.",
-        "url": "https://www.businesswire.com/news/home/20261105439575/en/Rubrik-Extends-Cyber-Resilience-Across-Enterprise-Unstructured-Data",
-        "tag": "launch",
-        "published": "2026-11-05"
-      },
-      {
-        "vendor": "Nutanix",
-        "title": "Expedient adds multitenant cloud on Nutanix SP Central, lowering the on-ramp to managed cloud and governed AI",
-        "summary": "Expedient expanded its Nutanix partnership with a multitenant deployment model for Expedient Cloud Powered by Nutanix, built on Nutanix SP Central. The same AHV-based platform now spans multitenant and dedicated cloud, edge, disaster recovery and AI workloads, with workloads portable across on-premises, dedicated and multitenant environments without conversion. Expedient earned Powered by Nutanix: Verified Solutions qualification for its dedicated private cloud, multitenant private cloud and DR-as-a-service offerings.",
-        "why_it_matters": "Multitenancy is the service-provider story Nutanix has been building toward \u2014 it lets SPs serve smaller customers profitably on the same platform, which is exactly the segment VMware's VCSP changes stranded. For SEs, this is a proof point that the Nutanix SP ecosystem is maturing: ask VMware-dependent SPs and midmarket accounts whether their provider can offer a managed Nutanix path at a price point dedicated cloud never reached.",
-        "url": "https://www.prnewswire.com/news-releases/expedient-expands-partnership-with-nutanix-with-multitenant-cloud-lowering-the-barrier-to-modern-cloud-and-governed-ai-302930942.html",
-        "tag": "competitive",
-        "published": "2026-11-05"
-      },
-      {
-        "vendor": "NVIDIA",
-        "title": "NVIDIA publishes Vera CPU benchmarks: 2x agent speed, 1.6x more agents per watt than the fastest x86",
-        "summary": "NVIDIA published Vera CPU results from a 100 MW datacenter comparison, claiming 2x faster agent speed than the most energy-efficient x86 CPU and 1.6x more agents per watt than the fastest x86 CPU. Partner data: Perplexity ran agentic coding tasks ~1.5x faster and plans a production Vera deployment; DeepInfra measured up to 2.2x on agentic orchestration; ClickHouse topped the ClickBench leaderboard on a dual-socket Vera box; Daytona spun up 1,000 agent sandboxes in 10.8s. Vera is an 88-core (176-thread) Arm CPU that can host Vera Rubin systems or run standalone for agentic AI and analytics.",
-        "why_it_matters": "NVIDIA is now benchmarking a CPU against x86 on agent workloads \u2014 the host CPU is becoming a selling point in AI deals, not an afterthought. Dell is already shipping Vera servers (PowerEdge R8822 this month, M9882 in Q1 2027), so expect Vera to show up in AI Factory quotes. Treat the numbers as vendor benchmarks: the Perplexity/DeepInfra production data points are the credible part, not the headline multiples.",
-        "url": "https://www.unite.ai/nvidia-pits-vera-cpu-against-x86-on-agent-speed-and-power-capacity/",
-        "tag": "competitive",
-        "published": "2026-11-05"
-      },
-      {
-        "vendor": "CrowdStrike",
-        "title": "CrowdStrike launches sovereign cloud in Saudi Arabia for in-country data residency",
-        "summary": "CrowdStrike launched a sovereign cloud deployment of the Falcon platform in Saudi Arabia, available immediately to customers and authorized partners. Government entities, critical national infrastructure and enterprises get the full Falcon platform with in-country data residency combined with global threat intelligence.",
-        "why_it_matters": "Data residency is the gating requirement in regulated and government deals across the Gulf, and Falcon being available in-country removes a common objection in those accounts. For SEs with Middle East exposure, this is a check-box win against vendors still routing regional telemetry offshore \u2014 ask prospects whether their current EDR/XDR keeps their data inside the Kingdom.",
-        "url": "https://mid-east.info/crowdstrike-launches-sovereign-cloud-in-saudi-arabia-bringing-ai-native-cybersecurity-to-the-kingdom/",
-        "tag": "launch",
-        "published": "2026-11-06"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-05",
-    "items": [
-      {
-        "vendor": "Cisco",
-        "title": "Nov 4 advisories: UCS Central RCE (CVE-2026-76506), ISE auth bypass, Unified CM XSS \u2014 no workarounds",
-        "summary": "Cisco's Nov 4 PSIRT batch fixes three flaws: CVE-2026-76506 (CVSS 7.6), an authenticated remote code execution flaw in the UCS Central web interface via insufficient input validation; CVE-2026-20241 (CVSS 5.3), an authorization bypass in ISE/ISE-PIC that lets an unauthenticated remote attacker obtain an endpoint identity certificate; and CVE-2026-76419 (CVSS 6.1), a cross-site scripting flaw in the Unified CM web interface. Cisco lists no workarounds for any of the three and says it is not aware of public announcements or malicious use.",
-        "why_it_matters": "UCS Central is the patch-now item: any authenticated user can turn a web session into command execution, file writes, or data disclosure, and the fix is 2.1(2c) or migrating off 2.0 and earlier. ISE customers should check certificate issuance, and Unified CM shops should confirm they are on 15SU5 or a fixed release. Cisco also notes it does not plan to publish more security hardening advisories for the rest of calendar 2026.",
-        "url": "https://securityonline.info/cisco-ucs-central-cve-2026-76506-rce-patched/",
-        "tag": "cve",
-        "published": "2026-11-04"
-      },
-      {
-        "vendor": "VMware by Broadcom",
-        "title": "vSphere Express launches: standalone VMware returns as a 128-core tier; legacy standalone SKUs end Oct 11, 2027",
-        "summary": "Broadcom's Nov 4 VMware portfolio update introduces VMware vSphere Express, a fixed subscription SKU (VCF-VSP-EXP) built on vSphere 9 and available immediately in all regions, covering up to 128 cores per customer with vCenter Standard, ESX, Distributed Switch, vMotion, HA and vTPM 2.0 \u2014 but no vSAN or DRS, and one bundle maximum per customer. The same update adds VMware Live Recovery and VMware Compliance and Configuration Management to the VCF Advanced Services catalog, and previews AI Infrastructure Quickstart and native vSAN S3 object storage for the next VCF release in Broadcom's fiscal Q1 2027. Standalone vSphere Standard and Enterprise Plus reach end of service Oct 11, 2027; in the EEA they stay on sale until Oct 31, 2027 with extended support to Oct 31, 2028.",
-        "why_it_matters": "This is the answer for every small VMware shop that has been pushed toward VCF since perpetual licensing ended \u2014 a right-sized standalone tier finally exists. But Broadcom has not published pricing, so do not quote third-party channel estimates as official. Discovery should separate 'just need a hypervisor' accounts (Express fits) from shops that also need storage and networking (the Express math changes fast without vSAN/DRS), and every legacy standalone customer now has a hard Oct 11, 2027 deadline to plan around.",
-        "url": "https://blogs.vmware.com/cloud-foundation/2026/11/04/broadcom-vcf-portfolio-updates/",
-        "tag": "launch",
-        "published": "2026-11-04"
-      },
-      {
-        "vendor": "Palo Alto Networks",
-        "title": "Reportedly in talks to acquire AI-agent identity startup Clutch Security for ~$500M",
-        "summary": "The Information reported Nov 4 that Palo Alto Networks is in talks to acquire Clutch Security, an Israeli startup whose software tracks the passwords and identity verification codes AI agents use to access systems (non-human identity security), for about $500 million. Neither side has confirmed a price or a deal. A separate Nov 5 report says Palo Alto is also in talks to acquire Beacon Security, a startup that builds AI agents for threat detection, investigation and response. If signed, Clutch would be Palo Alto's fifth announced acquisition this year.",
-        "why_it_matters": "Non-human identity is becoming the next platformization battleground: Palo Alto already bought Console (~$500M) in the same space this year, and CrowdStrike is buying Fiddler and Dreadnode for agent security. For SEs, this is a positioning signal, not a product yet \u2014 ask customers how they govern what their AI agents can log into, and note that agent identity is now a board-level acquisition theme across the security vendors.",
-        "url": "https://aiweekly.co/alerts/palo-alto-in-talks-to-buy-ai-agent-startup-clutch-for-500m",
-        "tag": "competitive",
-        "published": "2026-11-04"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-04",
-    "items": [
-      {
-        "vendor": "Cisco",
-        "title": "Critical Secure Email Gateway flaw allows unauthenticated remote code execution as root (CVE-2026-76461)",
-        "summary": "Cisco's Nov 3 advisory describes a SQL injection flaw in email parsing in AsyncOS for Secure Email Gateway that lets an unauthenticated remote attacker send a crafted email and run arbitrary commands with root privileges. Cisco reports no workarounds; the fixed release is 16.5.0-780, and customers on 15.5.5-014 should confirm they have the updated fix and that the Retro Remediation Engine is at version 4.0.2 or later. Cisco Secure Email Cloud devices have already been upgraded by Cisco, and Cisco says it contacted cloud customers where it found signs of compromise.",
-        "why_it_matters": "Any on-prem Secure Email Gateway on an affected release is a patch-now conversation, not a next-maintenance-window one. Ask customers to confirm their AsyncOS train, check mail_logs for suspicious SQL statements across every cluster member, and note that a compromised appliance may expose cluster SSH keys, so Cisco recommends restoring every member of an affected cluster to a secure configuration.",
-        "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-inj-2bLVGmhX",
-        "tag": "cve",
-        "published": "2026-11-03"
-      },
-      {
-        "vendor": "Palo Alto Networks",
-        "title": "25 PAN-OS systems compromised by chaining PHP2Shell flaws with a Linux privilege-escalation flaw",
-        "summary": "F5 Labs' Nov 4 threat bulletin reports attackers compromised 25 PAN-OS systems (24 perimeter firewalls and one internal management server) by chaining the critical PHP2Shell remote code execution flaws (CVE-2026-109618 and CVE-2026-109619, CVSS 9.2) with the Fragnesia Linux kernel privilege-escalation flaw (CVE-2026-46300). The exploit targeted the PAN-OS appweb management server's PHP 8.0.30 build, escalated to root, and established a persistent reverse SSH tunnel used to pivot internally and harvest directory-service credentials.",
-        "why_it_matters": "This turns a PHP patch story into a firewall-compromise story: PAN-OS customers should apply vendor-supported PAN-OS remediations urgently and check management-plane exposure, not just edge patch status. For standalone PHP deployments the mitigations are upgrading to PHP 8.2.35, 8.3.36, 8.4.27 or 8.5.12, or temporarily disabling session.upload_progress.enabled.",
-        "url": "https://www.f5.com/labs/articles/weekly-threat-bulletin-november-4th-2026",
-        "tag": "cve",
-        "published": "2026-11-04"
-      },
-      {
-        "vendor": "Nutanix",
-        "title": "Nutanix and Supermicro plan a jointly engineered private AI inference system for early 2027",
-        "summary": "Nutanix and Supermicro announced plans for a jointly engineered AI infrastructure solution for private inference, combining the Nutanix Cloud Platform and Nutanix Agentic AI with Supermicro servers, NVIDIA GPUs and NVIDIA Spectrum-X networking. The system is described as using Supermicro nodes with eight NVIDIA Blackwell Ultra GPUs each, aimed at moving AI projects from experimentation to production without integrating multiple infrastructure technologies. Availability is planned for early 2027 through Supermicro and its channel partners.",
-        "why_it_matters": "The pitch is inference cost control on-prem versus per-token cloud billing, with GPU resources kept under the customer's control. Position it as a planned system, not a quotable SKU: discovery should focus on private inference cost and data-control requirements, and any quote must wait for validated configurations and GA dates.",
-        "url": "https://www.intelligentcio.com/me/2026/11/04/nutanix-and-supermicro-collaborate-to-reduce-enterprise-ai-inference-costs/",
-        "tag": "launch",
-        "published": "2026-11-04"
       }
     ]
   }
