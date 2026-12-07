@@ -1,4 +1,7 @@
 # Changelog
+## 2026-12-07
+- Morning briefing: 4 items (Fortinet, Cisco, Everpure, HPE). Archive updated.
+
 ## 2026-12-04
 - Morning briefing: 5 items (Nutanix, Palo Alto Networks, CrowdStrike, Cisco, Dell Technologies). Archive updated.
 
