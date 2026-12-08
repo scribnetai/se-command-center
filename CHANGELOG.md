@@ -1,4 +1,8 @@
 # Changelog
+
+## 2026-12-08
+- Morning briefing: 3 items (VMware by Broadcom, Cisco). Archive updated.
+
 ## 2026-12-07
 - Morning briefing: 4 items (Fortinet, Cisco, Everpure, HPE). Archive updated.
 
