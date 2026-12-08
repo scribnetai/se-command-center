@@ -1,5 +1,37 @@
 [
   {
+    "date": "2026-12-08",
+    "items": [
+      {
+        "vendor": "VMware by Broadcom",
+        "title": "VMware sues Rimini Street over licensing, days before its vSphere+ subscription expires",
+        "summary": "VMware (Broadcom) filed a Dec 3 complaint in the U.S. District Court, Northern District of California, accusing Rimini Street of breach of contract and copyright infringement over alleged unauthorized reproduction and distribution of VMware products. The dispute stems from a license audit Broadcom opened in March; Rimini Street bought a three-year vSphere+ license for 1,920 units through reseller DataEndure, and that subscription expires Dec 16, 2026. VMware is seeking an injunction barring Rimini Street from reproducing, distributing or deploying VMware software outside a valid license after that date, plus compensation for unauthorized deployments. The suit targets Rimini Street's own licenses, not its customers, and does not directly challenge the third-party support model. Broadcom is also still litigating a similar audit-based case against Siemens.",
+        "why_it_matters": "This is the licensing story to lead with for any customer sitting on the fence about Broadcom's bundled subscriptions: the third-party support escape hatch now has a live court case hanging over it, and the Dec 16 expiry is a hard date, not a negotiating posture. A Rimini Street survey cited in the piece found nearly half of 250+ VMware shops have yet to adopt Broadcom's bundled private-cloud subscription, and a third plan to move to another vendor, so expect customers to ask whether third-party support is still a safe bridge. The honest answer: the suit is against Rimini Street's licenses, not its customers, so don't sell it as an immediate risk to a customer's own estate, but do flag that the support model itself is now contested in court and vSphere 8 support ends in October.",
+        "url": "https://www.channeldive.com/news/broadcom-vmware-sues-rimini-street-licensing-dispute/876616/",
+        "tag": "licensing",
+        "published": "2026-12-07"
+      },
+      {
+        "vendor": "Cisco",
+        "title": "Cisco Catalyst SD-WAN control plane hit by CVSS 10.0 auth bypass (CVE-2026-20127); no workaround",
+        "summary": "Cisco PSIRT published a final advisory (cisco-sa-sdwan-rpa-EHchtZk) for CVE-2026-20127, a critical flaw in the peering authentication mechanism of Catalyst SD-WAN Controller (formerly vSmart), Manager (formerly vManage) and Validator (formerly vBond), regardless of device configuration. An unauthenticated remote attacker can send crafted requests to log in as a high-privileged internal account and reach NETCONF to change SD-WAN fabric configuration. On-premises and Cisco-hosted cloud deployments are affected, including Cisco-managed and FedRAMP environments. Cisco has released fixed software and states no workarounds exist.",
+        "why_it_matters": "A 10.0 on the SD-WAN control plane is an emergency-change conversation, not a routine patch cycle: compromise of Controller/Manager/Validator means an attacker can reroute or disrupt traffic across branches and data centers. The exposure is unusually broad because it applies regardless of configuration and covers hosted and FedRAMP deployments too, so hosted customers need written confirmation of remediation from Cisco or their MSP. Lead with an inventory check of every Controller, Manager and Validator instance, then the fixed releases in the advisory; also review recent fabric config changes and NETCONF activity for anomalies.",
+        "url": "https://ciso.com.sa/news/critical-authentication-bypass-in-cisco-catalyst-sd-wan-control-components-patch-now-no-wo",
+        "tag": "cve",
+        "published": "2026-12-05"
+      },
+      {
+        "vendor": "VMware by Broadcom",
+        "title": "Public exploit now available for the vCenter 9.8 auth bypass (CVE-2026-123903)",
+        "summary": "A public proof-of-concept exploit for CVE-2026-123903, the critical vCenter Server Directory Service authentication bypass (CVSS 9.8) patched in VMSA-2026-0011 on Nov 24, is now available, and Rapid7 says it has validated that the exploit achieves the authentication bypass. The flaw is reachable over LDAP and is distinct from the exploited CVE-2026-123890 fixed five days earlier, so patching the first bug does not fix this one. As of the Dec 3 CISA catalog update there were no known public reports of exploitation in the wild and the CVE was not in CISA's Known Exploited Vulnerabilities catalog. Fixed versions are vCenter 9.1.2, 9.0.2.0300, 8.0 U3m and VCF 5.2.5; vCenter 7.0 has no public fix.",
+        "why_it_matters": "This is the escalation of the Nov 30 briefing's VMSA-2026-0011 item: a validated public exploit turns a patch-soon advisory into a patch-now one, and Rapid7 recommends patching exposed vCenter servers outside normal cycles. Any customer who patched only the earlier CVE-2026-123890 is still exposed, so re-check the estate against the VMSA-2026-0011 fixed builds rather than assuming the November patch round covered it. Flag the upgrade gotcha from the earlier briefing too: installing vCenter 8.0 U3m or 9.0.2.0200 blocks a later upgrade to VCF 9.1.1, so check the upgrade path before patching.",
+        "url": "https://breachnews.com/research/vmware-vcenter-cve-2026-123903-authentication-bypass/",
+        "tag": "cve",
+        "published": "2026-12-04"
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "items": [
       {
