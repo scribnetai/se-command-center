@@ -1,37 +1,46 @@
 {
-  "date": "2026-12-08",
-  "updated_at": "2026-12-08T07:14:00-05:00",
+  "date": "2026-12-09",
+  "updated_at": "2026-12-09T07:20:00-05:00",
   "items": [
     {
-      "vendor": "VMware by Broadcom",
-      "title": "VMware sues Rimini Street over licensing, days before its vSphere+ subscription expires",
-      "summary": "VMware (Broadcom) filed a Dec 3 complaint in the U.S. District Court, Northern District of California, accusing Rimini Street of breach of contract and copyright infringement over alleged unauthorized reproduction and distribution of VMware products. The dispute stems from a license audit Broadcom opened in March; Rimini Street bought a three-year vSphere+ license for 1,920 units through reseller DataEndure, and that subscription expires Dec 16, 2026. VMware is seeking an injunction barring Rimini Street from reproducing, distributing or deploying VMware software outside a valid license after that date, plus compensation for unauthorized deployments. The suit targets Rimini Street's own licenses, not its customers, and does not directly challenge the third-party support model. Broadcom is also still litigating a similar audit-based case against Siemens.",
-      "why_it_matters": "This is the licensing story to lead with for any customer sitting on the fence about Broadcom's bundled subscriptions: the third-party support escape hatch now has a live court case hanging over it, and the Dec 16 expiry is a hard date, not a negotiating posture. A Rimini Street survey cited in the piece found nearly half of 250+ VMware shops have yet to adopt Broadcom's bundled private-cloud subscription, and a third plan to move to another vendor, so expect customers to ask whether third-party support is still a safe bridge. The honest answer: the suit is against Rimini Street's licenses, not its customers, so don't sell it as an immediate risk to a customer's own estate, but do flag that the support model itself is now contested in court and vSphere 8 support ends in October.",
-      "url": "https://www.channeldive.com/news/broadcom-vmware-sues-rimini-street-licensing-dispute/876616/",
-      "tag": "licensing",
-      "published": "2026-12-07"
+      "vendor": "Cohesity",
+      "title": "Cohesity Photon launches: CX10K all-flash appliance claims up to 20x faster cyber recovery",
+      "summary": "Cohesity announced Cohesity Photon on Dec 8, pairing the CX10K \u2014 its next-generation 1U all-flash data protection appliance built on high-density QLC flash and 5th Gen AMD EPYC processors \u2014 with QLC Accelerator, a patent-pending software feature in Cohesity Data Cloud that optimizes I/O parallelization, caching, metadata batching and the file system. Cohesity claims up to 20x faster recovery than its C5000/C6000 hybrid appliances, with about 430 TB raw per rack unit (~6 PB in 14 RU vs 44 RU for the same capacity on CX8000), 3x greater density and up to 60% power savings per terabyte. Both the CX10K and QLC Accelerator are available now, aimed at multi-petabyte estates where recovery speed defines the 'minimum viable company' after a cyberattack.",
+      "why_it_matters": "Recovery speed is the ransomware conversation \u2014 this gives Cohesity a concrete, GA hardware story for the 'how fast are we back?' question, and the density/power angle lands in AI-constrained data centers where backup competes with GPU racks for floor space and watts. Caveat to carry into the room: the 20x figure is Cohesity's own claim measured against its own older hybrid gear, not against Rubrik, so make Cohesity demo a multi-petabyte restore at the customer's scale rather than quoting the datasheet.",
+      "url": "https://www.cohesity.com/newsroom/press/new-cohesity-photon-solution-delivers-faster-cyber-recoveries/",
+      "tag": "launch",
+      "published": "2026-12-08"
     },
     {
-      "vendor": "Cisco",
-      "title": "Cisco Catalyst SD-WAN control plane hit by CVSS 10.0 auth bypass (CVE-2026-20127); no workaround",
-      "summary": "Cisco PSIRT published a final advisory (cisco-sa-sdwan-rpa-EHchtZk) for CVE-2026-20127, a critical flaw in the peering authentication mechanism of Catalyst SD-WAN Controller (formerly vSmart), Manager (formerly vManage) and Validator (formerly vBond), regardless of device configuration. An unauthenticated remote attacker can send crafted requests to log in as a high-privileged internal account and reach NETCONF to change SD-WAN fabric configuration. On-premises and Cisco-hosted cloud deployments are affected, including Cisco-managed and FedRAMP environments. Cisco has released fixed software and states no workarounds exist.",
-      "why_it_matters": "A 10.0 on the SD-WAN control plane is an emergency-change conversation, not a routine patch cycle: compromise of Controller/Manager/Validator means an attacker can reroute or disrupt traffic across branches and data centers. The exposure is unusually broad because it applies regardless of configuration and covers hosted and FedRAMP deployments too, so hosted customers need written confirmation of remediation from Cisco or their MSP. Lead with an inventory check of every Controller, Manager and Validator instance, then the fixed releases in the advisory; also review recent fabric config changes and NETCONF activity for anomalies.",
-      "url": "https://ciso.com.sa/news/critical-authentication-bypass-in-cisco-catalyst-sd-wan-control-components-patch-now-no-wo",
-      "tag": "cve",
-      "published": "2026-12-05"
+      "vendor": "Dell Technologies",
+      "title": "Dell launches Creator Edition Desktop on NVIDIA RTX Spark, running models up to 200B parameters locally",
+      "summary": "Dell introduced the Creator Edition Desktop, a compact Windows desktop built around NVIDIA's RTX Spark superchip \u2014 a 6,144-core Blackwell RTX GPU with a 20-core Grace CPU and 128 GB of unified memory \u2014 designed to run large AI models locally instead of in the cloud. Dell says it can run models with up to 200 billion parameters on the device. No pricing was announced and Dell says it will be available to order soon.",
+      "why_it_matters": "This is the client-side half of the local-agent story: NVIDIA's Perplexity Computer (Dec 8) runs its Portable Computer agent runtime on DGX Spark and RTX Spark machines, so Dell now has a compact, orderable box for customers who want AI agents running on-premises without sending data to the cloud. For discovery, ask which teams are running agents or local models today and whether cloud egress or data residency is the blocker \u2014 then position this against a cloud API bill, not against a workstation refresh.",
+      "url": "https://itbrief.com.au/story/dell-launches-compact-creator-edition-desktop-for-ai",
+      "tag": "launch",
+      "published": "2026-12-08"
     },
     {
-      "vendor": "VMware by Broadcom",
-      "title": "Public exploit now available for the vCenter 9.8 auth bypass (CVE-2026-123903)",
-      "summary": "A public proof-of-concept exploit for CVE-2026-123903, the critical vCenter Server Directory Service authentication bypass (CVSS 9.8) patched in VMSA-2026-0011 on Nov 24, is now available, and Rapid7 says it has validated that the exploit achieves the authentication bypass. The flaw is reachable over LDAP and is distinct from the exploited CVE-2026-123890 fixed five days earlier, so patching the first bug does not fix this one. As of the Dec 3 CISA catalog update there were no known public reports of exploitation in the wild and the CVE was not in CISA's Known Exploited Vulnerabilities catalog. Fixed versions are vCenter 9.1.2, 9.0.2.0300, 8.0 U3m and VCF 5.2.5; vCenter 7.0 has no public fix.",
-      "why_it_matters": "This is the escalation of the Nov 30 briefing's VMSA-2026-0011 item: a validated public exploit turns a patch-soon advisory into a patch-now one, and Rapid7 recommends patching exposed vCenter servers outside normal cycles. Any customer who patched only the earlier CVE-2026-123890 is still exposed, so re-check the estate against the VMSA-2026-0011 fixed builds rather than assuming the November patch round covered it. Flag the upgrade gotcha from the earlier briefing too: installing vCenter 8.0 U3m or 9.0.2.0200 blocks a later upgrade to VCF 9.1.1, so check the upgrade path before patching.",
-      "url": "https://breachnews.com/research/vmware-vcenter-cve-2026-123903-authentication-bypass/",
+      "vendor": "Fortinet",
+      "title": "Censys follow-up: Nov 10 FortiAnalyzer/FortiManager pre-auth flaws have a fourth hole \u2014 patched 8.0 builds still exposed",
+      "summary": "Censys published a Dec 8 advisory on Fortinet's Nov 10 FortiAnalyzer/FortiManager batch (CVE-2026-126260 pre-auth SSRF via the OFTP port, CVE-2026-126261 FGFM elevation, CVE-2026-126262 SQL injection RCE \u2014 NVD scores all three 9.8; Fortinet scores 9.0/9.0/9.3). The wrinkle: a fourth critical flaw published the same day, CVE-2026-126170 in the JSON-RPC API, also allows unauthenticated code execution, and Fortinet lists FortiAnalyzer/FortiManager 8.0.0\u20138.0.2 and 7.6.0\u20137.6.7 as affected \u2014 so the 'fixed' 8.0.1/8.0.2 builds remain exposed. Censys notes 7.6.8 and 7.4.12 are the first builds outside all four flaws, the 7.2 fix for CVE-2026-126262 is unconfirmed, and Fortinet lists no workarounds for any of them.",
+      "why_it_matters": "Customers who patched to 8.0.1 thinking the Nov 10 batch was closed are not done \u2014 re-check every FortiAnalyzer and FortiManager estate against all four CVEs, not just the three in the headlines. These are unauthenticated flaws reachable on the OFTP/FGFM ports, so any instance reachable beyond a trusted network is the priority, and patching to 7.6.8/7.4.12 (or the latest 8.0 build once it clears 126170) is the only remediation. This is an emergency-change conversation, not a routine patch cycle.",
+      "url": "https://censys.com/advisory/cve-2026-126260/",
       "tag": "cve",
-      "published": "2026-12-04"
+      "published": "2026-12-08"
+    },
+    {
+      "vendor": "HPE",
+      "title": "HPE refreshes partner incentives: 6% networking reward, 3% cross-portfolio accelerator, 0% financing on Alletra + ProLiant",
+      "summary": "HPE announced partner program updates: eligible networking partners can earn up to 6% through the New Business Reward when winning new customers or expanding data center networking accounts (in effect since Nov 1, 2026); from Jan 1, 2027 an additional 3% accelerator applies to qualifying new-business deals when storage and compute are purchased together; HPE Financial Services added a 0% 'better together' financing offer over three years for customers buying HPE Alletra Storage MP and HPE ProLiant servers together (available until Apr 30, 2027), plus 0% promotional financing on eligible HPE Networking CX and EX switches, and an expanded HPE Smart Choice program.",
+      "why_it_matters": "Direct VAR economics: the 3% cross-portfolio accelerator plus 0% financing is a real lever in Alletra/ProLiant bundle quotes starting in January \u2014 build it into Q1 deal math rather than treating it as back-end margin. The 6% networking reward also gives the networking side a reason to lead with CX/EX in data center refreshes where the incumbent is Cisco.",
+      "url": "https://newsinthechannel.co.uk/hpe-unlocks-more-ways-for-partners-to-earn-and-finance-and-win/",
+      "tag": "promo",
+      "published": "2026-12-08"
     }
   ],
   "prompt_of_the_day": {
     "category": "Customer outreach",
-    "prompt": "Draft a short, urgent customer outreach email about Cisco CVE-2026-20127, a CVSS 10.0 authentication bypass in the Catalyst SD-WAN control plane (Controller, Manager and Validator, formerly vSmart, vManage and vBond). The flaw lets an unauthenticated remote attacker log in as a high-privileged internal account and change SD-WAN fabric configuration via NETCONF; it affects on-premises and Cisco-hosted deployments regardless of configuration, Cisco has released fixed software, and there is no workaround. The email should: (1) state the risk in one plain sentence a non-technical sponsor understands, (2) ask the customer to confirm an inventory of their Controller, Manager and Validator instances and their current versions, (3) propose an emergency change window to apply the fixed releases, and (4) ask hosted customers to request written confirmation of remediation from Cisco or their MSP. Keep it under 150 words, direct and technical, no marketing language, and end with a single clear ask."
+    "prompt": "Draft a short customer outreach email about Cohesity Photon, announced Dec 8, 2026: a new CX10K 1U all-flash data protection appliance plus QLC Accelerator software in Cohesity Data Cloud, both available now. Cohesity claims up to 20x faster recovery than its C5000/C6000 hybrid appliances, about 430 TB raw per rack unit (~6 PB in 14 RU), 3x density and up to 60% power savings per terabyte, aimed at multi-petabyte estates. The email should: (1) open with one plain sentence on why recovery speed \u2014 not backup speed \u2014 decides the ransomware outcome, (2) ask the customer how long a full restore of their most critical data would take today and when they last tested it at scale, (3) offer a Photon sizing conversation framed around their current backup footprint, power and rack space, and (4) note honestly that the 20x figure is Cohesity's claim against its own older hardware, so a live restore demo at their scale is the proof point. Keep it under 150 words, direct and technical, no marketing language, and end with a single clear ask."
   }
 }
