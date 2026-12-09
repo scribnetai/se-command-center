@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-09
+- Morning briefing: 4 items (Cohesity, Dell Technologies, Fortinet, HPE). Archive updated.
+
 ## 2026-12-08
 - Morning briefing: 3 items (VMware by Broadcom, Cisco). Archive updated.
 
