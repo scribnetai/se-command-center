@@ -1,5 +1,46 @@
 [
   {
+    "date": "2026-12-10",
+    "items": [
+      {
+        "vendor": "Zscaler",
+        "title": "Zscaler launches AI agent security suite: Agent Time Machine, endpoint AI detection and response",
+        "summary": "On Dec 9 Zscaler launched new AI Security innovations to discover AI agents, understand their activity, control their actions and protect sensitive data across endpoints, servers, containers, VMs and cloud. The package includes Agent Time Machine (reconstruct and replay an agent's activity for investigations), AI Detection and Response on the Endpoint, unified AI and data protection, frontier cyber-model integrations, Access Graph enriched with endpoint AI context, and Audio Attack Protection in AI Guard using NVIDIA Nemotron 3.5 ASR. Zscaler did not state GA dates or packaging in the release.",
+        "why_it_matters": "Every security vendor is racing to own the 'rogue agent' conversation; Zscaler's angle is visibility plus replay \u2014 can you reconstruct what an agent did after the fact? For discovery, ask which AI agents are already running, who owns them, and what data they can reach. Caveat: no GA/packaging details were announced, so get availability and SKU in writing before positioning it as shipping, and expect Palo Alto Prisma AIRS / Cortex counter-claims in platformization deals.",
+        "url": "https://www.globenewswire.com/news-release/2026/12/09/3417993/0/en/zscaler-unveils-new-innovations-to-secure-the-agentic-enterprise.html",
+        "tag": "launch",
+        "published": "2026-12-09"
+      },
+      {
+        "vendor": "CrowdStrike",
+        "title": "NemesIIS (CVE-2026-142748) mass-exploited within a day of patch; CISA KEV deadline Dec 12",
+        "summary": "CVE-2026-142748, a CVSS 9.8 unauthenticated RCE in classic ASP.NET on .NET Framework / IIS, was patched by Microsoft on Dec 8 and mass-exploited on Dec 9 after public proof-of-concept code appeared. CISA added it to Known Exploited Vulnerabilities on Dec 9 with a Dec 12 federal remediation deadline and forensic triage required. CrowdStrike's OverWatch and Falcon Complete teams reported compromises across multiple countries and industries, with attackers harvesting ASP.NET machine keys \u2014 meaning a patched server can still accept forged credentials if keys are not rotated.",
+        "why_it_matters": "This is the customer call today: any internet-facing IIS/ASP.NET server unpatched after Dec 8 should be treated as potentially compromised, not just patched. Presales angle is incident-response readiness and detection coverage (CrowdStrike, Unit 42 and others are publishing hunt guidance), plus the machine-key rotation step most patch-only plans will miss. Ask customers for their IIS inventory and whether key rotation is in their remediation runbook.",
+        "url": "https://censys.com/advisory/cve-2026-142748/",
+        "tag": "cve",
+        "published": "2026-12-09"
+      },
+      {
+        "vendor": "Rubrik",
+        "title": "Rubrik Virtual Vault GA for VMware and Nutanix AHV on customer S3 storage",
+        "summary": "Rubrik announced Virtual Vault (RVV) on Dec 8, generally available for VMware and Nutanix AHV on S3-compatible object storage supporting Object Lock in compliance mode, including Everpure, NetApp and VAST Data Platform. RVV claims dual-layer immutability (Rubrik's append-only Atlas file system plus compliance-mode Object Lock), pre-initialization self-validation of customer storage, guided rebuild of the cluster from object storage if every VM host is destroyed with no re-seeding, and encryption in transit and at rest by default. Everpure followed on Dec 9 with a FlashArray/FlashBlade//S configuration. Support for additional hypervisors is planned.",
+        "why_it_matters": "Direct counter to Cohesity Photon (Dec 8): Cohesity sells a faster all-flash appliance, Rubrik sells vaulting onto storage the customer already owns \u2014 no new appliance. That reframes backup deals around existing Everpure/NetApp/VAST estates and admin-proof immutability. Discovery: what S3/Object Lock storage is already in place, and has anyone proven a locked backup cannot be deleted with their own admin accounts?",
+        "url": "https://www.rubrik.com/company/newsroom/press-releases/26/rubrik-virtual-vault-expands-immutable-cyber-recovery-across-software-defined-environments-on-infrastructure-of-choice",
+        "tag": "launch",
+        "published": "2026-12-08"
+      },
+      {
+        "vendor": "VMware by Broadcom",
+        "title": "Broadcom Q4: infrastructure software (mostly VMware) up 28% to $8.9B as AI chips dominate",
+        "summary": "Broadcom reported fiscal Q4 2026 results after the close on Dec 9: total revenue $35.44B, up 97% year over year, with AI semiconductor revenue $22.3B up 245%. Infrastructure software, mostly VMware, grew 28% to $8.908B \u2014 strong in absolute terms but down to about 25% of total sales from 39% a year earlier as AI chips grew far faster. Broadcom guided Q1 FY2027 revenue to about $38.7B.",
+        "why_it_matters": "VMware's subscription engine is still growing double digits, which undercuts any 'Broadcom will soften pricing' hope in renewal negotiations \u2014 customers planning VCF renewals should budget for firm pricing and use migration leverage (Nutanix and others) early, not at expiry. It also confirms Broadcom's center of gravity is AI silicon; VMware customers asking about roadmap investment should get that question answered in writing.",
+        "url": "https://financetimes.uk/companies/broadcom-record-35-4bn-quarter-ai-chip-sales-up-245-percent-shares-rise",
+        "tag": "competitive",
+        "published": "2026-12-09"
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "items": [
       {
@@ -789,47 +830,6 @@
         "url": "https://bworldonline.com/technology/2026/11/09/792352/nvidias-shares-slide-as-chip-giant-probes-ceo-over-spy-claims/",
         "tag": "competitive",
         "published": "2026-11-09"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-09",
-    "items": [
-      {
-        "vendor": "Everpure",
-        "title": "Everpure joins Proxmox partner ecosystem; FlashArray now officially supported on Proxmox VE",
-        "summary": "Proxmox announced on Nov 5 that Everpure is now an official Proxmox Solution Provider, with Proxmox VE supported across the full FlashArray family over iSCSI, Fibre Channel, NVMe/TCP and NFS. FlashArray gives Proxmox clusters shared storage, so VMs live-migrate between nodes and HA restarts them elsewhere without copying disks; ActiveCluster cross-site recovery was validated at about 170 seconds with zero RPO. A native Proxmox storage plugin is in development.",
-        "why_it_matters": "Storage was a real blocker in VMware-exit conversations \u2014 customers didn't want to rip out their array to leave vSphere. This removes it for FlashArray shops and lets an SE position Everpure as the storage layer that survives a hypervisor swap. Expect Proxmox to come up more often in VMware renewal pushback.",
-        "url": "https://www.proxmox.com/en/about/company-details/press-releases/proxmox-ve-everpure-flasharray",
-        "tag": "competitive",
-        "published": "2026-11-05"
-      },
-      {
-        "vendor": "NVIDIA",
-        "title": "NVIDIA opens NVLink Fusion to Rebellions' R200 NPUs for Korean sovereign AI",
-        "summary": "NVIDIA, Rebellions and SK Telecom announced on Nov 8 a collaboration to connect Rebellions' next-generation R200 neural processing units to NVLink Fusion and build rack-scale systems on NVIDIA's MGX architecture, for deployment in SK Telecom's AI data center. Systems are expected ready in 2028, with backing from Korea's Ministry of Science and ICT. NVIDIA also published Dynamo deployment recipes for four Korean open models, claiming up to 2x performance on B200 GPUs.",
-        "why_it_matters": "NVLink Fusion is NVIDIA's pitch that third-party silicon can ride its scale-up fabric instead of competing with it \u2014 this is the first sovereign-AI proof point of that model. Worth knowing when customers ask whether NVIDIA's moat is the chip or the interconnect: the answer is increasingly the interconnect.",
-        "url": "https://www.unite.ai/rebellions-to-use-nvidia-nvlink-fusion-for-korean-sovereign-ai/",
-        "tag": "launch",
-        "published": "2026-11-08"
-      },
-      {
-        "vendor": "CrowdStrike",
-        "title": "CrowdStrike adds Agentic Adversary Emulation and Agent Insider Threat Detection to Falcon",
-        "summary": "Announced Nov 4 at Fal.Con Europe, Agentic Adversary Emulation uses SafeMind's Red Tempest offensive AI model to autonomously chain vulnerabilities and weaknesses into attack paths to critical assets, drive prioritized remediation, and re-run the attack to confirm the path is closed. Agent Insider Threat Detection watches AI agents for rogue, misconfigured or drifted behavior. Emulation is in early access for select customers through Project QuiltWorks partners; no GA date or pricing yet.",
-        "why_it_matters": "Turns the 'AI agents are the new insider threat' pitch into a Falcon-native test-and-validate loop \u2014 a concrete answer when customers ask how to prove their agent estate is safe. But it is early access, not GA: don't let anyone quote it as generally available, and ask which customer environments qualify for the early-access program.",
-        "url": "https://www.tradingview.com/news/business_wire:d044a51b6fcc7:0-crowdstrike-unveils-agentic-adversary-emulation-on-the-falcon-platform-to-identify-and-close-exploitable-attack-paths/",
-        "tag": "launch",
-        "published": "2026-11-04"
-      },
-      {
-        "vendor": "Nutanix",
-        "title": "Nutanix expands Elevate partner program to systems integrators for FY27",
-        "summary": "Nutanix expanded its FY27 Elevate Partner Program (announced Nov 5) to formally include systems integrators, adding incentives for referrals, renewals and customer expansion plus support for partner-led services, and introducing a 'Powered by Nutanix: Verified Services' badge. An AI-powered Deal Coach tool in Partner Central is planned for later in the fiscal year.",
-        "why_it_matters": "As a VAR, the SI inclusion and expansion incentives change who gets paid for Nutanix influence \u2014 worth knowing before the next joint Nutanix pursuit, and Verified Services is a new badge to ask about in partner conversations.",
-        "url": "https://www.computerweekly.com/microscope/news/366653716/Expansion-the-theme-with-Nutanix-Elevate-enhancements",
-        "tag": "promo",
-        "published": "2026-11-05"
       }
     ]
   }
