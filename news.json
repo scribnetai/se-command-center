@@ -1,46 +1,46 @@
 {
-  "date": "2026-12-09",
-  "updated_at": "2026-12-09T07:20:00-05:00",
+  "date": "2026-12-10",
+  "updated_at": "2026-12-10T07:20:00-05:00",
   "items": [
     {
-      "vendor": "Cohesity",
-      "title": "Cohesity Photon launches: CX10K all-flash appliance claims up to 20x faster cyber recovery",
-      "summary": "Cohesity announced Cohesity Photon on Dec 8, pairing the CX10K \u2014 its next-generation 1U all-flash data protection appliance built on high-density QLC flash and 5th Gen AMD EPYC processors \u2014 with QLC Accelerator, a patent-pending software feature in Cohesity Data Cloud that optimizes I/O parallelization, caching, metadata batching and the file system. Cohesity claims up to 20x faster recovery than its C5000/C6000 hybrid appliances, with about 430 TB raw per rack unit (~6 PB in 14 RU vs 44 RU for the same capacity on CX8000), 3x greater density and up to 60% power savings per terabyte. Both the CX10K and QLC Accelerator are available now, aimed at multi-petabyte estates where recovery speed defines the 'minimum viable company' after a cyberattack.",
-      "why_it_matters": "Recovery speed is the ransomware conversation \u2014 this gives Cohesity a concrete, GA hardware story for the 'how fast are we back?' question, and the density/power angle lands in AI-constrained data centers where backup competes with GPU racks for floor space and watts. Caveat to carry into the room: the 20x figure is Cohesity's own claim measured against its own older hybrid gear, not against Rubrik, so make Cohesity demo a multi-petabyte restore at the customer's scale rather than quoting the datasheet.",
-      "url": "https://www.cohesity.com/newsroom/press/new-cohesity-photon-solution-delivers-faster-cyber-recoveries/",
+      "vendor": "Zscaler",
+      "title": "Zscaler launches AI agent security suite: Agent Time Machine, endpoint AI detection and response",
+      "summary": "On Dec 9 Zscaler launched new AI Security innovations to discover AI agents, understand their activity, control their actions and protect sensitive data across endpoints, servers, containers, VMs and cloud. The package includes Agent Time Machine (reconstruct and replay an agent's activity for investigations), AI Detection and Response on the Endpoint, unified AI and data protection, frontier cyber-model integrations, Access Graph enriched with endpoint AI context, and Audio Attack Protection in AI Guard using NVIDIA Nemotron 3.5 ASR. Zscaler did not state GA dates or packaging in the release.",
+      "why_it_matters": "Every security vendor is racing to own the 'rogue agent' conversation; Zscaler's angle is visibility plus replay \u2014 can you reconstruct what an agent did after the fact? For discovery, ask which AI agents are already running, who owns them, and what data they can reach. Caveat: no GA/packaging details were announced, so get availability and SKU in writing before positioning it as shipping, and expect Palo Alto Prisma AIRS / Cortex counter-claims in platformization deals.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/09/3417993/0/en/zscaler-unveils-new-innovations-to-secure-the-agentic-enterprise.html",
       "tag": "launch",
-      "published": "2026-12-08"
+      "published": "2026-12-09"
     },
     {
-      "vendor": "Dell Technologies",
-      "title": "Dell launches Creator Edition Desktop on NVIDIA RTX Spark, running models up to 200B parameters locally",
-      "summary": "Dell introduced the Creator Edition Desktop, a compact Windows desktop built around NVIDIA's RTX Spark superchip \u2014 a 6,144-core Blackwell RTX GPU with a 20-core Grace CPU and 128 GB of unified memory \u2014 designed to run large AI models locally instead of in the cloud. Dell says it can run models with up to 200 billion parameters on the device. No pricing was announced and Dell says it will be available to order soon.",
-      "why_it_matters": "This is the client-side half of the local-agent story: NVIDIA's Perplexity Computer (Dec 8) runs its Portable Computer agent runtime on DGX Spark and RTX Spark machines, so Dell now has a compact, orderable box for customers who want AI agents running on-premises without sending data to the cloud. For discovery, ask which teams are running agents or local models today and whether cloud egress or data residency is the blocker \u2014 then position this against a cloud API bill, not against a workstation refresh.",
-      "url": "https://itbrief.com.au/story/dell-launches-compact-creator-edition-desktop-for-ai",
-      "tag": "launch",
-      "published": "2026-12-08"
-    },
-    {
-      "vendor": "Fortinet",
-      "title": "Censys follow-up: Nov 10 FortiAnalyzer/FortiManager pre-auth flaws have a fourth hole \u2014 patched 8.0 builds still exposed",
-      "summary": "Censys published a Dec 8 advisory on Fortinet's Nov 10 FortiAnalyzer/FortiManager batch (CVE-2026-126260 pre-auth SSRF via the OFTP port, CVE-2026-126261 FGFM elevation, CVE-2026-126262 SQL injection RCE \u2014 NVD scores all three 9.8; Fortinet scores 9.0/9.0/9.3). The wrinkle: a fourth critical flaw published the same day, CVE-2026-126170 in the JSON-RPC API, also allows unauthenticated code execution, and Fortinet lists FortiAnalyzer/FortiManager 8.0.0\u20138.0.2 and 7.6.0\u20137.6.7 as affected \u2014 so the 'fixed' 8.0.1/8.0.2 builds remain exposed. Censys notes 7.6.8 and 7.4.12 are the first builds outside all four flaws, the 7.2 fix for CVE-2026-126262 is unconfirmed, and Fortinet lists no workarounds for any of them.",
-      "why_it_matters": "Customers who patched to 8.0.1 thinking the Nov 10 batch was closed are not done \u2014 re-check every FortiAnalyzer and FortiManager estate against all four CVEs, not just the three in the headlines. These are unauthenticated flaws reachable on the OFTP/FGFM ports, so any instance reachable beyond a trusted network is the priority, and patching to 7.6.8/7.4.12 (or the latest 8.0 build once it clears 126170) is the only remediation. This is an emergency-change conversation, not a routine patch cycle.",
-      "url": "https://censys.com/advisory/cve-2026-126260/",
+      "vendor": "CrowdStrike",
+      "title": "NemesIIS (CVE-2026-142748) mass-exploited within a day of patch; CISA KEV deadline Dec 12",
+      "summary": "CVE-2026-142748, a CVSS 9.8 unauthenticated RCE in classic ASP.NET on .NET Framework / IIS, was patched by Microsoft on Dec 8 and mass-exploited on Dec 9 after public proof-of-concept code appeared. CISA added it to Known Exploited Vulnerabilities on Dec 9 with a Dec 12 federal remediation deadline and forensic triage required. CrowdStrike's OverWatch and Falcon Complete teams reported compromises across multiple countries and industries, with attackers harvesting ASP.NET machine keys \u2014 meaning a patched server can still accept forged credentials if keys are not rotated.",
+      "why_it_matters": "This is the customer call today: any internet-facing IIS/ASP.NET server unpatched after Dec 8 should be treated as potentially compromised, not just patched. Presales angle is incident-response readiness and detection coverage (CrowdStrike, Unit 42 and others are publishing hunt guidance), plus the machine-key rotation step most patch-only plans will miss. Ask customers for their IIS inventory and whether key rotation is in their remediation runbook.",
+      "url": "https://censys.com/advisory/cve-2026-142748/",
       "tag": "cve",
+      "published": "2026-12-09"
+    },
+    {
+      "vendor": "Rubrik",
+      "title": "Rubrik Virtual Vault GA for VMware and Nutanix AHV on customer S3 storage",
+      "summary": "Rubrik announced Virtual Vault (RVV) on Dec 8, generally available for VMware and Nutanix AHV on S3-compatible object storage supporting Object Lock in compliance mode, including Everpure, NetApp and VAST Data Platform. RVV claims dual-layer immutability (Rubrik's append-only Atlas file system plus compliance-mode Object Lock), pre-initialization self-validation of customer storage, guided rebuild of the cluster from object storage if every VM host is destroyed with no re-seeding, and encryption in transit and at rest by default. Everpure followed on Dec 9 with a FlashArray/FlashBlade//S configuration. Support for additional hypervisors is planned.",
+      "why_it_matters": "Direct counter to Cohesity Photon (Dec 8): Cohesity sells a faster all-flash appliance, Rubrik sells vaulting onto storage the customer already owns \u2014 no new appliance. That reframes backup deals around existing Everpure/NetApp/VAST estates and admin-proof immutability. Discovery: what S3/Object Lock storage is already in place, and has anyone proven a locked backup cannot be deleted with their own admin accounts?",
+      "url": "https://www.rubrik.com/company/newsroom/press-releases/26/rubrik-virtual-vault-expands-immutable-cyber-recovery-across-software-defined-environments-on-infrastructure-of-choice",
+      "tag": "launch",
       "published": "2026-12-08"
     },
     {
-      "vendor": "HPE",
-      "title": "HPE refreshes partner incentives: 6% networking reward, 3% cross-portfolio accelerator, 0% financing on Alletra + ProLiant",
-      "summary": "HPE announced partner program updates: eligible networking partners can earn up to 6% through the New Business Reward when winning new customers or expanding data center networking accounts (in effect since Nov 1, 2026); from Jan 1, 2027 an additional 3% accelerator applies to qualifying new-business deals when storage and compute are purchased together; HPE Financial Services added a 0% 'better together' financing offer over three years for customers buying HPE Alletra Storage MP and HPE ProLiant servers together (available until Apr 30, 2027), plus 0% promotional financing on eligible HPE Networking CX and EX switches, and an expanded HPE Smart Choice program.",
-      "why_it_matters": "Direct VAR economics: the 3% cross-portfolio accelerator plus 0% financing is a real lever in Alletra/ProLiant bundle quotes starting in January \u2014 build it into Q1 deal math rather than treating it as back-end margin. The 6% networking reward also gives the networking side a reason to lead with CX/EX in data center refreshes where the incumbent is Cisco.",
-      "url": "https://newsinthechannel.co.uk/hpe-unlocks-more-ways-for-partners-to-earn-and-finance-and-win/",
-      "tag": "promo",
-      "published": "2026-12-08"
+      "vendor": "VMware by Broadcom",
+      "title": "Broadcom Q4: infrastructure software (mostly VMware) up 28% to $8.9B as AI chips dominate",
+      "summary": "Broadcom reported fiscal Q4 2026 results after the close on Dec 9: total revenue $35.44B, up 97% year over year, with AI semiconductor revenue $22.3B up 245%. Infrastructure software, mostly VMware, grew 28% to $8.908B \u2014 strong in absolute terms but down to about 25% of total sales from 39% a year earlier as AI chips grew far faster. Broadcom guided Q1 FY2027 revenue to about $38.7B.",
+      "why_it_matters": "VMware's subscription engine is still growing double digits, which undercuts any 'Broadcom will soften pricing' hope in renewal negotiations \u2014 customers planning VCF renewals should budget for firm pricing and use migration leverage (Nutanix and others) early, not at expiry. It also confirms Broadcom's center of gravity is AI silicon; VMware customers asking about roadmap investment should get that question answered in writing.",
+      "url": "https://financetimes.uk/companies/broadcom-record-35-4bn-quarter-ai-chip-sales-up-245-percent-shares-rise",
+      "tag": "competitive",
+      "published": "2026-12-09"
     }
   ],
   "prompt_of_the_day": {
     "category": "Customer outreach",
-    "prompt": "Draft a short customer outreach email about Cohesity Photon, announced Dec 8, 2026: a new CX10K 1U all-flash data protection appliance plus QLC Accelerator software in Cohesity Data Cloud, both available now. Cohesity claims up to 20x faster recovery than its C5000/C6000 hybrid appliances, about 430 TB raw per rack unit (~6 PB in 14 RU), 3x density and up to 60% power savings per terabyte, aimed at multi-petabyte estates. The email should: (1) open with one plain sentence on why recovery speed \u2014 not backup speed \u2014 decides the ransomware outcome, (2) ask the customer how long a full restore of their most critical data would take today and when they last tested it at scale, (3) offer a Photon sizing conversation framed around their current backup footprint, power and rack space, and (4) note honestly that the 20x figure is Cohesity's claim against its own older hardware, so a live restore demo at their scale is the proof point. Keep it under 150 words, direct and technical, no marketing language, and end with a single clear ask."
+    "prompt": "Draft a short, technical outreach email from a presales SE to an IT/security leader about CVE-2026-142748 (NemesIIS), a CVSS 9.8 unauthenticated RCE in classic ASP.NET on .NET Framework/IIS patched Dec 8, 2026 and mass-exploited Dec 9, now in CISA KEV with a Dec 12 federal deadline. Include: treat any internet-facing IIS server unpatched after Dec 8 as potentially compromised, patch and reboot, hunt for web shells, and rotate ASP.NET machine keys because attackers are harvesting them for post-patch re-entry. Keep it under 180 words, no fear-mongering, end with one question about their IIS inventory and key-rotation runbook, and offer a 30-minute triage call."
   }
 }
