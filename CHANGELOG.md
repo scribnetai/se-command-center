@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-10
+- Morning briefing: 4 items (Zscaler, CrowdStrike, Rubrik, VMware by Broadcom). Archive updated.
+
 ## 2026-12-09
 - Morning briefing: 4 items (Cohesity, Dell Technologies, Fortinet, HPE). Archive updated.
 
