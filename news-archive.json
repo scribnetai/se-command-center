@@ -1,5 +1,46 @@
 [
   {
+    "date": "2026-12-11",
+    "items": [
+      {
+        "vendor": "Fortinet",
+        "title": "FortiManager/FortiAnalyzer CVE-2026-147577 exploited, added to CISA KEV Dec 10 \u2014 fix by Dec 13",
+        "summary": "CISA added CVE-2026-147577 to Known Exploited Vulnerabilities on Dec 10 with a Dec 13 federal deadline. The CVSS 9.6 improper-authentication flaw in the FortiManager and FortiAnalyzer admin GUI (including cloud editions, 8.0.1-8.0.2 and 7.6.8; 7.4/7.2 not affected) lets an unauthenticated attacker run code or commands via crafted HTTP/HTTPS requests. Fortinet confirms exploitation on FortiManager and published IOCs including a /tmp/a_auth_keys.bak file. Fixed in 8.0.3 and 7.6.9; workaround is restricting admin access via local-in policies or trusted hosts.",
+        "why_it_matters": "FortiManager controls the whole FortiGate fleet, so this is a management-plane takeover, not a single-firewall bug \u2014 the most urgent call today. Ask every Fortinet customer: what FortiManager/FortiAnalyzer version, is the GUI reachable beyond admin addresses, and have they checked Fortinet's IOCs? Patching without the IOC check misses an already-compromised manager.",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+        "tag": "cve",
+        "published": "2026-12-10"
+      },
+      {
+        "vendor": "Palo Alto Networks",
+        "title": "PAN-OS SAML flaw CVE-2026-0342 under exploit attempts, added to CISA KEV Dec 10",
+        "summary": "CISA added CVE-2026-0342 to KEV on Dec 10 (federal deadline Dec 24). The CVSS 8.3 (v4.0) SAML signature-validation flaw in PAN-OS lets an unauthenticated attacker crash a firewall into maintenance mode with repeated crafted SAML responses or make unauthorized requests to internal services. Palo Alto Networks reports exploit attempts on unpatched devices without mitigations. Only PA-Series, VM-Series and Panorama with an active SAML authentication profile are exposed; fixes are in 12.2.4-h5, 12.1.11-h1, 11.2.16-h4, 11.1.16-h8 and 10.2.18-h16, with several branch hotfixes expected Dec 16.",
+        "why_it_matters": "Exposure is configuration-dependent, so discovery is precise: do you use SAML auth profiles (GlobalProtect, Captive Portal, admin SSO), and on which PAN-OS branch? Customers on branches waiting for Dec 16 hotfixes need the mitigation (switch profile type / restrict access) now, not at the Dec 24 deadline. Don't let 'we're patching this month' pass without the SAML question answered.",
+        "url": "https://socradar.io/blog/fortimanager-cve-2026-147577-pan-os-cve-2026-0342-exploited/",
+        "tag": "cve",
+        "published": "2026-12-10"
+      },
+      {
+        "vendor": "Cisco",
+        "title": "Cisco Secure Email Gateway CVE-2026-131530 exploited for root access; KEV deadline Dec 12",
+        "summary": "Cisco disclosed Dec 9 that CVE-2026-131530, a code-injection flaw in the Anti-Spam engine of AsyncOS for Secure Email Gateway, is being actively exploited: a crafted email with code in SMTP headers can run commands as root. Every physical and virtual gateway with an Anti-Spam engine older than 3.13.3-118 is affected regardless of configuration, and there is no workaround. CISA added it to KEV Dec 9 with a Dec 12 federal deadline and forensic triage required. The fix is an engine update to 3.13.3-118 or later, no AsyncOS upgrade or restart needed. Cisco rates it Critical despite a 6.5 CVSS base score.",
+        "why_it_matters": "Deadline is tomorrow and the fix is low-friction (engine update, no reboot), so there is no scheduling excuse \u2014 but patching alone is not enough given active exploitation and the forensic-triage flag. Ask email-security customers for their Anti-Spam engine version today, and use the 6.5-vs-Critical gap to teach why CVSS alone misranks exploited edge appliances.",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+        "tag": "cve",
+        "published": "2026-12-09"
+      },
+      {
+        "vendor": "NVIDIA",
+        "title": "NVIDIA to retain ownership of Vera Rubin systems supplied to regional cloud providers",
+        "summary": "In a Dec 10 statement to the House Intelligence Committee, CEO Jensen Huang said NVIDIA will supply complete integrated systems to regional cloud providers and retain ownership for their entire useful life, starting immediately with Vera Rubin in coordination with the U.S. government. Providers must disclose end users, obtain required Commerce Department licenses, accept periodic physical inspections, and run Fleet Intelligence software to verify chip identity and location. Huang acknowledged reporting that NVIDIA chips have been diverted to China. Pricing/lease terms and which providers qualify were not disclosed.",
+        "why_it_matters": "This changes the commercial model for neocloud/regional-cloud AI deals: no title means no pledging GPUs as loan collateral, end-user disclosure becomes a gating step, and NVIDIA becomes landlord plus inspector. For presales, any customer buying capacity from a regional cloud should ask how end-user disclosure, licensing and inspection rights flow into their contract and timelines \u2014 and expect export-compliance diligence to slow AI cloud deals, not speed them.",
+        "url": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/",
+        "tag": "competitive",
+        "published": "2026-12-10"
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "items": [
       {
@@ -798,38 +839,6 @@
         "url": "https://www.unite.ai/nebul-selects-netapp-novus-to-scale-its-sovereign-ai-cloud/",
         "tag": "competitive",
         "published": "2026-11-10"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-10",
-    "items": [
-      {
-        "vendor": "Cisco",
-        "title": "Cisco adds Claude Mythos red teaming to AI Defense, plus Splunk agent observability",
-        "summary": "At Cisco Live APJC, Cisco announced Anthropic's Claude Mythos is joining AI Defense for adaptive AI red teaming, letting defenders stress-test AI agents with frontier adversarial reasoning. Splunk Agent Observability gains Tokenomics cost governance (private preview in December, GA on AWS Marketplace early 2027) and eval models/Tuner go GA this month. Cisco IQ now correlates live threat data with exposed network infrastructure to speed remediation.",
-        "why_it_matters": "AI agent security is now a budget line, not a lab topic: red teaming, agent observability, and token-spend governance arrive as one story. For shops already on Splunk or Cisco security, this is the discovery opener for AI governance conversations \u2014 ask what agents are already running in production without oversight.",
-        "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-unveils-frontier-ai-red-teaming-and-agent-observability-to-secure-the-agentic-enterprise.html",
-        "tag": "launch",
-        "published": "2026-11-09"
-      },
-      {
-        "vendor": "VMware by Broadcom",
-        "title": "Broadcom contributes VM API to CNCF Sandbox; 20+ partner solutions validated for VKS",
-        "summary": "At KubeCon North America, Broadcom announced the VM API project \u2014 a vendor-neutral Kubernetes API for provisioning and managing VMs across heterogeneous infrastructure \u2014 has been accepted into the CNCF Sandbox. Broadcom is also co-chairing a new Workload Conformance Working Group, and more than 20 new partner solutions were validated for VMware vSphere Kubernetes Service (VKS), spanning observability (Datadog, Splunk), security (CrowdStrike Falcon, Sysdig), data/AI, and storage (Dell PowerProtect Data Manager, Scality RING).",
-        "why_it_matters": "Broadcom is positioning VKS/VCF as the place where VMs and containers share one Kubernetes control plane \u2014 and now trying to own the open standard for it. For VMware shops modernizing toward Kubernetes, VKS is the 'no second stack' pitch; for Nutanix NKP conversations, ask whether the customer wants an open API standard or a complete platform, and note VM API is Sandbox-stage, not a shipped product.",
-        "url": "https://www.globenewswire.com/news-release/2026/11/09/3398447/19933/en/broadcom-contributes-vm-api-open-source-project-to-cloud-native-computing-foundation.html",
-        "tag": "launch",
-        "published": "2026-11-09"
-      },
-      {
-        "vendor": "NVIDIA",
-        "title": "NVIDIA board opens independent probe into CEO Jensen Huang",
-        "summary": "NVIDIA's board announced an independent investigation, led by independent directors with outside counsel, into reports that CEO Jensen Huang was targeted by a foreign intelligence effort, following a New York Times report about his relationship with a former executive of Singapore-based Megaspeed, whom US authorities concluded was a Chinese intelligence asset. The board said it has no reason to believe national security or NVIDIA secrets were compromised; Huang remains CEO. Shares fell about 4% on Monday, November 9, ahead of earnings scheduled for November 17.",
-        "why_it_matters": "Customers will ask about this \u2014 it's the biggest AI-vendor governance story of the week. Nothing in the probe touches product, supply, or support today, so don't let it derail an AI infrastructure conversation, but be ready with the facts: board-led inquiry, no finding of compromised secrets, earnings November 17.",
-        "url": "https://bworldonline.com/technology/2026/11/09/792352/nvidias-shares-slide-as-chip-giant-probes-ceo-over-spy-claims/",
-        "tag": "competitive",
-        "published": "2026-11-09"
       }
     ]
   }
