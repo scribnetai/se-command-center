@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-14
+- Morning briefing: 3 items (Microsoft, Cohesity, VMware by Broadcom). Archive updated.
+
 ## 2026-12-11
 - Morning briefing: 4 items (Fortinet, Palo Alto Networks, Cisco, NVIDIA). Archive updated.
 
