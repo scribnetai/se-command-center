@@ -1,37 +1,28 @@
 {
-  "date": "2026-12-14",
-  "updated_at": "2026-12-14T07:15:00-05:00",
+  "date": "2026-12-15",
+  "updated_at": "2026-12-15T07:15:00-05:00",
   "items": [
     {
-      "vendor": "Microsoft",
-      "title": "Azure Storage outage Dec 13 knocks out VMs, databases and backup for ~11 hours; broadly mitigated overnight",
-      "summary": "Starting about 12:30 PM ET Dec 13, failures in Azure Storage's Host Agent (RDAgent), with signs of memory corruption tied to a recent change, made storage unavailable across multiple regions and took down dependent services including VMs, SQL Database, Cosmos DB, Key Vault and Azure Backup. Microsoft said there was no evidence of a cyberattack, restored about 97.8% of affected storage nodes by 7:28 PM ET, and completed the recovery procedure across remaining infrastructure by 11:30 PM ET Dec 13, with possible residual impact for a small number of resources.",
-      "why_it_matters": "Monday-morning customer check-in material: ask Azure-heavy accounts what failed, whether backups/DR actually ran, and where a single cloud storage substrate is a single point of failure. Opens resilience, immutable/off-cloud copy, and exit/secondary-site conversations without overselling.",
-      "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
+      "vendor": "CrowdStrike",
+      "title": "CrowdStrike reportedly near $350-400M deal for AI pentesting startup Novee \u2014 unconfirmed",
+      "summary": "Calcalist reported Dec 14 that CrowdStrike is on the verge of acquiring Novee Security, an Israeli startup founded in May 2025 whose AI agents mimic real attackers for continuous penetration testing, for an estimated $350-400 million. Novee has raised $51.5 million and declined to comment; neither company has confirmed a signed deal, price, or timeline.",
+      "why_it_matters": "Flag as reported, not announced, in customer conversations. If it closes, it extends Falcon from detection/response into continuous offensive validation \u2014 a direct challenge to standalone pentest/ASM vendors and to Palo Alto Networks' platform story. Discovery angle: how often do customers actually pentest today, and who owns remediation proof?",
+      "url": "https://www.calcalistech.com/ctechnews/article/0kwxwczyr",
       "tag": "competitive",
       "published": "2026-12-14"
     },
     {
-      "vendor": "Cohesity",
-      "title": "Cohesity cloud services impacted by Microsoft Azure outage; backups may have failed Dec 13",
-      "summary": "Cohesity posted Dec 13 that the Microsoft outage was affecting Cohesity Cloud Services including the portal, Data Protect as a Service, FortKnox, DataHawk, Gaia and cluster connectivity, and that backup and restore jobs may fail. Cohesity said backups resume automatically once Microsoft restores service, missed data is captured on the next successful run, and customers do not need to re-run jobs or change configuration, though failed jobs can be retried on demand after recovery.",
-      "why_it_matters": "Direct follow-up for Cohesity accounts this morning: verify last successful backup and any missed RPO window before assuming protection is intact. Also a competitive data point on SaaS control/data-plane dependency on a single hyperscaler.",
-      "url": "https://outagedb.com/status/cohesity-helios/2026-12-13-cohesity-cloud-services-impacted-due-to-microsoft-outage/",
+      "vendor": "Palo Alto Networks",
+      "title": "Palo Alto Networks signs reported $100M cybersecurity agreement with Indonesia's Danantara fund",
+      "summary": "Reuters reported Dec 14 that Palo Alto Networks signed a $100 million agreement with Indonesia's Danantara Development Management Fund covering cybersecurity technology, one of seven Indonesia-US agreements totaling $3.4 billion signed alongside the G20 summit in Miami.",
+      "why_it_matters": "A sovereign-scale reference win that reinforces Palo Alto's platform-consolidation pitch with public-sector and regulated accounts. Useful competitive context, not a product change \u2014 expect it in their decks; counter with deployment speed, local support, and total platform cost rather than feature checklists.",
+      "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/palo-alto-networks-stock-company-signs-100-million-indonesia-pact/70671019",
       "tag": "competitive",
-      "published": "2026-12-13"
-    },
-    {
-      "vendor": "VMware by Broadcom",
-      "title": "Broadcom locks VMware Knowledge Base behind entitlement-verified logins",
-      "summary": "Broadcom confirmed KB articles now require an authenticated, entitlement-verified login, citing platform security and protection of sensitive technical documentation. Active support customers keep access via the Broadcom Support Portal with an enterprise user profile linked to their Site ID; a basic account is not enough, and some users report seeing only articles tied to their entitlements.",
-      "why_it_matters": "Expect customer friction and more support tickets, especially from admins without Site ID linkage and teams evaluating VMware alternatives. Pre-empt it: confirm who holds enterprise profiles, and use it in renewal/alternative conversations (Nutanix, HPE VM Essentials) as an operability cost, not just a licensing one.",
-      "url": "https://itdaily.com/news/software/vmware-knowledge-base-login-required/",
-      "tag": "licensing",
       "published": "2026-12-14"
     }
   ],
   "prompt_of_the_day": {
-    "category": "Customer outreach",
-    "prompt": "Draft a short, non-salesy check-in email from a presales SE to an infrastructure customer after the Dec 13, 2026 Microsoft Azure Storage outage (about 12:30 PM to 11:30 PM ET, Host Agent/RDAgent memory corruption, VMs/SQL/Cosmos DB/Key Vault/Azure Backup affected, broadly mitigated overnight; Cohesity also warned cloud backup/restore jobs may have failed). Ask: what was impacted, did backups and DR run, any missed RPO, and whether they want a 30-minute review of single-cloud dependencies and immutable/off-cloud copies. Give me 3 subject lines, a 120-word version, and 5 discovery questions for the call. Do not claim any product would have prevented the outage."
+    "category": "Competitive",
+    "prompt": "You are helping a presales SE prepare for a security platform discussion. Facts: on Dec 14, 2026 Calcalist reported (unconfirmed by either company) that CrowdStrike is near a $350-400M acquisition of Novee Security, an 18-month-old Israeli startup whose AI agents mimic real attackers for continuous penetration testing; separately, Reuters reported Palo Alto Networks signed a $100M cybersecurity agreement with Indonesia's Danantara fund. Build: (1) 8 discovery questions on how the customer validates defenses today (pentest cadence, ASM, red team, remediation proof), (2) a neutral comparison frame for continuous AI pentesting vs annual point-in-time tests, (3) 3 objections to expect and honest responses, and (4) a 100-word follow-up email. Clearly label the Novee deal as reported/unconfirmed and do not invent product names, pricing, or GA dates."
   }
 }
