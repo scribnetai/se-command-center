@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-15",
+    "items": [
+      {
+        "vendor": "CrowdStrike",
+        "title": "CrowdStrike reportedly near $350-400M deal for AI pentesting startup Novee \u2014 unconfirmed",
+        "summary": "Calcalist reported Dec 14 that CrowdStrike is on the verge of acquiring Novee Security, an Israeli startup founded in May 2025 whose AI agents mimic real attackers for continuous penetration testing, for an estimated $350-400 million. Novee has raised $51.5 million and declined to comment; neither company has confirmed a signed deal, price, or timeline.",
+        "why_it_matters": "Flag as reported, not announced, in customer conversations. If it closes, it extends Falcon from detection/response into continuous offensive validation \u2014 a direct challenge to standalone pentest/ASM vendors and to Palo Alto Networks' platform story. Discovery angle: how often do customers actually pentest today, and who owns remediation proof?",
+        "url": "https://www.calcalistech.com/ctechnews/article/0kwxwczyr",
+        "tag": "competitive",
+        "published": "2026-12-14"
+      },
+      {
+        "vendor": "Palo Alto Networks",
+        "title": "Palo Alto Networks signs reported $100M cybersecurity agreement with Indonesia's Danantara fund",
+        "summary": "Reuters reported Dec 14 that Palo Alto Networks signed a $100 million agreement with Indonesia's Danantara Development Management Fund covering cybersecurity technology, one of seven Indonesia-US agreements totaling $3.4 billion signed alongside the G20 summit in Miami.",
+        "why_it_matters": "A sovereign-scale reference win that reinforces Palo Alto's platform-consolidation pitch with public-sector and regulated accounts. Useful competitive context, not a product change \u2014 expect it in their decks; counter with deployment speed, local support, and total platform cost rather than feature checklists.",
+        "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/palo-alto-networks-stock-company-signs-100-million-indonesia-pact/70671019",
+        "tag": "competitive",
+        "published": "2026-12-14"
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "items": [
       {
