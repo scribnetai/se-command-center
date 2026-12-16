@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-16
+- Morning briefing: 3 items (VMware by Broadcom, Cisco, NVIDIA). Archive updated.
+
 ## 2026-12-15
 - Morning briefing: 2 items (CrowdStrike, Palo Alto Networks). Archive updated.
 
