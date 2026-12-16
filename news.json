@@ -1,28 +1,37 @@
 {
-  "date": "2026-12-15",
-  "updated_at": "2026-12-15T07:15:00-05:00",
+  "date": "2026-12-16",
+  "updated_at": "2026-12-16T07:15:00-05:00",
   "items": [
     {
-      "vendor": "CrowdStrike",
-      "title": "CrowdStrike reportedly near $350-400M deal for AI pentesting startup Novee \u2014 unconfirmed",
-      "summary": "Calcalist reported Dec 14 that CrowdStrike is on the verge of acquiring Novee Security, an Israeli startup founded in May 2025 whose AI agents mimic real attackers for continuous penetration testing, for an estimated $350-400 million. Novee has raised $51.5 million and declined to comment; neither company has confirmed a signed deal, price, or timeline.",
-      "why_it_matters": "Flag as reported, not announced, in customer conversations. If it closes, it extends Falcon from detection/response into continuous offensive validation \u2014 a direct challenge to standalone pentest/ASM vendors and to Palo Alto Networks' platform story. Discovery angle: how often do customers actually pentest today, and who owns remediation proof?",
-      "url": "https://www.calcalistech.com/ctechnews/article/0kwxwczyr",
-      "tag": "competitive",
-      "published": "2026-12-14"
+      "vendor": "VMware by Broadcom",
+      "title": "CISA adds exploited vCenter auth bypass CVE-2026-123903 to KEV, federal deadline Dec 18",
+      "summary": "CISA added CVE-2026-123903 to its Known Exploited Vulnerabilities catalog on Dec 15, citing active exploitation. The CVSS 9.8 improper-authentication flaw in VMware Directory Service (vmdir), which backs vCenter SSO, lets an unauthenticated attacker with network access perform privileged directory operations. Broadcom disclosed it Nov 24 (VMSA-2026-0011); fixed builds are vCenter 9.1.2, 9.0.2.0300 and 8.0 Update 3m, with VMware Cloud Foundation 5.x fixed in 5.2.5. Note 9.0.2.0200 fixed a different November bypass, not this one.",
+      "why_it_matters": "Immediate customer-outreach item for every vSphere estate: verify exact vCenter build, not just 'patched in November,' and check for unauthorized admin accounts. vCenter 7.0 is past end of general support, so those customers face an extended-support or upgrade conversation \u2014 a natural Nutanix/migration discovery opening, handled carefully.",
+      "url": "https://cybersecuritynews.com/vmware-vcenter-vulnerability-cve-2026-123903/",
+      "tag": "cve",
+      "published": "2026-12-15"
     },
     {
-      "vendor": "Palo Alto Networks",
-      "title": "Palo Alto Networks signs reported $100M cybersecurity agreement with Indonesia's Danantara fund",
-      "summary": "Reuters reported Dec 14 that Palo Alto Networks signed a $100 million agreement with Indonesia's Danantara Development Management Fund covering cybersecurity technology, one of seven Indonesia-US agreements totaling $3.4 billion signed alongside the G20 summit in Miami.",
-      "why_it_matters": "A sovereign-scale reference win that reinforces Palo Alto's platform-consolidation pitch with public-sector and regulated accounts. Useful competitive context, not a product change \u2014 expect it in their decks; counter with deployment speed, local support, and total platform cost rather than feature checklists.",
-      "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/palo-alto-networks-stock-company-signs-100-million-indonesia-pact/70671019",
+      "vendor": "Cisco",
+      "title": "Cisco sizes end-of-support refresh at $100B+, campus switching alone over $40B",
+      "summary": "At a Dec 14 campus networking briefing covered Dec 15, Cisco said more than $100 billion of its installed equipment is approaching last day of support, including over $40 billion in campus switching. Twenty-five product families are in this cycle versus about 17 in the Catalyst 9000-era cycle, and next-generation products were under 10% of campus switching orders in the latest quarter. Cisco is pitching Wi-Fi 7, post-quantum cryptography, secure boot and Live Protect on newer Catalyst/Cisco 9000 switches.",
+      "why_it_matters": "This is a multi-year refresh pipeline signal, not a sales forecast. For presales: inventory customers' LDOS exposure now, attach PQC/security requirements to the refresh spec, and expect Arista and HPE/Juniper to contest every campus deal Cisco frames as inevitable. Typical customer refreshes run 12-24 months, so discovery started now lands in 2027 budgets.",
+      "url": "https://www.tradingview.com/news/gurufocus:724b76e76094b:0-morgan-stanley-spots-major-growth-opportunity-beyond-ai/",
+      "tag": "eol",
+      "published": "2026-12-15"
+    },
+    {
+      "vendor": "NVIDIA",
+      "title": "Open Secure AI Alliance passes 300 members; Cisco open-sources Shirudo, CrowdStrike shows SafeMind",
+      "summary": "The Linux Foundation-hosted Open Secure AI Alliance, originally founded by NVIDIA, announced Dec 15 that it has passed 300 member organizations three months after joining the foundation, with AWS, Cisco, CrowdStrike, HPE, NVIDIA and Red Hat on the steering committee. Cited work includes Cisco open-sourcing Shirudo for signed eBPF protections on running Linux systems and CrowdStrike SafeMind research on offensive and defensive AI agents challenging each other to generate and validate detections.",
+      "why_it_matters": "AI-security positioning is consolidating around open ecosystems rather than single-vendor stacks. Useful talk track when customers ask how AI agents will be secured: ask which vendors in their stack participate in open standards work, and do not let any vendor claim alliance membership equals a shipping product capability.",
+      "url": "https://www.linuxfoundation.org/press/open-secure-ai-alliance-reaches-300-members-to-advance-open-ai-security",
       "tag": "competitive",
-      "published": "2026-12-14"
+      "published": "2026-12-15"
     }
   ],
   "prompt_of_the_day": {
-    "category": "Competitive",
-    "prompt": "You are helping a presales SE prepare for a security platform discussion. Facts: on Dec 14, 2026 Calcalist reported (unconfirmed by either company) that CrowdStrike is near a $350-400M acquisition of Novee Security, an 18-month-old Israeli startup whose AI agents mimic real attackers for continuous penetration testing; separately, Reuters reported Palo Alto Networks signed a $100M cybersecurity agreement with Indonesia's Danantara fund. Build: (1) 8 discovery questions on how the customer validates defenses today (pentest cadence, ASM, red team, remediation proof), (2) a neutral comparison frame for continuous AI pentesting vs annual point-in-time tests, (3) 3 objections to expect and honest responses, and (4) a 100-word follow-up email. Clearly label the Novee deal as reported/unconfirmed and do not invent product names, pricing, or GA dates."
+    "category": "Customer outreach",
+    "prompt": "You are helping a presales SE draft customer outreach. Facts: CISA added CVE-2026-123903 to its Known Exploited Vulnerabilities catalog on Dec 15, 2026 with a Dec 18 federal remediation deadline. It is a CVSS 9.8 improper-authentication flaw in VMware Directory Service (vmdir) backing vCenter SSO; an unauthenticated attacker with network access can perform privileged directory operations. Broadcom fixed builds: vCenter 9.1.2, 9.0.2.0300, 8.0 Update 3m; VMware Cloud Foundation 5.x fixed in 5.2.5. vCenter 9.0.2.0200 fixed a different November bypass, not this one. Draft: (1) a 120-word customer email urging build verification and a check for unauthorized admin accounts, (2) 6 discovery questions covering vCenter version/build, network exposure of vCenter, SSO design, and any remaining vSphere 7.0, and (3) a neutral one-paragraph framing for customers who want to discuss platform alternatives. Do not invent mitigations beyond patching; Broadcom lists no workaround."
   }
 }
