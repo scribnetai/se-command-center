@@ -1,5 +1,46 @@
 [
   {
+    "date": "2026-12-17",
+    "items": [
+      {
+        "vendor": "Cisco",
+        "title": "Cisco ASA/FTD VPN RCE CVE-2026-131524 (CVSS 10.0) actively exploited, no workaround",
+        "summary": "Cisco disclosed Dec 16 that CVE-2026-131524, a heap buffer overflow in the Secure Firewall ASA and FTD VPN web server, lets an unauthenticated remote attacker execute code as root or crash the device. Cisco PSIRT learned of active exploitation in November. The fix shipped in September 2026 hardening releases (e.g. ASA 9.20.4.49, FTD 7.6.6), but those do not cover four newly disclosed SSL VPN login flaws; December builds such as ASA 9.20.4.54, 9.22.3.50 and 9.24.10.3, plus FTD hotfixes, address all five. CISA added it to KEV Dec 16 with a Dec 19 federal deadline and forensic triage. FMC is not affected.",
+        "why_it_matters": "Top outreach item today: any internet-facing ASA/FTD with VPN enabled that has not moved since September is exposed, and 'patched in September' still leaves the four companion SSL VPN flaws. Verify exact build against the December table, not just the September one, and pair the upgrade with a compromise hunt. Customers on end-of-support trains face a migrate-or-refresh conversation.",
+        "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
+        "tag": "cve",
+        "published": "2026-12-16"
+      },
+      {
+        "vendor": "Fortinet",
+        "title": "FortiWeb CVE-2026-142383 (CVSS 9.8) added to CISA KEV Dec 16; rogue admins survive patching",
+        "summary": "CISA added CVE-2026-142383 to its Known Exploited Vulnerabilities catalog on Dec 16, with a Dec 19 federal deadline. The path-traversal flaw in the FortiWeb management GUI lets an unauthenticated attacker act as administrator and create rogue admin accounts. Fortinet disclosed it Dec 9 (FG-IR-26-280) with no workaround; fixed builds are 8.0.6, 7.6.10, 7.4.14 and 7.2.13. Affected ranges include 7.4.10-7.4.13, expanded Dec 14. Upgrading closes the hole but does not remove planted accounts.",
+        "why_it_matters": "Patch-and-hunt, not just patch: customers who upgraded only far enough to fix last year's FortiWeb flaw may still be exposed, and anyone who was exposed needs an admin-account audit. Good discovery opener on WAF management-plane exposure and whether management interfaces should be internet-reachable at all.",
+        "url": "https://threataft.com/articles/fortiweb-cve-2026-142383-path-confusion-rogue-admins-kev",
+        "tag": "cve",
+        "published": "2026-12-16"
+      },
+      {
+        "vendor": "Everpure",
+        "title": "Arcfra joins Everpure Technology Alliance Program for virtualization, Kubernetes and AI on all-flash",
+        "summary": "Arcfra announced Dec 16 that it has joined the Everpure Technology Alliance Program, pairing its Enterprise Cloud Platform compute and orchestration with Everpure's Enterprise Data Cloud all-flash storage. The stated focus areas are enterprise virtualization on supported Everpure configurations, Arcfra Kubernetes Engine with Everpure persistent storage, and GPU-enabled AI infrastructure. No pricing, validated-configuration list or GA specifics were in the announcement.",
+        "why_it_matters": "Another data point in the post-VMware virtualization-choice land grab: storage vendors are lining up alternative hypervisor partners so the array sale survives a hypervisor switch. Useful competitive context in Everpure deals, but press Arcfra/Everpure for the actual supported configs and reference customers before positioning it as a VMware exit path.",
+        "url": "https://www.prnewswire.com/apac/news-releases/arcfra-partners-with-everpure-across-cloud-and-ai-infrastructure-302968636.html",
+        "tag": "competitive",
+        "published": "2026-12-16"
+      },
+      {
+        "vendor": "HPE",
+        "title": "I-NET adopts HPE Morpheus to migrate thousands of VMs for EASY Cloud 3.0",
+        "summary": "HPE announced Dec 16 that Japanese ICT and cloud provider I-NET Corp. adopted HPE Morpheus Software to build its EASY Cloud 3.0 managed cloud platform, launched about three months after project kickoff, and is migrating thousands of virtual machines to it. Morpheus, part of HPE CloudOps Software, provides a unified portal to manage hybrid and multi-cloud estates including AWS and Azure.",
+        "why_it_matters": "A named, at-scale Morpheus reference with a fast time-to-launch claim strengthens HPE's VMware-alternative and cloud-management pitch, especially for service providers. In competitive deals, probe what hypervisor sits underneath, migration tooling used, and licensing model \u2014 the announcement does not say.",
+        "url": "https://www.hpe.com/us/en/newsroom/press-release/2026/12/i-net-corp-adopts-hpe-morpheus-software-to-build-next-generation-cloud-services-and-virtualization-platform.html",
+        "tag": "competitive",
+        "published": "2026-12-16"
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "items": [
       {
@@ -735,29 +776,6 @@
         "url": "https://www.helpnetsecurity.com/2026/11/17/palo-alto-networks-ai-cloud-security-risks-report/",
         "tag": "competitive",
         "published": "2026-11-17"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-16",
-    "items": [
-      {
-        "vendor": "Dell Technologies",
-        "title": "Critical PowerStore T advisory fixes ~40 flaws, including seven unauthenticated 9.8s in SDNAS",
-        "summary": "Dell published DSA-2026-479 for PowerStore T covering roughly 40 CVEs. The worst are seven unauthenticated 9.8 flaws in the SDNAS NAS service: stack/heap buffer overflows, OS command injection as root, and path traversal in the TFTP, NFS and NAS services (CVE-2026-116443, CVE-2026-116440, CVE-2026-116448, CVE-2026-116449, CVE-2026-116439, CVE-2026-116446, CVE-2026-67271). Also fixed: root command injection (CVE-2026-111508, 9.1) and authorization-bypass privilege escalation to admin (CVE-2026-82156, CVE-2026-86356, 8.8). Fix is PowerStoreT OS 5.1.0.0-2798105. The advisory is dated Oct 30; the CVE records hit public databases Nov 16.",
-        "why_it_matters": "PowerStore is a flagship storage line and the SDNAS flaws are unauthenticated and network-reachable \u2014 a NAS-exposed array can be owned without credentials. Any customer on PowerStoreT OS 5.1.x below 5.1.0.0-2798105 needs the upgrade scheduled now, and NAS file services exposed beyond the storage network are the first thing to check. Strong opener for storage security reviews and PowerStore health-check conversations.",
-        "url": "https://www.dell.com/support/kbdoc/en-us/000527640/dsa-2026-479-dell-powerstore-t-security-update-for-multiple-vulnerabilities",
-        "tag": "cve",
-        "published": "2026-11-16"
-      },
-      {
-        "vendor": "Cisco",
-        "title": "Interlock exploited critical FMC flaw CVE-2026-20131 for five-plus weeks before the fix \u2014 compromise review still owed",
-        "summary": "A new Nov 15 technical analysis reconstructs how Interlock ransomware exploited CVE-2026-20131, a CVSS 10.0 unauthenticated RCE in Cisco Secure Firewall Management Center's web interface, from Jan 26 \u2014 more than five weeks before Cisco disclosed and patched it on Mar 4. Fixed software is now available for every supported on-prem FMC branch and Cisco's hosted SCC service is patched. The key point: patching alone is not enough \u2014 any FMC that ran vulnerable software after Jan 26 needs a compromise check against the published Interlock indicators.",
-        "why_it_matters": "Customers who patched in March may assume they are done; the analysis makes clear a compromise review is still owed for any FMC exposed during the Jan-Mar window. Good reason to re-open FMC patch status in security reviews and to push managed firewall customers toward the hosted SCC option where Cisco patches centrally.",
-        "url": "https://www.cyberkendra.com/2026/11/cve-2026-20131-cisco-fmc-rce-interlock-ransomware.html",
-        "tag": "cve",
-        "published": "2026-11-15"
       }
     ]
   }
