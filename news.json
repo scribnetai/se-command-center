@@ -1,46 +1,37 @@
 {
-  "date": "2026-12-17",
-  "updated_at": "2026-12-17T07:15:00-05:00",
+  "date": "2026-12-18",
+  "updated_at": "2026-12-18T07:15:00-05:00",
   "items": [
     {
-      "vendor": "Cisco",
-      "title": "Cisco ASA/FTD VPN RCE CVE-2026-131524 (CVSS 10.0) actively exploited, no workaround",
-      "summary": "Cisco disclosed Dec 16 that CVE-2026-131524, a heap buffer overflow in the Secure Firewall ASA and FTD VPN web server, lets an unauthenticated remote attacker execute code as root or crash the device. Cisco PSIRT learned of active exploitation in November. The fix shipped in September 2026 hardening releases (e.g. ASA 9.20.4.49, FTD 7.6.6), but those do not cover four newly disclosed SSL VPN login flaws; December builds such as ASA 9.20.4.54, 9.22.3.50 and 9.24.10.3, plus FTD hotfixes, address all five. CISA added it to KEV Dec 16 with a Dec 19 federal deadline and forensic triage. FMC is not affected.",
-      "why_it_matters": "Top outreach item today: any internet-facing ASA/FTD with VPN enabled that has not moved since September is exposed, and 'patched in September' still leaves the four companion SSL VPN flaws. Verify exact build against the December table, not just the September one, and pair the upgrade with a compromise hunt. Customers on end-of-support trains face a migrate-or-refresh conversation.",
-      "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
+      "vendor": "VMware by Broadcom",
+      "title": "VMSA-2026-0012: 13 VMware flaws incl. CVSS 9.3 ESX VM escape; vCenter 9.0 patch pending",
+      "summary": "Broadcom published VMSA-2026-0012 on Dec 17, fixing 13 privately reported flaws across ESX, vCenter, Workstation, Fusion and Remote Console. The worst, CVE-2026-149556 (CVSS 9.3), is a heap out-of-bounds flaw in the SVGA virtual graphics device: a guest admin on a VM with 3D acceleration enabled can execute code on the host. ESX fixed builds are the same as November's VMSA-2026-0011, but vCenter still needs a new update to 8.0 U3n or 9.1.2.0100 even if November patches were applied; vCenter 9.0 is listed patch pending with no date. No workarounds and no reported exploitation.",
+      "why_it_matters": "Holiday patch-window conversation: customers who closed November's advisory may think they are done, but vCenter is not. Ask for exact vCenter build, whether any VMs run 3D acceleration, and how vCenter 9.0 estates will restrict management and backup-repository access until a fix ships. Also a natural opening for hypervisor-exit and patch-automation discussions.",
+      "url": "https://kyberkit.com/en/articles/vmware-vmsa-2026-0012-esx-vm-escape-vcenter-cve-2026-149556",
       "tag": "cve",
-      "published": "2026-12-16"
+      "published": "2026-12-17"
     },
     {
-      "vendor": "Fortinet",
-      "title": "FortiWeb CVE-2026-142383 (CVSS 9.8) added to CISA KEV Dec 16; rogue admins survive patching",
-      "summary": "CISA added CVE-2026-142383 to its Known Exploited Vulnerabilities catalog on Dec 16, with a Dec 19 federal deadline. The path-traversal flaw in the FortiWeb management GUI lets an unauthenticated attacker act as administrator and create rogue admin accounts. Fortinet disclosed it Dec 9 (FG-IR-26-280) with no workaround; fixed builds are 8.0.6, 7.6.10, 7.4.14 and 7.2.13. Affected ranges include 7.4.10-7.4.13, expanded Dec 14. Upgrading closes the hole but does not remove planted accounts.",
-      "why_it_matters": "Patch-and-hunt, not just patch: customers who upgraded only far enough to fix last year's FortiWeb flaw may still be exposed, and anyone who was exposed needs an admin-account audit. Good discovery opener on WAF management-plane exposure and whether management interfaces should be internet-reachable at all.",
-      "url": "https://threataft.com/articles/fortiweb-cve-2026-142383-path-confusion-rogue-admins-kev",
-      "tag": "cve",
-      "published": "2026-12-16"
-    },
-    {
-      "vendor": "Everpure",
-      "title": "Arcfra joins Everpure Technology Alliance Program for virtualization, Kubernetes and AI on all-flash",
-      "summary": "Arcfra announced Dec 16 that it has joined the Everpure Technology Alliance Program, pairing its Enterprise Cloud Platform compute and orchestration with Everpure's Enterprise Data Cloud all-flash storage. The stated focus areas are enterprise virtualization on supported Everpure configurations, Arcfra Kubernetes Engine with Everpure persistent storage, and GPU-enabled AI infrastructure. No pricing, validated-configuration list or GA specifics were in the announcement.",
-      "why_it_matters": "Another data point in the post-VMware virtualization-choice land grab: storage vendors are lining up alternative hypervisor partners so the array sale survives a hypervisor switch. Useful competitive context in Everpure deals, but press Arcfra/Everpure for the actual supported configs and reference customers before positioning it as a VMware exit path.",
-      "url": "https://www.prnewswire.com/apac/news-releases/arcfra-partners-with-everpure-across-cloud-and-ai-infrastructure-302968636.html",
+      "vendor": "NVIDIA",
+      "title": "NVIDIA pitches landlord model abroad: keep server ownership, take first ~$5 per GPU-hour",
+      "summary": "Bloomberg reporting Dec 17 says NVIDIA is proposing terms under which it retains ownership of data-center servers outside the US, placed with regional cloud providers on multi-year Vera Rubin 200 commitments, and takes roughly the first $5 per GPU rental hour; providers keep $5-$8 and split revenue above $8. NVIDIA may also rent back idle servers. Terms are still being finalized and NVIDIA has not confirmed final details; the model follows Jensen Huang's Dec 10 end-to-end compliance announcement aimed at stopping chip diversion.",
+      "why_it_matters": "This reshapes AI infrastructure economics beyond export control: if NVIDIA becomes owner/landlord, OEM server sales, financing, depreciation and channel margin on regional-cloud deals all move. For presales, qualify where AI capacity will actually be consumed, who owns the asset, and whether Dell/HPE-style outright purchase still wins on control, data residency and total cost.",
+      "url": "https://dealroom.co/news/183112-nvidia-pitches-landlord-model-taking-first-5-per-gpu-hour-abroad/",
       "tag": "competitive",
-      "published": "2026-12-16"
+      "published": "2026-12-17"
     },
     {
-      "vendor": "HPE",
-      "title": "I-NET adopts HPE Morpheus to migrate thousands of VMs for EASY Cloud 3.0",
-      "summary": "HPE announced Dec 16 that Japanese ICT and cloud provider I-NET Corp. adopted HPE Morpheus Software to build its EASY Cloud 3.0 managed cloud platform, launched about three months after project kickoff, and is migrating thousands of virtual machines to it. Morpheus, part of HPE CloudOps Software, provides a unified portal to manage hybrid and multi-cloud estates including AWS and Azure.",
-      "why_it_matters": "A named, at-scale Morpheus reference with a fast time-to-launch claim strengthens HPE's VMware-alternative and cloud-management pitch, especially for service providers. In competitive deals, probe what hypervisor sits underneath, migration tooling used, and licensing model \u2014 the announcement does not say.",
-      "url": "https://www.hpe.com/us/en/newsroom/press-release/2026/12/i-net-corp-adopts-hpe-morpheus-software-to-build-next-generation-cloud-services-and-virtualization-platform.html",
+      "vendor": "CrowdStrike",
+      "title": "CrowdStrike files Zscaler synergy case: $1B revenue synergies in 30 months, single-sensor plan",
+      "summary": "CrowdStrike filed a merger transcript with the SEC on Dec 17 putting numbers on its ~$43.9B agreement to buy Zscaler: $1B in annualized revenue synergies within 30 months of closing, cross-sell into 8,000 Zscaler customers who do not buy CrowdStrike today, and design work to run Zscaler network traffic through the Falcon endpoint sensor in a single-agent architecture. CEO George Kurtz told customers closing would likely be calendar 2027. These are vendor targets and plans, not shipped integration.",
+      "why_it_matters": "The platform-consolidation pitch just got specific: one sensor for endpoint plus zero-trust network traffic directly attacks Palo Alto's native-network-telemetry edge. In deals, press both sides on what is GA today versus post-close roadmap, agent-count reduction evidence, and contract protections if integration slips.",
+      "url": "https://theinference.org/article/crowdstrike-files-its-case-for-1-billion-of-zscaler-synergies-in-30-months",
       "tag": "competitive",
-      "published": "2026-12-16"
+      "published": "2026-12-17"
     }
   ],
   "prompt_of_the_day": {
     "category": "Customer outreach",
-    "prompt": "You are a presales systems engineer. Draft a short, technical customer outreach email (under 180 words) about two actively exploited firewall flaws disclosed/KEV-listed on Dec 16, 2026: (1) Cisco Secure Firewall ASA/FTD CVE-2026-131524, CVSS 10.0, unauthenticated root RCE in the VPN web server, no workaround, CISA KEV deadline Dec 19; September 2026 builds (e.g. ASA 9.20.4.49) fix this flaw but not four companion SSL VPN flaws, so December builds (ASA 9.20.4.54, 9.22.3.50, 9.24.10.3; FTD hotfixes) are the target. (2) Fortinet FortiWeb CVE-2026-142383, CVSS 9.8, management-GUI path traversal allowing rogue admin creation, fixed in 8.0.6/7.6.10/7.4.14/7.2.13, and patching does not remove planted accounts. Ask the customer to confirm their exact ASA/FTD and FortiWeb builds and whether management/VPN interfaces are internet-facing, offer a 30-minute triage call, and avoid fear-mongering. Include a subject line and a PS with the two fixed-version checks."
+    "prompt": "You are a presales systems engineer. Draft a short, technical customer outreach email (under 180 words) about Broadcom VMware advisory VMSA-2026-0012 published Dec 17, 2026. Key facts to include accurately: 13 flaws across ESX, vCenter, Workstation, Fusion and Remote Console; CVE-2026-149556 is CVSS 9.3, a heap out-of-bounds flaw in the SVGA virtual graphics device allowing a guest admin on a 3D-accelerated VM to execute code on the ESX host; ESX fixed builds match November's VMSA-2026-0011, but vCenter must still move to 8.0 U3n or 9.1.2.0100, and vCenter 9.0 is patch pending with no date; no workarounds and no reported exploitation. Ask the customer three discovery questions: their exact vCenter build, whether any VMs have 3D acceleration enabled, and how they will restrict vCenter management/backup access over the holidays. Offer a 30-minute patch-plan review. No FUD, no invented deadlines."
   }
 }
