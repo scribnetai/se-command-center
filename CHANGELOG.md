@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-18
+- Morning briefing: 3 items (VMware by Broadcom, NVIDIA, CrowdStrike). Archive updated.
+
+
 ## 2026-12-17
 - Morning briefing: 4 items (Cisco, Fortinet, Everpure, HPE). Archive updated.
 
