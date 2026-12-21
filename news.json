@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-18",
-  "updated_at": "2026-12-18T07:15:00-05:00",
+  "date": "2026-12-21",
+  "updated_at": "2026-12-21T07:15:00-05:00",
   "items": [
     {
       "vendor": "VMware by Broadcom",
-      "title": "VMSA-2026-0012: 13 VMware flaws incl. CVSS 9.3 ESX VM escape; vCenter 9.0 patch pending",
-      "summary": "Broadcom published VMSA-2026-0012 on Dec 17, fixing 13 privately reported flaws across ESX, vCenter, Workstation, Fusion and Remote Console. The worst, CVE-2026-149556 (CVSS 9.3), is a heap out-of-bounds flaw in the SVGA virtual graphics device: a guest admin on a VM with 3D acceleration enabled can execute code on the host. ESX fixed builds are the same as November's VMSA-2026-0011, but vCenter still needs a new update to 8.0 U3n or 9.1.2.0100 even if November patches were applied; vCenter 9.0 is listed patch pending with no date. No workarounds and no reported exploitation.",
-      "why_it_matters": "Holiday patch-window conversation: customers who closed November's advisory may think they are done, but vCenter is not. Ask for exact vCenter build, whether any VMs run 3D acceleration, and how vCenter 9.0 estates will restrict management and backup-repository access until a fix ships. Also a natural opening for hypervisor-exit and patch-automation discussions.",
-      "url": "https://kyberkit.com/en/articles/vmware-vmsa-2026-0012-esx-vm-escape-vcenter-cve-2026-149556",
+      "title": "VMSA-2026-0013: CVSS 9.9 Kubernetes SSRF in vSphere Supervisor, patch pending",
+      "summary": "Broadcom advisory VMSA-2026-0013 (Dec 17) covers CVE-2026-126533, an SSRF flaw in Kubernetes kube-controller-manager/client-go affecting vSphere Supervisor, Data Services Manager, Telco Cloud Platform TKGm and vSphere Kubernetes releases 1.33-1.37. A user who can create or modify cluster objects can expose the garbage collector's privileged service-account token, granting cluster-wide access including Secrets, and access to downstream clusters a management product controls \u2014 hence Broadcom's 9.9 score vs upstream's 8.8. Every Broadcom product row is patch pending; only KB workarounds exist (KB467719 Supervisor, KB467771 DSM, KB467929 TKGm, KB467718 VKr). Upstream Kubernetes fixed it Dec 8 in 1.37.4/1.36.8/1.35.12. No exploitation reported. Broadcom warns Supervisor may be enabled as a side effect of VCF Automation setup even where nobody deployed it deliberately.",
+      "why_it_matters": "This is the second VMware advisory in a week and the one with no patch. Ask VCF customers: is Supervisor enabled (including via VCF Automation), who can create objects in those clusters, and have the KB workarounds been applied? It pairs with Friday's VMSA-2026-0012 vCenter work as one holiday patch/workaround plan, and it is credible fuel for hypervisor-exit conversations.",
+      "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/40167",
       "tag": "cve",
       "published": "2026-12-17"
     },
     {
-      "vendor": "NVIDIA",
-      "title": "NVIDIA pitches landlord model abroad: keep server ownership, take first ~$5 per GPU-hour",
-      "summary": "Bloomberg reporting Dec 17 says NVIDIA is proposing terms under which it retains ownership of data-center servers outside the US, placed with regional cloud providers on multi-year Vera Rubin 200 commitments, and takes roughly the first $5 per GPU rental hour; providers keep $5-$8 and split revenue above $8. NVIDIA may also rent back idle servers. Terms are still being finalized and NVIDIA has not confirmed final details; the model follows Jensen Huang's Dec 10 end-to-end compliance announcement aimed at stopping chip diversion.",
-      "why_it_matters": "This reshapes AI infrastructure economics beyond export control: if NVIDIA becomes owner/landlord, OEM server sales, financing, depreciation and channel margin on regional-cloud deals all move. For presales, qualify where AI capacity will actually be consumed, who owns the asset, and whether Dell/HPE-style outright purchase still wins on control, data residency and total cost.",
-      "url": "https://dealroom.co/news/183112-nvidia-pitches-landlord-model-taking-first-5-per-gpu-hour-abroad/",
+      "vendor": "Palo Alto Networks",
+      "title": "Palo Alto Networks to acquire Clutch Security for AI-agent identity discovery in Prisma AIRS",
+      "summary": "Palo Alto Networks announced Dec 17 its intent to acquire Clutch Security, a non-human identity (NHI) security vendor whose Identity Lineage Graph maps AI agents to the API keys, tokens and machine credentials they use, their owners, and the resources they reach across endpoints, SaaS and cloud. After close, Clutch is to be natively integrated into Prisma AIRS and tied into the Idira identity platform for continuous agent discovery, posture assessment and remediation of shadow AI. Financial terms were not disclosed (earlier reporting put talks around $500M); close is expected in Palo Alto's fiscal Q3 2027, so the integrated capability is roadmap, not GA.",
+      "why_it_matters": "Agent identity is becoming the control plane fight: whoever inventories agents and their credentials owns the AI-security conversation. In Prisma AIRS / Idira deals, separate what is GA today from post-close integration, and ask customers the discovery question neither side can dodge \u2014 can you list every AI agent running today and the credentials each one holds?",
+      "url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise-302970246.html",
       "tag": "competitive",
       "published": "2026-12-17"
     },
     {
-      "vendor": "CrowdStrike",
-      "title": "CrowdStrike files Zscaler synergy case: $1B revenue synergies in 30 months, single-sensor plan",
-      "summary": "CrowdStrike filed a merger transcript with the SEC on Dec 17 putting numbers on its ~$43.9B agreement to buy Zscaler: $1B in annualized revenue synergies within 30 months of closing, cross-sell into 8,000 Zscaler customers who do not buy CrowdStrike today, and design work to run Zscaler network traffic through the Falcon endpoint sensor in a single-agent architecture. CEO George Kurtz told customers closing would likely be calendar 2027. These are vendor targets and plans, not shipped integration.",
-      "why_it_matters": "The platform-consolidation pitch just got specific: one sensor for endpoint plus zero-trust network traffic directly attacks Palo Alto's native-network-telemetry edge. In deals, press both sides on what is GA today versus post-close roadmap, agent-count reduction evidence, and contract protections if integration slips.",
-      "url": "https://theinference.org/article/crowdstrike-files-its-case-for-1-billion-of-zscaler-synergies-in-30-months",
+      "vendor": "Nutanix",
+      "title": "Nutanix, Red Hat and BrainGu win spots on $820M Army virtualization IDIQ",
+      "summary": "The U.S. Army awarded BrainGu, Nutanix and Red Hat places on an $820M firm-fixed-price, multiple-award IDIQ for commercially available virtualization solutions for enterprise hosting environments, announced Dec 18 and reported Dec 21. Seven bids were received; the three awardees compete for each task order through an estimated completion of Dec 17, 2031, so $820M is a shared ceiling, not booked revenue. Nutanix notes AOS, AHV and Files Storage are on the DoD Information Network Approved Products List after DISA testing. Notably, VMware/Broadcom is not among the awardees.",
+      "why_it_matters": "A flagship federal buyer structuring virtualization as a three-way competition without the incumbent is reference-grade material for VMware-exit conversations \u2014 with the honest caveat that it is a ceiling and task orders decide the split. Use it to open the 'what would a competitive bid look like at your renewal' discussion, especially in public-sector and regulated accounts.",
+      "url": "https://www.govconwire.com/articles/red-hat-braingu-nutanix-army-virtualization-idiq",
       "tag": "competitive",
-      "published": "2026-12-17"
+      "published": "2026-12-18"
     }
   ],
   "prompt_of_the_day": {
-    "category": "Customer outreach",
-    "prompt": "You are a presales systems engineer. Draft a short, technical customer outreach email (under 180 words) about Broadcom VMware advisory VMSA-2026-0012 published Dec 17, 2026. Key facts to include accurately: 13 flaws across ESX, vCenter, Workstation, Fusion and Remote Console; CVE-2026-149556 is CVSS 9.3, a heap out-of-bounds flaw in the SVGA virtual graphics device allowing a guest admin on a 3D-accelerated VM to execute code on the ESX host; ESX fixed builds match November's VMSA-2026-0011, but vCenter must still move to 8.0 U3n or 9.1.2.0100, and vCenter 9.0 is patch pending with no date; no workarounds and no reported exploitation. Ask the customer three discovery questions: their exact vCenter build, whether any VMs have 3D acceleration enabled, and how they will restrict vCenter management/backup access over the holidays. Offer a 30-minute patch-plan review. No FUD, no invented deadlines."
+    "category": "Call prep",
+    "prompt": "You are a presales systems engineer prepping for a customer call. Build me a discovery checklist and talk track on Broadcom advisory VMSA-2026-0013 (Dec 17, 2026): CVE-2026-126533, CVSS up to 9.9, an SSRF flaw in Kubernetes kube-controller-manager/client-go affecting VMware vSphere Supervisor, Data Services Manager, Telco Cloud Platform TKGm and vSphere Kubernetes releases 1.33-1.37. Key facts: a user who can create/modify cluster objects can expose the garbage collector's privileged service-account token, gaining cluster-wide access including Secrets and downstream managed clusters; all Broadcom fixes are patch pending, only KB workarounds exist (KB467719, KB467771, KB467929, KB467718); upstream Kubernetes fixed it Dec 8 in 1.37.4/1.36.8/1.35.12; no exploitation reported; Supervisor may be enabled automatically via VCF Automation. Give me: 8 discovery questions, how to verify Supervisor is or is not enabled, workaround sequencing alongside VMSA-2026-0012 vCenter patching, and a neutral way to raise hypervisor-exit options without FUD."
   }
 }
