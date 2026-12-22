@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-22",
+    "items": [
+      {
+        "vendor": "Cisco",
+        "title": "Cisco acquires Crimson Ray, folding AI alert-investigation harness into Splunk",
+        "summary": "GeekWire reported Dec 21 that Cisco has acquired Crimson Ray, a six-person Los Altos AI security startup founded in June 2026 that never publicly launched but was already generating revenue with no outside funding on record. Its product is an AI harness that lets models use other tools and data to help security teams investigate alerts in one workspace. The team joins Cisco's Splunk unit; Splunk GM Kamal Hathi announced the deal on LinkedIn Dec 10, framing it as accelerating human-governed agentic operations at Splunk. Terms were not disclosed and no product schedule has been given, so this is team/technology acquisition, not a GA Splunk feature. It is Cisco's fourth AI security/monitoring acquisition of 2026 around Splunk, after Galileo, Astrix and WideField.",
+        "why_it_matters": "Cisco is buying the agentic SOC layer piece by piece around Splunk rather than building it in the core platform. In Splunk renewals vs CrowdStrike/Palo Alto/Microsoft, separate what is GA today from acquired roadmap, and ask the discovery question: how many consoles does an analyst touch to investigate one alert, and who governs what an AI agent is allowed to do in that workflow?",
+        "url": "https://www.geekwire.com/2026/cisco-acquires-6-month-old-ai-security-startup-crimson-ray-for-its-splunk-unit/",
+        "tag": "competitive",
+        "published": "2026-12-21"
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "items": [
       {
