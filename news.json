@@ -1,37 +1,19 @@
 {
-  "date": "2026-12-21",
-  "updated_at": "2026-12-21T07:15:00-05:00",
+  "date": "2026-12-22",
+  "updated_at": "2026-12-22T07:15:00-05:00",
   "items": [
     {
-      "vendor": "VMware by Broadcom",
-      "title": "VMSA-2026-0013: CVSS 9.9 Kubernetes SSRF in vSphere Supervisor, patch pending",
-      "summary": "Broadcom advisory VMSA-2026-0013 (Dec 17) covers CVE-2026-126533, an SSRF flaw in Kubernetes kube-controller-manager/client-go affecting vSphere Supervisor, Data Services Manager, Telco Cloud Platform TKGm and vSphere Kubernetes releases 1.33-1.37. A user who can create or modify cluster objects can expose the garbage collector's privileged service-account token, granting cluster-wide access including Secrets, and access to downstream clusters a management product controls \u2014 hence Broadcom's 9.9 score vs upstream's 8.8. Every Broadcom product row is patch pending; only KB workarounds exist (KB467719 Supervisor, KB467771 DSM, KB467929 TKGm, KB467718 VKr). Upstream Kubernetes fixed it Dec 8 in 1.37.4/1.36.8/1.35.12. No exploitation reported. Broadcom warns Supervisor may be enabled as a side effect of VCF Automation setup even where nobody deployed it deliberately.",
-      "why_it_matters": "This is the second VMware advisory in a week and the one with no patch. Ask VCF customers: is Supervisor enabled (including via VCF Automation), who can create objects in those clusters, and have the KB workarounds been applied? It pairs with Friday's VMSA-2026-0012 vCenter work as one holiday patch/workaround plan, and it is credible fuel for hypervisor-exit conversations.",
-      "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/40167",
-      "tag": "cve",
-      "published": "2026-12-17"
-    },
-    {
-      "vendor": "Palo Alto Networks",
-      "title": "Palo Alto Networks to acquire Clutch Security for AI-agent identity discovery in Prisma AIRS",
-      "summary": "Palo Alto Networks announced Dec 17 its intent to acquire Clutch Security, a non-human identity (NHI) security vendor whose Identity Lineage Graph maps AI agents to the API keys, tokens and machine credentials they use, their owners, and the resources they reach across endpoints, SaaS and cloud. After close, Clutch is to be natively integrated into Prisma AIRS and tied into the Idira identity platform for continuous agent discovery, posture assessment and remediation of shadow AI. Financial terms were not disclosed (earlier reporting put talks around $500M); close is expected in Palo Alto's fiscal Q3 2027, so the integrated capability is roadmap, not GA.",
-      "why_it_matters": "Agent identity is becoming the control plane fight: whoever inventories agents and their credentials owns the AI-security conversation. In Prisma AIRS / Idira deals, separate what is GA today from post-close integration, and ask customers the discovery question neither side can dodge \u2014 can you list every AI agent running today and the credentials each one holds?",
-      "url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise-302970246.html",
+      "vendor": "Cisco",
+      "title": "Cisco acquires Crimson Ray, folding AI alert-investigation harness into Splunk",
+      "summary": "GeekWire reported Dec 21 that Cisco has acquired Crimson Ray, a six-person Los Altos AI security startup founded in June 2026 that never publicly launched but was already generating revenue with no outside funding on record. Its product is an AI harness that lets models use other tools and data to help security teams investigate alerts in one workspace. The team joins Cisco's Splunk unit; Splunk GM Kamal Hathi announced the deal on LinkedIn Dec 10, framing it as accelerating human-governed agentic operations at Splunk. Terms were not disclosed and no product schedule has been given, so this is team/technology acquisition, not a GA Splunk feature. It is Cisco's fourth AI security/monitoring acquisition of 2026 around Splunk, after Galileo, Astrix and WideField.",
+      "why_it_matters": "Cisco is buying the agentic SOC layer piece by piece around Splunk rather than building it in the core platform. In Splunk renewals vs CrowdStrike/Palo Alto/Microsoft, separate what is GA today from acquired roadmap, and ask the discovery question: how many consoles does an analyst touch to investigate one alert, and who governs what an AI agent is allowed to do in that workflow?",
+      "url": "https://www.geekwire.com/2026/cisco-acquires-6-month-old-ai-security-startup-crimson-ray-for-its-splunk-unit/",
       "tag": "competitive",
-      "published": "2026-12-17"
-    },
-    {
-      "vendor": "Nutanix",
-      "title": "Nutanix, Red Hat and BrainGu win spots on $820M Army virtualization IDIQ",
-      "summary": "The U.S. Army awarded BrainGu, Nutanix and Red Hat places on an $820M firm-fixed-price, multiple-award IDIQ for commercially available virtualization solutions for enterprise hosting environments, announced Dec 18 and reported Dec 21. Seven bids were received; the three awardees compete for each task order through an estimated completion of Dec 17, 2031, so $820M is a shared ceiling, not booked revenue. Nutanix notes AOS, AHV and Files Storage are on the DoD Information Network Approved Products List after DISA testing. Notably, VMware/Broadcom is not among the awardees.",
-      "why_it_matters": "A flagship federal buyer structuring virtualization as a three-way competition without the incumbent is reference-grade material for VMware-exit conversations \u2014 with the honest caveat that it is a ceiling and task orders decide the split. Use it to open the 'what would a competitive bid look like at your renewal' discussion, especially in public-sector and regulated accounts.",
-      "url": "https://www.govconwire.com/articles/red-hat-braingu-nutanix-army-virtualization-idiq",
-      "tag": "competitive",
-      "published": "2026-12-18"
+      "published": "2026-12-21"
     }
   ],
   "prompt_of_the_day": {
-    "category": "Call prep",
-    "prompt": "You are a presales systems engineer prepping for a customer call. Build me a discovery checklist and talk track on Broadcom advisory VMSA-2026-0013 (Dec 17, 2026): CVE-2026-126533, CVSS up to 9.9, an SSRF flaw in Kubernetes kube-controller-manager/client-go affecting VMware vSphere Supervisor, Data Services Manager, Telco Cloud Platform TKGm and vSphere Kubernetes releases 1.33-1.37. Key facts: a user who can create/modify cluster objects can expose the garbage collector's privileged service-account token, gaining cluster-wide access including Secrets and downstream managed clusters; all Broadcom fixes are patch pending, only KB workarounds exist (KB467719, KB467771, KB467929, KB467718); upstream Kubernetes fixed it Dec 8 in 1.37.4/1.36.8/1.35.12; no exploitation reported; Supervisor may be enabled automatically via VCF Automation. Give me: 8 discovery questions, how to verify Supervisor is or is not enabled, workaround sequencing alongside VMSA-2026-0012 vCenter patching, and a neutral way to raise hypervisor-exit options without FUD."
+    "category": "Competitive",
+    "prompt": "You are a presales SE. Cisco has acquired Crimson Ray (announced Dec 10, 2026, reported Dec 21), a six-person startup whose AI harness helps security teams investigate alerts across tools; the team joins Splunk to accelerate human-governed agentic operations, with no disclosed terms or product schedule. It is Cisco's fourth 2026 AI security/monitoring acquisition around Splunk. Draft: (1) five discovery questions for a Splunk customer about analyst console sprawl and AI-agent governance, (2) a neutral talk track separating GA Splunk capability today from acquired roadmap, and (3) three competitive reframes if CrowdStrike, Palo Alto Networks or Microsoft claim their agentic SOC story is more integrated. Flag every claim I should verify before using it with a customer."
   }
 }
