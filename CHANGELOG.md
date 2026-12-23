@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-23
+- Morning briefing: 3 items (Dell Technologies, CrowdStrike, DataCore). Archive updated.
+
+
 ## 2026-12-22
 - Morning briefing: 1 item (Cisco). Archive updated.
 
