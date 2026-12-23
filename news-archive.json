@@ -1,5 +1,37 @@
 [
   {
+    "date": "2026-12-23",
+    "items": [
+      {
+        "vendor": "Dell Technologies",
+        "title": "Memory supply deals stretch to 7 years as Dell/HPE/Broadcom commitments surge",
+        "summary": "Seoul Economic Daily reported Dec 23 that Samsung and SK hynix have extended long-term memory agreements with large buyers from up to five years to seven, with some customers asking for ten. Dell, Super Micro and HPE combined purchase commitments were $114.2B at end-October, nearly 5x the $23.4B a year earlier, as server makers lock LPDDR/HBM for AI servers. Broadcom's fiscal 2028 purchase commitments rose 32.3% in three months to $96.499B in November.",
+        "why_it_matters": "This is the supply backdrop behind AI-server pricing and lead times: vendors are prepaying/committing years ahead, so quote validity, memory-heavy configs and delivery slots will stay volatile. In Dell/HPE deals, lock pricing early, surface memory as a named risk line, and ask customers what a 2027-28 capacity delay costs vs committing now.",
+        "url": "https://en.sedaily.com/business/2026/12/23/big-tech-locks-in-memory-chips-a-decade-ahead",
+        "tag": "pricing",
+        "published": "2026-12-23"
+      },
+      {
+        "vendor": "CrowdStrike",
+        "title": "Shareholder firm investigates CrowdStrike-Zscaler merger price",
+        "summary": "Sadis & Goldberg said Dec 22 it is investigating CrowdStrike's acquisition of Zscaler for fiduciary-duty breaches and an unfair price. The Nov 23 all-stock deal implied about $260.41 per Zscaler share, below Zscaler's $303-$320 range from June 2 to Nov 3, per the firm. This is a plaintiff-firm investigation announcement, not a court finding or a deal block.",
+        "why_it_matters": "Expect customers to ask whether the Zscaler close (expected calendar 2027) is at risk. Keep it factual: investigation announced, no ruling, integration remains roadmap until close. Do not let either side sell merged Falcon+Zscaler capability as shipping today; contract for what is GA and get change-of-control/price protections in writing.",
+        "url": "https://www.morningstar.com/news/pr-newswire/20261222ny25012/zs-investigation-alert-sadis-goldberg-investigates-merger-of-zscaler-zs-with-crowdstrike-holdings-crwd-for-breaches-of-fiduciary-duties-and-unfair-price",
+        "tag": "competitive",
+        "published": "2026-12-22"
+      },
+      {
+        "vendor": "DataCore",
+        "title": "Clearway adds DataCore SANsymphony/StarWind for VARs, paired with Dell PowerEdge",
+        "summary": "Clearway Technology Distribution announced Dec 22 it will distribute DataCore SANsymphony and StarWind, letting VARs source hypervisor/hardware-agnostic storage alongside Dell servers they already buy through Clearway, including pairing DataCore software with Dell PowerEdge in one partner motion.",
+        "why_it_matters": "Another VMware-exit / storage-refresh on-ramp for VARs: software-defined storage on commodity Dell hardware vs HCI bundle lock-in. Discovery: is the customer trying to keep existing arrays/hosts while changing hypervisor, and who supports the stack end-to-end? Validate performance, HA and support escalation before positioning against Nutanix/vSAN.",
+        "url": "https://webcreatorplus.com/press-releases/clearway-technology-distribution-partners-with-datacore-to-give-vars-a-flexible-storage",
+        "tag": "competitive",
+        "published": "2026-12-22"
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "items": [
       {
