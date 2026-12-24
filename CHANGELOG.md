@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-24
+- Morning briefing: 3 items (Cisco, Fortinet, Palo Alto Networks). Archive updated.
+
+
 ## 2026-12-23
 - Morning briefing: 3 items (Dell Technologies, CrowdStrike, DataCore). Archive updated.
 
