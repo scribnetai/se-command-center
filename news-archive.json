@@ -1,5 +1,37 @@
 [
   {
+    "date": "2026-12-24",
+    "items": [
+      {
+        "vendor": "Cisco",
+        "title": "InfraTrust flags exploited Cisco ASA/FTD and Secure Email Gateway flaws for immediate patching",
+        "summary": "Eclypsium's December InfraTrust report, published Dec. 23, puts Cisco ASA/FTD CVE-2026-131524 (CVSS 10.0, remote-access VPN) and Secure Email Gateway CVE-2026-131530 (root via crafted email) on its patch-now list. The ASA/FTD fix shipped in September hardening releases, so build verification via Cisco's Software Checker matters more than patch date.",
+        "why_it_matters": "Presales check-in trigger for any customer with SSL VPN/IKEv2 remote access or external SMTP on Cisco gear: confirm exact fixed build, and ask about forensic triage since exploitation preceded disclosure.",
+        "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+        "tag": "cve",
+        "published": "2026-12-23"
+      },
+      {
+        "vendor": "Fortinet",
+        "title": "InfraTrust: exploited FortiManager/FortiAnalyzer and FortiWeb flaws need immediate fixes",
+        "summary": "The Dec. 23 InfraTrust report prioritizes Fortinet CVE-2026-147577 (critical auth bypass in FortiManager/FortiAnalyzer admin interfaces, fix 8.0.3/7.6.9) and CVE-2026-142383 (critical FortiWeb path traversal, fixes 8.0.6/7.6.10/7.4.14/7.2.13), both exploited. It warns November fixed builds can still be vulnerable to the December flaw.",
+        "why_it_matters": "Customers who patched in November may think they are done. SEs should prompt a build-level recheck and credential rotation for managed devices, not just a patch-date confirmation.",
+        "url": "https://pulse.infra-trust.org/december-2026/",
+        "tag": "cve",
+        "published": "2026-12-23"
+      },
+      {
+        "vendor": "Palo Alto Networks",
+        "title": "InfraTrust lists PAN-OS SAML flaw CVE-2026-0342 among targeted edge vulnerabilities",
+        "summary": "Eclypsium's December report includes Palo Alto Networks PAN-OS CVE-2026-0342, affecting devices configured with SAML authentication, among edge flaws targeted in attacks, alongside Fortinet, Cisco, F5 and Citrix issues. The report tracked 141 advisories from 18 vendors Nov. 20-Dec. 15.",
+        "why_it_matters": "Useful discovery prompt for GlobalProtect/Panorama SAML deployments: confirm SAML exposure and hotfix level, and frame edge-appliance hardening as an ongoing service, not a one-time patch.",
+        "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+        "tag": "cve",
+        "published": "2026-12-23"
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "items": [
       {
@@ -717,29 +749,6 @@
         "url": "https://www.prnewswire.com/apac/news-releases/cohesity-joins-openai-daybreak-defense-network-to-strengthen-product-security-302948733.html",
         "tag": "competitive",
         "published": "2026-11-24"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-23",
-    "items": [
-      {
-        "vendor": "CrowdStrike",
-        "title": "CrowdStrike to acquire Zscaler in $43.9B all-stock deal, adding network security to the Falcon platform",
-        "summary": "CrowdStrike announced a definitive agreement to acquire Zscaler in an all-stock transaction valued at approximately $43.9 billion. Zscaler shareholders receive 1.135 CrowdStrike shares per share (about $260.41, a 34% premium). The deal brings Zscaler's Zero Trust Exchange and SASE portfolio onto the Falcon platform, with Zscaler's $3.9B ARR and roughly 8,000 customers CrowdStrike doesn't yet have; the combined company is expected to start with more than $10B in ARR. Zscaler CEO Jay Chaudhry will run the Zscaler business and join CrowdStrike's board. The transaction is expected to close in the second half of CrowdStrike's fiscal 2028, pending shareholder and regulatory approval; both companies operate independently until then.",
-        "why_it_matters": "This is the biggest platform-consolidation move in security in years: the endpoint leader is buying the SSE leader, directly answering Palo Alto Networks' platformization pitch. Expect CrowdStrike reps to lead with 'one platform, one data layer, one Falcon Flex contract' and Zscaler's 50%-of-the-Fortune-500 footprint. Until close it's a roadmap story, not a shipped integration \u2014 customers should not be told the products are already unified, and Zscaler renewals in the interim stay on Zscaler paper.",
-        "url": "https://www.businesswire.com/news/home/20261123522174/en/CrowdStrike-to-Acquire-Zscaler-Bringing-Network-Security-and-Zero-Trust-to-the-Falcon-Platform",
-        "tag": "competitive",
-        "published": "2026-11-23"
-      },
-      {
-        "vendor": "CrowdStrike",
-        "title": "CrowdStrike Q3 FY27: record $419M net new ARR, ARR up 27% to $6.26B; Falcon Guardian crosses $100M ARR in year one",
-        "summary": "CrowdStrike reported fiscal Q3 2027 results alongside the Zscaler deal: total revenue of $1.58B (up 28%), ending ARR of $6.26B (up 27%), and record net new ARR of $419M. Falcon Guardian, its AI-agent security offering, crossed $100M in ARR in its first year. The quarter also included the Fiddler and Dreadnode AI-security acquisitions and expanded partnerships with Anthropic and OpenAI. CrowdStrike raised its FY27 net new ARR growth guidance by 1,060 basis points to 45% at the midpoint.",
-        "why_it_matters": "Falcon Guardian crossing $100M ARR in its first year is a concrete proof point that AI-agent security is now a real budget line, not a roadmap slide \u2014 useful when a customer asks whether anyone is actually buying agent security. The record net new ARR also gives CrowdStrike reps a momentum story to pair with the Zscaler acquisition in competitive deals against Palo Alto Networks.",
-        "url": "https://www.morningstar.com/news/business-wire/20261123147150/crowdstrike-reports-third-quarter-fiscal-year-2027-financial-results",
-        "tag": "competitive",
-        "published": "2026-11-23"
       }
     ]
   }
