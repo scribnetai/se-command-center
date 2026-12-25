@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-25
+- Morning briefing: 4 items (Dell Technologies, HPE, Palo Alto Networks, Zscaler). Archive updated.
+
+
 ## 2026-12-24
 - Morning briefing: 3 items (Cisco, Fortinet, Palo Alto Networks). Archive updated.
 
