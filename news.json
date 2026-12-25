@@ -1,37 +1,46 @@
 {
-  "date": "2026-12-24",
-  "updated_at": "2026-12-24T07:15:00-05:00",
+  "date": "2026-12-25",
+  "updated_at": "2026-12-25T07:15:00-05:00",
   "items": [
     {
-      "vendor": "Cisco",
-      "title": "InfraTrust flags exploited Cisco ASA/FTD and Secure Email Gateway flaws for immediate patching",
-      "summary": "Eclypsium's December InfraTrust report, published Dec. 23, puts Cisco ASA/FTD CVE-2026-131524 (CVSS 10.0, remote-access VPN) and Secure Email Gateway CVE-2026-131530 (root via crafted email) on its patch-now list. The ASA/FTD fix shipped in September hardening releases, so build verification via Cisco's Software Checker matters more than patch date.",
-      "why_it_matters": "Presales check-in trigger for any customer with SSL VPN/IKEv2 remote access or external SMTP on Cisco gear: confirm exact fixed build, and ask about forensic triage since exploitation preceded disclosure.",
-      "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+      "vendor": "Dell Technologies",
+      "title": "Dell System Update critical flaws: DSA-2026-553 fixes CVSS 9.8 RCE, upgrade to 2.3.0.2",
+      "summary": "Dell published DSA-2026-553 on Dec. 24 fixing nine Dell System Update (DSU) vulnerabilities in versions before 2.3.0.2. The worst are CVE-2026-128955 (CVSS 9.8, unauthenticated remote stack overflow enabling code execution) and CVE-2026-128953 (CVSS 9.0, unauthenticated path traversal enabling file read/modify/delete). No public exploitation was reported as of Dec. 24.",
+      "why_it_matters": "DSU runs on managed PowerEdge fleets, so this is a fleet-inventory check, not a one-off patch: ask customers which hosts run DSU <2.3.0.2 and whether its interface is reachable beyond a management network.",
+      "url": "https://pwn.watch/i/dell-system-update-dsu-dsa-2026-553-dec-2026?utm_source=feedly",
       "tag": "cve",
-      "published": "2026-12-23"
+      "published": "2026-12-24"
     },
     {
-      "vendor": "Fortinet",
-      "title": "InfraTrust: exploited FortiManager/FortiAnalyzer and FortiWeb flaws need immediate fixes",
-      "summary": "The Dec. 23 InfraTrust report prioritizes Fortinet CVE-2026-147577 (critical auth bypass in FortiManager/FortiAnalyzer admin interfaces, fix 8.0.3/7.6.9) and CVE-2026-142383 (critical FortiWeb path traversal, fixes 8.0.6/7.6.10/7.4.14/7.2.13), both exploited. It warns November fixed builds can still be vulnerable to the December flaw.",
-      "why_it_matters": "Customers who patched in November may think they are done. SEs should prompt a build-level recheck and credential rotation for managed devices, not just a patch-date confirmation.",
-      "url": "https://pulse.infra-trust.org/december-2026/",
-      "tag": "cve",
-      "published": "2026-12-23"
+      "vendor": "HPE",
+      "title": "HPE VM Essentials reaches ~2,800 customers / 1.8M cores as VMware-exit promos extend",
+      "summary": "The Register reported Dec. 24 that HPE VM Essentials (KVM hypervisor + Morpheus management) is now at nearly 2,800 customers on roughly 1.8 million cores via 1,100+ resale partners, up from 2,000 customers / 1 million cores six months ago, with a 40,000-VM enterprise contract under negotiation. HPE extended free three-year internal partner licenses (support paid) through end of April, alongside 0% financing and $1 Zerto migration licenses for 25 VMs.",
+      "why_it_matters": "Concrete adoption numbers for VMware-alternative conversations: VME is still small vs. vSphere, but growth plus partner/migration promos make it a credible quote in renewal-pressure deals. Migration/deployment capacity, not licensing, is HPE's stated bottleneck.",
+      "url": "https://boiseherald.com/stories/hpe-digs-not-so-secret-escape-tunnel-for-vmware-inmates,2375719",
+      "tag": "competitive",
+      "published": "2026-12-24"
     },
     {
       "vendor": "Palo Alto Networks",
-      "title": "InfraTrust lists PAN-OS SAML flaw CVE-2026-0342 among targeted edge vulnerabilities",
-      "summary": "Eclypsium's December report includes Palo Alto Networks PAN-OS CVE-2026-0342, affecting devices configured with SAML authentication, among edge flaws targeted in attacks, alongside Fortinet, Cisco, F5 and Citrix issues. The report tracked 141 advisories from 18 vendors Nov. 20-Dec. 15.",
-      "why_it_matters": "Useful discovery prompt for GlobalProtect/Panorama SAML deployments: confirm SAML exposure and hotfix level, and frame edge-appliance hardening as an ongoing service, not a one-time patch.",
-      "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-      "tag": "cve",
+      "title": "Palo Alto Networks to acquire Terra Security for agentic offensive security in Cortex",
+      "summary": "Palo Alto Networks announced Dec. 23 its intent to acquire Terra Security, whose agent swarms continuously test web, API, AI, cloud, identity and network surfaces, chain exploitable paths, deploy virtual patches and retest. Terra is already available via Unit 42 Continuous Frontier AI Defense; native Cortex integration follows close, expected in Palo Alto's fiscal Q3 2027. Terms were not disclosed (press reports ~$550M, unconfirmed).",
+      "why_it_matters": "Shifts the Cortex pitch from detection to continuous validation: customers doing annual pentests are the target. Do not quote Cortex-native Terra as GA today - Unit 42 service is the current route, integration is post-close.",
+      "url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders-302974155.html",
+      "tag": "competitive",
       "published": "2026-12-23"
+    },
+    {
+      "vendor": "Zscaler",
+      "title": "AWS Bedrock AgentCore third-party guardrails GA with Zscaler AI Guard and Rubrik Agent Cloud",
+      "summary": "AWS detailed Dec. 24 that third-party guardrails are generally available in Amazon Bedrock AgentCore policy: prompts, model responses and tool interactions can be checked by Check Point, Netskope, Rubrik Agent Cloud, SentinelOne or Zscaler AI Guard, with AgentCore making the deterministic allow/deny decision. CrowdStrike support is planned, not launch. Bring-your-own license; checks fail closed and add synchronous latency; not in GovCloud (US).",
+      "why_it_matters": "For Zscaler/Rubrik customers building agents on AWS, existing licenses now plug into the gateway policy plane without per-agent code. Discovery: who owns agent policy, and have they budgeted latency/fail-closed behavior in production paths?",
+      "url": "https://pivotnews.ai/five/aws-says-bedrock-agentcore-agents-can-now-use-third-party",
+      "tag": "launch",
+      "published": "2026-12-24"
     }
   ],
   "prompt_of_the_day": {
-    "category": "Customer outreach",
-    "prompt": "Draft a concise, non-alarmist customer outreach email for a presales SE. Context: Eclypsium's Dec. 23, 2026 InfraTrust report prioritizes exploited edge flaws: Cisco ASA/FTD CVE-2026-131524 (CVSS 10.0, SSL VPN/IKEv2 remote access, fix in September hardening releases - verify exact build with Cisco Software Checker), Cisco Secure Email Gateway CVE-2026-131530, Fortinet FortiManager/FortiAnalyzer CVE-2026-147577 (fix 8.0.3/7.6.9), FortiWeb CVE-2026-142383, and Palo Alto Networks PAN-OS CVE-2026-0342 (SAML). Ask the customer to confirm: (1) which of these products are internet-facing, (2) exact running builds, (3) whether admin interfaces are internet-exposed, (4) whether credentials were rotated after patching. Offer a 30-minute build-verification review. Keep it under 180 words, no fear-mongering, with a subject line."
+    "category": "Competitive",
+    "prompt": "Act as a presales SE coach. Context: HPE reported Dec. 24, 2026 that VM Essentials (KVM + Morpheus) has ~2,800 customers on ~1.8M cores via 1,100+ partners, up from 2,000/1M six months ago, with a 40,000-VM deal under negotiation, free 3-year internal partner licenses through end of April, 0% financing and $1 Zerto migration licenses for 25 VMs. A customer facing a VMware/Broadcom renewal is considering HPE VME and Nutanix. Give me: (1) 8 discovery questions on workload criticality, ecosystem dependencies (backup/DR/security), and migration capacity; (2) a neutral comparison table of VME vs Nutanix vs staying on VCF; (3) the three strongest objections to VME and honest responses. Flag every vendor claim as a claim."
   }
 }
