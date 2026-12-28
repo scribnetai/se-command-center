@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-28",
+    "items": [
+      {
+        "vendor": "Fortinet",
+        "title": "FortiGuard Labs raises ARTEX agentic attack framework to Critical Outbreak Alert, IPS DB 38.354",
+        "summary": "FortiGuard Labs published a Critical-severity Outbreak Alert on Dec. 27 for ARTEX, the autonomous AI attack framework previously linked to VAPOR PANDA and Storm-3358 campaigns. It is a round-up, not a new breach disclosure: Fortinet formalized risk scores (CVSS 9.8, FortiRecon 95/100, exploitation 5/5) and rolled defenses via IPS database 38.354 across FortiGate, FortiADC, FortiNDR/Cloud, FortiProxy and FortiSASE, with IOC feeds to FortiAnalyzer, FortiSIEM and FortiCloud SOCaaS.",
+        "why_it_matters": "Customer check is operational, not a patch hunt: confirm IPS DB 38.354 is actually applied, then pivot discovery to identity - ARTEX succeeds via stolen keys, weak logins, OAuth trust and exposed APIs, so MFA, credential hygiene and API exposure are the presales conversation.",
+        "url": "https://nrb.bg/en/fortinet-raises-artex-ai-attack-tool-to-critical-alert/",
+        "tag": "cve",
+        "published": "2026-12-27"
+      },
+      {
+        "vendor": "NVIDIA",
+        "title": "SK hynix starts 8-high 32GB HBM4E mass production early for NVIDIA Rubin Ultra",
+        "summary": "SK hynix said Dec. 27 it completed development and began mass production of 8-high, 32GB HBM4E ahead of its Q1 2027 target, rating it above 16Gbps per pin with over 20% better power efficiency than HBM4 (vendor figures). Reporting ties the part to NVIDIA's Rubin Ultra and to a shift from 12-high 48GB stacks toward more, smaller stacks; SK hynix named no customers, volumes or shipment dates, and early output is for customer qualification, not finished systems.",
+        "why_it_matters": "Do not quote this as Rubin Ultra availability or relief on AI-server lead times. It signals memory supply strategy for 2027 accelerators - useful for setting expectations that HBM configuration, qualification and DRAM tightness through 2027 still gate Dell/HPE/Cisco AI quotes.",
+        "url": "https://siliconpost.tech/articles/sk-hynix-hbm4e-mass-production-8-high/",
+        "tag": "competitive",
+        "published": "2026-12-27"
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "items": [
       {
@@ -698,24 +721,6 @@
         "why_it_matters": "Any customer with AI infrastructure planned for Southeast Asia faces delayed or blocked deliveries \u2014 lead with the compliance story, not the hardware. Dell's record $132B AI backlog makes allocation questions real, and the 90-day license window for data centers already serving covered customers runs out Feb 17, 2027. Ask APAC-deployed customers whether their sites or end users fall under the new licensing rule before promising ship dates.",
         "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
         "tag": "competitive",
-        "published": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-27",
-    "items": []
-  },
-  {
-    "date": "2026-11-26",
-    "items": [
-      {
-        "vendor": "Cisco",
-        "title": "Cisco nginx advisory updated to v1.5 (Nov 26): Catalyst Center now listed as affected, fixes TBD",
-        "summary": "Cisco updated its November 2026 nginx advisory twice today (v1.4 and v1.5). Catalyst Center is now confirmed affected (bugs CSCwx92298/CSCwx92322) with fixed releases 3.3.3 and 3.4.1 still TBD, and the update also pins fixed releases for Nexus 3000/9000 switches in standalone NX-OS mode (10.3.11 in Dec 2026, 10.4.9 in Jan 2027, 10.5.7 in Dec 2026, 10.6.5 in Feb 2027, 10.7.1 in Dec 2026) and ISE 3.5 (Patch 5, Dec 2026). The five nginx CVEs (CVE-2026-113425, CVE-2026-121810, CVE-2026-123007, CVE-2026-123633, CVE-2026-123634) can lead to remote code execution; proof-of-concept exploit code is available and Cisco reports no known malicious use.",
-        "why_it_matters": "Yesterday's briefing flagged this advisory as a standing item to re-check, and it grew the same day: Catalyst Center is a core management plane for most Cisco campus customers, so any account running it now has a named exposure with no fixed release yet. Use the update as the reason to ask Catalyst Center and Nexus customers which release train they are on and to get the 3.3.3/3.4.1 upgrade on their change calendar now, rather than waiting for the fix to land. The Nexus dates also give a concrete patching timeline to plan around.",
-        "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s",
-        "tag": "cve",
         "published": "2026-11-26"
       }
     ]
