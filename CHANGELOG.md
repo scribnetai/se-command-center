@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-28
+- Morning briefing: 2 items (Fortinet, NVIDIA). Archive updated.
+
+
 ## 2026-12-25
 - Morning briefing: 4 items (Dell Technologies, HPE, Palo Alto Networks, Zscaler). Archive updated.
 
