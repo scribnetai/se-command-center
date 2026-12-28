@@ -1,46 +1,28 @@
 {
-  "date": "2026-12-25",
-  "updated_at": "2026-12-25T07:15:00-05:00",
+  "date": "2026-12-28",
+  "updated_at": "2026-12-28T07:15:00-05:00",
   "items": [
     {
-      "vendor": "Dell Technologies",
-      "title": "Dell System Update critical flaws: DSA-2026-553 fixes CVSS 9.8 RCE, upgrade to 2.3.0.2",
-      "summary": "Dell published DSA-2026-553 on Dec. 24 fixing nine Dell System Update (DSU) vulnerabilities in versions before 2.3.0.2. The worst are CVE-2026-128955 (CVSS 9.8, unauthenticated remote stack overflow enabling code execution) and CVE-2026-128953 (CVSS 9.0, unauthenticated path traversal enabling file read/modify/delete). No public exploitation was reported as of Dec. 24.",
-      "why_it_matters": "DSU runs on managed PowerEdge fleets, so this is a fleet-inventory check, not a one-off patch: ask customers which hosts run DSU <2.3.0.2 and whether its interface is reachable beyond a management network.",
-      "url": "https://pwn.watch/i/dell-system-update-dsu-dsa-2026-553-dec-2026?utm_source=feedly",
+      "vendor": "Fortinet",
+      "title": "FortiGuard Labs raises ARTEX agentic attack framework to Critical Outbreak Alert, IPS DB 38.354",
+      "summary": "FortiGuard Labs published a Critical-severity Outbreak Alert on Dec. 27 for ARTEX, the autonomous AI attack framework previously linked to VAPOR PANDA and Storm-3358 campaigns. It is a round-up, not a new breach disclosure: Fortinet formalized risk scores (CVSS 9.8, FortiRecon 95/100, exploitation 5/5) and rolled defenses via IPS database 38.354 across FortiGate, FortiADC, FortiNDR/Cloud, FortiProxy and FortiSASE, with IOC feeds to FortiAnalyzer, FortiSIEM and FortiCloud SOCaaS.",
+      "why_it_matters": "Customer check is operational, not a patch hunt: confirm IPS DB 38.354 is actually applied, then pivot discovery to identity - ARTEX succeeds via stolen keys, weak logins, OAuth trust and exposed APIs, so MFA, credential hygiene and API exposure are the presales conversation.",
+      "url": "https://nrb.bg/en/fortinet-raises-artex-ai-attack-tool-to-critical-alert/",
       "tag": "cve",
-      "published": "2026-12-24"
+      "published": "2026-12-27"
     },
     {
-      "vendor": "HPE",
-      "title": "HPE VM Essentials reaches ~2,800 customers / 1.8M cores as VMware-exit promos extend",
-      "summary": "The Register reported Dec. 24 that HPE VM Essentials (KVM hypervisor + Morpheus management) is now at nearly 2,800 customers on roughly 1.8 million cores via 1,100+ resale partners, up from 2,000 customers / 1 million cores six months ago, with a 40,000-VM enterprise contract under negotiation. HPE extended free three-year internal partner licenses (support paid) through end of April, alongside 0% financing and $1 Zerto migration licenses for 25 VMs.",
-      "why_it_matters": "Concrete adoption numbers for VMware-alternative conversations: VME is still small vs. vSphere, but growth plus partner/migration promos make it a credible quote in renewal-pressure deals. Migration/deployment capacity, not licensing, is HPE's stated bottleneck.",
-      "url": "https://boiseherald.com/stories/hpe-digs-not-so-secret-escape-tunnel-for-vmware-inmates,2375719",
+      "vendor": "NVIDIA",
+      "title": "SK hynix starts 8-high 32GB HBM4E mass production early for NVIDIA Rubin Ultra",
+      "summary": "SK hynix said Dec. 27 it completed development and began mass production of 8-high, 32GB HBM4E ahead of its Q1 2027 target, rating it above 16Gbps per pin with over 20% better power efficiency than HBM4 (vendor figures). Reporting ties the part to NVIDIA's Rubin Ultra and to a shift from 12-high 48GB stacks toward more, smaller stacks; SK hynix named no customers, volumes or shipment dates, and early output is for customer qualification, not finished systems.",
+      "why_it_matters": "Do not quote this as Rubin Ultra availability or relief on AI-server lead times. It signals memory supply strategy for 2027 accelerators - useful for setting expectations that HBM configuration, qualification and DRAM tightness through 2027 still gate Dell/HPE/Cisco AI quotes.",
+      "url": "https://siliconpost.tech/articles/sk-hynix-hbm4e-mass-production-8-high/",
       "tag": "competitive",
-      "published": "2026-12-24"
-    },
-    {
-      "vendor": "Palo Alto Networks",
-      "title": "Palo Alto Networks to acquire Terra Security for agentic offensive security in Cortex",
-      "summary": "Palo Alto Networks announced Dec. 23 its intent to acquire Terra Security, whose agent swarms continuously test web, API, AI, cloud, identity and network surfaces, chain exploitable paths, deploy virtual patches and retest. Terra is already available via Unit 42 Continuous Frontier AI Defense; native Cortex integration follows close, expected in Palo Alto's fiscal Q3 2027. Terms were not disclosed (press reports ~$550M, unconfirmed).",
-      "why_it_matters": "Shifts the Cortex pitch from detection to continuous validation: customers doing annual pentests are the target. Do not quote Cortex-native Terra as GA today - Unit 42 service is the current route, integration is post-close.",
-      "url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders-302974155.html",
-      "tag": "competitive",
-      "published": "2026-12-23"
-    },
-    {
-      "vendor": "Zscaler",
-      "title": "AWS Bedrock AgentCore third-party guardrails GA with Zscaler AI Guard and Rubrik Agent Cloud",
-      "summary": "AWS detailed Dec. 24 that third-party guardrails are generally available in Amazon Bedrock AgentCore policy: prompts, model responses and tool interactions can be checked by Check Point, Netskope, Rubrik Agent Cloud, SentinelOne or Zscaler AI Guard, with AgentCore making the deterministic allow/deny decision. CrowdStrike support is planned, not launch. Bring-your-own license; checks fail closed and add synchronous latency; not in GovCloud (US).",
-      "why_it_matters": "For Zscaler/Rubrik customers building agents on AWS, existing licenses now plug into the gateway policy plane without per-agent code. Discovery: who owns agent policy, and have they budgeted latency/fail-closed behavior in production paths?",
-      "url": "https://pivotnews.ai/five/aws-says-bedrock-agentcore-agents-can-now-use-third-party",
-      "tag": "launch",
-      "published": "2026-12-24"
+      "published": "2026-12-27"
     }
   ],
   "prompt_of_the_day": {
-    "category": "Competitive",
-    "prompt": "Act as a presales SE coach. Context: HPE reported Dec. 24, 2026 that VM Essentials (KVM + Morpheus) has ~2,800 customers on ~1.8M cores via 1,100+ partners, up from 2,000/1M six months ago, with a 40,000-VM deal under negotiation, free 3-year internal partner licenses through end of April, 0% financing and $1 Zerto migration licenses for 25 VMs. A customer facing a VMware/Broadcom renewal is considering HPE VME and Nutanix. Give me: (1) 8 discovery questions on workload criticality, ecosystem dependencies (backup/DR/security), and migration capacity; (2) a neutral comparison table of VME vs Nutanix vs staying on VCF; (3) the three strongest objections to VME and honest responses. Flag every vendor claim as a claim."
+    "category": "Customer outreach",
+    "prompt": "Act as a presales SE. Context: On Dec. 27, 2026 FortiGuard Labs raised ARTEX, an autonomous AI attack framework linked to VAPOR PANDA and Storm-3358, to a Critical Outbreak Alert (CVSS 9.8, FortiRecon 95/100), rolling IPS DB 38.354 across FortiGate, FortiADC, FortiNDR, FortiProxy and FortiSASE. ARTEX mainly abuses stolen credentials, weak logins, OAuth trust and exposed APIs rather than a single software flaw. Draft: (1) a short customer outreach email for Fortinet accounts asking them to confirm IPS DB 38.354; (2) 6 discovery questions on MFA, service-account/API keys, OAuth app trust and exposed APIs; (3) a 30-minute workshop agenda. Keep it factual, no fear-mongering, flag vendor claims as claims."
   }
 }
