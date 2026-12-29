@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-29
+- Morning briefing: 2 items (SonicWall, NVIDIA). Archive updated.
+
 ## 2026-12-28
 - Morning briefing: 2 items (Fortinet, NVIDIA). Archive updated.
 
