@@ -1,28 +1,28 @@
 {
-  "date": "2026-12-28",
-  "updated_at": "2026-12-28T07:15:00-05:00",
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T07:14:30-05:00",
   "items": [
     {
-      "vendor": "Fortinet",
-      "title": "FortiGuard Labs raises ARTEX agentic attack framework to Critical Outbreak Alert, IPS DB 38.354",
-      "summary": "FortiGuard Labs published a Critical-severity Outbreak Alert on Dec. 27 for ARTEX, the autonomous AI attack framework previously linked to VAPOR PANDA and Storm-3358 campaigns. It is a round-up, not a new breach disclosure: Fortinet formalized risk scores (CVSS 9.8, FortiRecon 95/100, exploitation 5/5) and rolled defenses via IPS database 38.354 across FortiGate, FortiADC, FortiNDR/Cloud, FortiProxy and FortiSASE, with IOC feeds to FortiAnalyzer, FortiSIEM and FortiCloud SOCaaS.",
-      "why_it_matters": "Customer check is operational, not a patch hunt: confirm IPS DB 38.354 is actually applied, then pivot discovery to identity - ARTEX succeeds via stolen keys, weak logins, OAuth trust and exposed APIs, so MFA, credential hygiene and API exposure are the presales conversation.",
-      "url": "https://nrb.bg/en/fortinet-raises-artex-ai-attack-tool-to-critical-alert/",
+      "vendor": "SonicWall",
+      "title": "SMA1000 auth bypass CVE-2026-152654 added to CISA KEV",
+      "summary": "CISA added CVE-2026-152654 on Dec 28: a CVSS 9.8 unauthenticated authentication bypass in the SMA 1000 (6210/7210/8200v) management console REST API on 12.4.x up to 12.4.3-03670. Federal remediation deadline is Dec 31 with forensic triage required; fix is platform hotfix 12.4.3-04052 or later, and 12.5.x is not affected.",
+      "why_it_matters": "Remote-access appliances are a top presales check-in trigger: ask customers to inventory SMA1000 firmware today, restrict TCP 8443/22 upstream (not just on-box), patch, and hunt for changed accounts/SSH keys/settings \u2014 patching alone does not clean a touched box.",
+      "url": "https://www.deftech.com/post/sonicwall-sma1000-cve-2026-152654-cisa-kev-patch",
       "tag": "cve",
-      "published": "2026-12-27"
+      "published": "2026-12-28"
     },
     {
       "vendor": "NVIDIA",
-      "title": "SK hynix starts 8-high 32GB HBM4E mass production early for NVIDIA Rubin Ultra",
-      "summary": "SK hynix said Dec. 27 it completed development and began mass production of 8-high, 32GB HBM4E ahead of its Q1 2027 target, rating it above 16Gbps per pin with over 20% better power efficiency than HBM4 (vendor figures). Reporting ties the part to NVIDIA's Rubin Ultra and to a shift from 12-high 48GB stacks toward more, smaller stacks; SK hynix named no customers, volumes or shipment dates, and early output is for customer qualification, not finished systems.",
-      "why_it_matters": "Do not quote this as Rubin Ultra availability or relief on AI-server lead times. It signals memory supply strategy for 2027 accelerators - useful for setting expectations that HBM configuration, qualification and DRAM tightness through 2027 still gate Dell/HPE/Cisco AI quotes.",
-      "url": "https://siliconpost.tech/articles/sk-hynix-hbm4e-mass-production-8-high/",
-      "tag": "competitive",
-      "published": "2026-12-27"
+      "title": "Export Controls Modernization Act to become law Jan 1 without signature",
+      "summary": "President Trump said Dec 27 he will not sign but will not veto the Export Controls Modernization Act of 2026, so it becomes law Jan 1. It requires Commerce to deny licenses for the most advanced AI chips (including Blackwell-class) to China and other countries of concern, adds congressional notice for lower-tier chips such as H200, location-verification/anti-diversion safeguards, and controls on indirect cloud access.",
+      "why_it_matters": "For AI infrastructure deals, expect tighter licensing/compliance questions on any China-linked or overseas-cloud demand, plus knock-on supply/pricing anxiety already hitting Dell/NVIDIA names on Dec 28. Qualify end-use/end-user early and do not promise Blackwell availability into restricted destinations.",
+      "url": "https://www.tradingview.com/news/binance_news:e2be19a8b094b:0-trump-declines-to-sign-export-controls-modernization-act-but-leaves-it-to-take-effect-january-1/",
+      "tag": "licensing",
+      "published": "2026-12-28"
     }
   ],
   "prompt_of_the_day": {
     "category": "Customer outreach",
-    "prompt": "Act as a presales SE. Context: On Dec. 27, 2026 FortiGuard Labs raised ARTEX, an autonomous AI attack framework linked to VAPOR PANDA and Storm-3358, to a Critical Outbreak Alert (CVSS 9.8, FortiRecon 95/100), rolling IPS DB 38.354 across FortiGate, FortiADC, FortiNDR, FortiProxy and FortiSASE. ARTEX mainly abuses stolen credentials, weak logins, OAuth trust and exposed APIs rather than a single software flaw. Draft: (1) a short customer outreach email for Fortinet accounts asking them to confirm IPS DB 38.354; (2) 6 discovery questions on MFA, service-account/API keys, OAuth app trust and exposed APIs; (3) a 30-minute workshop agenda. Keep it factual, no fear-mongering, flag vendor claims as claims."
+    "prompt": "You are a presales SE. Draft a concise customer outreach email (under 150 words, technical, no FUD) about SonicWall SMA1000 CVE-2026-152654: CVSS 9.8 unauthenticated auth bypass in the management console REST API, added to CISA KEV Dec 28, 2026 with a Dec 31 federal deadline, affecting SMA 6210/7210/8200v on 12.4.x up to 12.4.3-03670, fixed in 12.4.3-04052. Include 3 discovery questions: firmware version, whether TCP 8443/22 are reachable from untrusted networks, and whether they have checked for changed accounts/SSH keys. Offer a 15-minute inventory/patch-plan call. Do not claim any customer is compromised."
   }
 }
