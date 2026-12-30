@@ -1,28 +1,28 @@
 {
-  "date": "2026-12-29",
-  "updated_at": "2026-12-29T07:14:30-05:00",
+  "date": "2026-12-30",
+  "updated_at": "2026-12-30T07:15:00-05:00",
   "items": [
     {
-      "vendor": "SonicWall",
-      "title": "SMA1000 auth bypass CVE-2026-152654 added to CISA KEV",
-      "summary": "CISA added CVE-2026-152654 on Dec 28: a CVSS 9.8 unauthenticated authentication bypass in the SMA 1000 (6210/7210/8200v) management console REST API on 12.4.x up to 12.4.3-03670. Federal remediation deadline is Dec 31 with forensic triage required; fix is platform hotfix 12.4.3-04052 or later, and 12.5.x is not affected.",
-      "why_it_matters": "Remote-access appliances are a top presales check-in trigger: ask customers to inventory SMA1000 firmware today, restrict TCP 8443/22 upstream (not just on-box), patch, and hunt for changed accounts/SSH keys/settings \u2014 patching alone does not clean a touched box.",
-      "url": "https://www.deftech.com/post/sonicwall-sma1000-cve-2026-152654-cisa-kev-patch",
-      "tag": "cve",
-      "published": "2026-12-28"
+      "vendor": "Cisco",
+      "title": "UCS Manager 4.2 hits end of software maintenance and new service attachment (Dec 29)",
+      "summary": "Cisco's EOL notice for UCS Manager Release 4.2 set Dec 29, 2026 as both the End of SW Maintenance Releases date and the End of New Service Attachment date. After that date Cisco Engineering will no longer develop, repair, maintain or test 4.2 software, and uncovered equipment/software can no longer be added to a new service contract. Last date of support is Dec 31, 2028 (HyperFlex clusters extended to Feb 28, 2029).",
+      "why_it_matters": "Refresh/attach trigger for any UCS estate still on 4.2: they can no longer buy their way onto support or expect fixes. Inventory UCS Manager versions in discovery, qualify the upgrade path (4.3+ / Intersight-managed) and tie it to Fabric Interconnect / server refresh timing before support renewal talks.",
+      "url": "https://cisco.com/c/en/us/products/collateral/servers-unified-computing/ucs-manager/ucs-manager-release-4-2-eol.pdf",
+      "tag": "eol",
+      "published": "2026-12-29"
     },
     {
-      "vendor": "NVIDIA",
-      "title": "Export Controls Modernization Act to become law Jan 1 without signature",
-      "summary": "President Trump said Dec 27 he will not sign but will not veto the Export Controls Modernization Act of 2026, so it becomes law Jan 1. It requires Commerce to deny licenses for the most advanced AI chips (including Blackwell-class) to China and other countries of concern, adds congressional notice for lower-tier chips such as H200, location-verification/anti-diversion safeguards, and controls on indirect cloud access.",
-      "why_it_matters": "For AI infrastructure deals, expect tighter licensing/compliance questions on any China-linked or overseas-cloud demand, plus knock-on supply/pricing anxiety already hitting Dell/NVIDIA names on Dec 28. Qualify end-use/end-user early and do not promise Blackwell availability into restricted destinations.",
-      "url": "https://www.tradingview.com/news/binance_news:e2be19a8b094b:0-trump-declines-to-sign-export-controls-modernization-act-but-leaves-it-to-take-effect-january-1/",
-      "tag": "licensing",
-      "published": "2026-12-28"
+      "vendor": "NetApp",
+      "title": "NTAP-20261229-0016: Kerberos CVE-2026-71199 in Active IQ Unified Manager for VMware vSphere, no fix yet",
+      "summary": "NetApp published advisory NTAP-20261229-0016 on Dec 29 for CVE-2026-71199 (Medium, CVSS 5.3), an MIT Kerberos 5 authentication-indicator bypass from insufficient CAMMAC checksum verification. It affects Active IQ Unified Manager for VMware vSphere; NetApp lists no fixed version and no workaround yet, with additional products still under investigation.",
+      "why_it_matters": "Low severity but no fix/workaround means the SE move is inventory and exposure control, not patching: confirm where Active IQ Unified Manager for vSphere runs, who can reach it, and set a watch for the fixed release. Do not oversell it as critical \u2014 credibility matters on a 5.3.",
+      "url": "https://vulnipulse.com/advisories/netapp-ntap-20261229-0016",
+      "tag": "cve",
+      "published": "2026-12-29"
     }
   ],
   "prompt_of_the_day": {
     "category": "Customer outreach",
-    "prompt": "You are a presales SE. Draft a concise customer outreach email (under 150 words, technical, no FUD) about SonicWall SMA1000 CVE-2026-152654: CVSS 9.8 unauthenticated auth bypass in the management console REST API, added to CISA KEV Dec 28, 2026 with a Dec 31 federal deadline, affecting SMA 6210/7210/8200v on 12.4.x up to 12.4.3-03670, fixed in 12.4.3-04052. Include 3 discovery questions: firmware version, whether TCP 8443/22 are reachable from untrusted networks, and whether they have checked for changed accounts/SSH keys. Offer a 15-minute inventory/patch-plan call. Do not claim any customer is compromised."
+    "prompt": "You are a presales SE. Draft a concise customer outreach email (under 150 words, technical, no FUD) combining two Dec 29, 2026 items: (1) Cisco UCS Manager Release 4.2 reached End of SW Maintenance and End of New Service Attachment on Dec 29, 2026, last date of support Dec 31, 2028; (2) NetApp advisory NTAP-20261229-0016, CVE-2026-71199 (Medium, CVSS 5.3) MIT Kerberos 5 auth-indicator bypass in Active IQ Unified Manager for VMware vSphere, no fixed version or workaround yet. Include 3 discovery questions: current UCS Manager version, support contract status, and where Active IQ Unified Manager runs / who can reach it. Offer a 15-minute inventory call. Do not claim any customer is compromised or unsupported without checking."
   }
 }
