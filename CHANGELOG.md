@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-31
+- Morning briefing: 1 item (VMware by Broadcom). Archive updated.
+
 ## 2026-12-30
 - Morning briefing: 2 items (Cisco, NetApp). Archive updated.
 
