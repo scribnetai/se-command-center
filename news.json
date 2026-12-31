@@ -1,28 +1,19 @@
 {
-  "date": "2026-12-30",
-  "updated_at": "2026-12-30T07:15:00-05:00",
+  "date": "2026-12-31",
+  "updated_at": "2026-12-31T07:15:00-05:00",
   "items": [
     {
-      "vendor": "Cisco",
-      "title": "UCS Manager 4.2 hits end of software maintenance and new service attachment (Dec 29)",
-      "summary": "Cisco's EOL notice for UCS Manager Release 4.2 set Dec 29, 2026 as both the End of SW Maintenance Releases date and the End of New Service Attachment date. After that date Cisco Engineering will no longer develop, repair, maintain or test 4.2 software, and uncovered equipment/software can no longer be added to a new service contract. Last date of support is Dec 31, 2028 (HyperFlex clusters extended to Feb 28, 2029).",
-      "why_it_matters": "Refresh/attach trigger for any UCS estate still on 4.2: they can no longer buy their way onto support or expect fixes. Inventory UCS Manager versions in discovery, qualify the upgrade path (4.3+ / Intersight-managed) and tie it to Fabric Interconnect / server refresh timing before support renewal talks.",
-      "url": "https://cisco.com/c/en/us/products/collateral/servers-unified-computing/ucs-manager/ucs-manager-release-4-2-eol.pdf",
-      "tag": "eol",
-      "published": "2026-12-29"
-    },
-    {
-      "vendor": "NetApp",
-      "title": "NTAP-20261229-0016: Kerberos CVE-2026-71199 in Active IQ Unified Manager for VMware vSphere, no fix yet",
-      "summary": "NetApp published advisory NTAP-20261229-0016 on Dec 29 for CVE-2026-71199 (Medium, CVSS 5.3), an MIT Kerberos 5 authentication-indicator bypass from insufficient CAMMAC checksum verification. It affects Active IQ Unified Manager for VMware vSphere; NetApp lists no fixed version and no workaround yet, with additional products still under investigation.",
-      "why_it_matters": "Low severity but no fix/workaround means the SE move is inventory and exposure control, not patching: confirm where Active IQ Unified Manager for vSphere runs, who can reach it, and set a watch for the fixed release. Do not oversell it as critical \u2014 credibility matters on a 5.3.",
-      "url": "https://vulnipulse.com/advisories/netapp-ntap-20261229-0016",
+      "vendor": "VMware by Broadcom",
+      "title": "CISA adds exploited vCenter CVE-2026-149566 to KEV, federal patch deadline Jan 2",
+      "summary": "On Dec 30, 2026 CISA added CVE-2026-149566 to its Known Exploited Vulnerabilities catalog based on evidence of active exploitation. It is an authenticated OS command-injection flaw (CVSS 7.2, Important) in the vCenter sendmail workflow, disclosed by Broadcom on Dec 17 in VMSA-2026-0012 with no workaround. Fixed builds are vCenter 9.1.2.0100 (9.1.x), 9.0.2.0400 (9.0.x) and 8.0 U3n (8.0); VMware Cloud Foundation 5.x needs the async patch to 8.0 U3n. CISA set a Jan 2, 2027 remediation deadline for federal civilian agencies, with forensic triage required. It is the third vCenter flaw flagged as exploited in two months.",
+      "why_it_matters": "Immediate customer outreach trigger for every vSphere estate: patching is the only fix, admin-credential compromise turns into OS command execution on the management plane, and the KEV listing plus forensic-triage requirement changes the conversation from routine patching to incident check. Ask customers for their exact vCenter build (not just major version), whether vCenter is reachable beyond the management network, and who holds vCenter admin rights.",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
       "tag": "cve",
-      "published": "2026-12-29"
+      "published": "2026-12-30"
     }
   ],
   "prompt_of_the_day": {
     "category": "Customer outreach",
-    "prompt": "You are a presales SE. Draft a concise customer outreach email (under 150 words, technical, no FUD) combining two Dec 29, 2026 items: (1) Cisco UCS Manager Release 4.2 reached End of SW Maintenance and End of New Service Attachment on Dec 29, 2026, last date of support Dec 31, 2028; (2) NetApp advisory NTAP-20261229-0016, CVE-2026-71199 (Medium, CVSS 5.3) MIT Kerberos 5 auth-indicator bypass in Active IQ Unified Manager for VMware vSphere, no fixed version or workaround yet. Include 3 discovery questions: current UCS Manager version, support contract status, and where Active IQ Unified Manager runs / who can reach it. Offer a 15-minute inventory call. Do not claim any customer is compromised or unsupported without checking."
+    "prompt": "Draft a concise, technical customer outreach email from a presales systems engineer about CVE-2026-149566, an authenticated OS command-injection flaw (CVSS 7.2) in the VMware vCenter sendmail workflow that CISA added to its Known Exploited Vulnerabilities catalog on Dec 30, 2026, with a Jan 2, 2027 federal remediation deadline and forensic triage required. Include the fixed builds (vCenter 9.1.2.0100 for 9.1.x, 9.0.2.0400 for 9.0.x, 8.0 U3n for 8.0, async patch to 8.0 U3n for VMware Cloud Foundation 5.x), note there is no workaround per Broadcom advisory VMSA-2026-0012, and ask three discovery questions: exact vCenter build, management-network exposure, and who holds vCenter admin rights. Keep it under 200 words, no sales pitch, and give me a subject line plus a shorter follow-up version if they do not reply in 48 hours."
   }
 }
