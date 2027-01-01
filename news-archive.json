@@ -1,5 +1,9 @@
 [
   {
+    "date": "2027-01-01",
+    "items": []
+  },
+  {
     "date": "2026-12-31",
     "items": [
       {
@@ -727,38 +731,6 @@
         "url": "https://jdneer.com/blog/cisco-nginx-advisory-ise-nxos-catalyst-center",
         "tag": "cve",
         "published": "2026-12-01"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-01",
-    "items": [
-      {
-        "vendor": "Dell Technologies",
-        "title": "Dell AI Data Platform adds NVIDIA cuDF GPU acceleration and OpenShell agent-access controls",
-        "summary": "Announced Dec 1 at NVIDIA GTC DC: Dell is adding NVIDIA cuDF acceleration to the Dell AI Data Platform's data engines \u2014 cuDF-accelerated Trino in the Data Analytics Engine ships in December 2026, and cuDF-accelerated Apache Spark with Apache Arrow plus a cuDF Router for automatic CPU/GPU job placement follow in the first half of 2027. Dell claims up to 5.84x faster TPC-DS runs in its testing. Separately, the NVIDIA OpenShell Reference Architecture with Dell PowerScale and ObjectScale is available now, giving AI agents policy-governed, audited access to enterprise file and object data. Dell also plans to support NVIDIA Vera RTX PRO and the Reference Architecture for Accelerated Data Processing on PowerEdge servers.",
-        "why_it_matters": "This is the sellable next step of the Dell AI Factory story: GPU-accelerated data prep plus a governance layer for agent access, which is exactly the objection security-conscious customers raise about agentic AI. Trino lands this month so it's quotable now; Spark is H1 2027, so don't let anyone sell it as shipping. The OpenShell integration is the differentiator to lead with against VAST/WEKA-style AI storage pitches \u2014 governed agent access, not just fast storage.",
-        "url": "https://www.dell.com/en-us/blog/dell-ai-data-platform-accelerates-enterprise-ai",
-        "tag": "launch",
-        "published": "2026-12-01"
-      },
-      {
-        "vendor": "NVIDIA",
-        "title": "NVIDIA launches Vera RTX PRO Server and widens OpenShell agent governance at GTC DC",
-        "summary": "Announced Dec 1 at GTC Washington, D.C.: the new NVIDIA Vera RTX PRO Server pairs Vera CPUs with RTX PRO 6000 Blackwell Server Edition GPUs, ConnectX-9 SuperNICs and BlueField-4 DPUs, aimed at agentic AI workloads and enterprise knowledge access \u2014 NVIDIA claims up to 200x faster performance than x86 CPU-only servers for CUDA-X-accelerated tools, with systems offered by Cisco, Dell Technologies, HPE and Lenovo. NVIDIA-verified agent skills are claimed to improve agent task accuracy by 60%. OpenShell, the open agent runtime now hosted by the CNCF, was adopted by CrowdStrike, Databricks, EY, IBM, Nous Research, Palantir, Perplexity, Rockwell Automation, ServiceNow and Skild AI. Groq 3 LPX is in full production, with CrowdStrike, Cisco, Cloudflare, Fortinet, Palo Alto Networks and TrendAI reporting up to 20x faster agent safety and security models on it.",
-        "why_it_matters": "Two presales angles in one announcement: a new server platform to spec for agent workloads (Dell, HPE, Cisco and Lenovo will all sell it), and OpenShell becoming the de facto governance layer for enterprise agents \u2014 with the big security vendors all signing on. When customers ask how to control autonomous agents, OpenShell is now the vendor-neutral answer with real backing, and the Vera RTX PRO Server is the hardware that runs those agent tools locally instead of via cloud APIs.",
-        "url": "https://www.tradingview.com/news/globenewswire:a42f1ad08094b:0-nvidia-and-us-technology-leaders-make-agents-faster-and-safer/",
-        "tag": "launch",
-        "published": "2026-12-01"
-      },
-      {
-        "vendor": "Cohesity",
-        "title": "AWS Backup extends to on-premises and self-managed workloads on Cohesity technology",
-        "summary": "Announced Nov 30 at AWS re:Invent: AWS Backup has expanded beyond fully managed AWS services to protect on-premises workloads and self-managed workloads on Amazon EC2, using Cohesity's data protection technology integrated into AWS Backup. Customers manage those backups alongside their AWS resources in AWS Backup with unified management, governance and recovery. Cohesity also showcased Agent Resilience (protects agent memory, configurations, credentials and guardrails, starting with Amazon Bedrock), cloud application recovery via Cohesity Cloud Rebuild, and sovereign-cloud support through the AWS European Sovereign Cloud.",
-        "why_it_matters": "AWS putting Cohesity's engine inside its own backup service is a major endorsement to use in competitive deals \u2014 the hyperscaler's backup brand now runs on Cohesity, not Rubrik. For AWS-heavy customers it also collapses a tooling objection: on-prem protection now lives in the same AWS Backup console they already use. Note Agent Resilience is still select-customers only with GA targeted for end of 2026, so don't quote it as shipping.",
-        "url": "https://www.businesswire.com/news/home/20261130006660/en/",
-        "tag": "launch",
-        "published": "2026-11-30"
       }
     ]
   }
