@@ -1,5 +1,8 @@
 # Changelog
 
+## 2027-01-01
+- Morning briefing: no new updates. Archive updated.
+
 ## 2026-12-31
 - Morning briefing: 1 item (VMware by Broadcom). Archive updated.
 
