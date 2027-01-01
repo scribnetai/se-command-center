@@ -1,19 +1,9 @@
 {
-  "date": "2026-12-31",
-  "updated_at": "2026-12-31T07:15:00-05:00",
-  "items": [
-    {
-      "vendor": "VMware by Broadcom",
-      "title": "CISA adds exploited vCenter CVE-2026-149566 to KEV, federal patch deadline Jan 2",
-      "summary": "On Dec 30, 2026 CISA added CVE-2026-149566 to its Known Exploited Vulnerabilities catalog based on evidence of active exploitation. It is an authenticated OS command-injection flaw (CVSS 7.2, Important) in the vCenter sendmail workflow, disclosed by Broadcom on Dec 17 in VMSA-2026-0012 with no workaround. Fixed builds are vCenter 9.1.2.0100 (9.1.x), 9.0.2.0400 (9.0.x) and 8.0 U3n (8.0); VMware Cloud Foundation 5.x needs the async patch to 8.0 U3n. CISA set a Jan 2, 2027 remediation deadline for federal civilian agencies, with forensic triage required. It is the third vCenter flaw flagged as exploited in two months.",
-      "why_it_matters": "Immediate customer outreach trigger for every vSphere estate: patching is the only fix, admin-credential compromise turns into OS command execution on the management plane, and the KEV listing plus forensic-triage requirement changes the conversation from routine patching to incident check. Ask customers for their exact vCenter build (not just major version), whether vCenter is reachable beyond the management network, and who holds vCenter admin rights.",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
-      "tag": "cve",
-      "published": "2026-12-30"
-    }
-  ],
+  "date": "2027-01-01",
+  "updated_at": "2027-01-01T07:15:00-05:00",
+  "items": [],
   "prompt_of_the_day": {
     "category": "Customer outreach",
-    "prompt": "Draft a concise, technical customer outreach email from a presales systems engineer about CVE-2026-149566, an authenticated OS command-injection flaw (CVSS 7.2) in the VMware vCenter sendmail workflow that CISA added to its Known Exploited Vulnerabilities catalog on Dec 30, 2026, with a Jan 2, 2027 federal remediation deadline and forensic triage required. Include the fixed builds (vCenter 9.1.2.0100 for 9.1.x, 9.0.2.0400 for 9.0.x, 8.0 U3n for 8.0, async patch to 8.0 U3n for VMware Cloud Foundation 5.x), note there is no workaround per Broadcom advisory VMSA-2026-0012, and ask three discovery questions: exact vCenter build, management-network exposure, and who holds vCenter admin rights. Keep it under 200 words, no sales pitch, and give me a subject line plus a shorter follow-up version if they do not reply in 48 hours."
+    "prompt": "Draft a short, technical customer outreach email for a presales SE about VMware vCenter CVE-2026-149566: an authenticated OS command-injection flaw (CVSS 7.2) in the vCenter sendmail workflow, added by CISA to its Known Exploited Vulnerabilities catalog on Dec 30, 2026 with a Jan 2, 2027 federal remediation deadline and forensic triage required. No workaround; fixed builds are vCenter 9.1.2.0100, 9.0.2.0400, and 8.0 U3n (VMware Cloud Foundation 5.x needs the async patch to 8.0 U3n). Ask the customer for their exact vCenter build, who holds vCenter admin rights, and whether vCenter is reachable beyond the management network. Tone: direct, no fear-mongering, offer a 15-minute patch-planning call. Include subject line options."
   }
 }
